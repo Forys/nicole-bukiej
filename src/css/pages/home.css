@@ -1,6 +1,6 @@
 @import url("../swiadomy/tokens-extra.css");
 @import url("../swiadomy/layout.css");
-@import url("../swiadomy/cards.css");
+@import url("../components/cards.css");
 @import url("../swiadomy/reviews.css");
 @import url("../swiadomy/reviews-slider.css");
 @import url("../swiadomy/utilities.css");
