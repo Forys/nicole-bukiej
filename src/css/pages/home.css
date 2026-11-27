@@ -133,39 +133,6 @@
   }
 }
 
-.home-offer__card {
-  flex-direction: column;
-  align-items: flex-start;
-  height: 100%;
-}
-
-.home-offer__name {
-  font-size: var(--fs-xl);
-  font-weight: 400;
-  margin: 0;
-}
-
-.home-offer__card p {
-  font-size: var(--fs-body);
-  line-height: var(--lh-body);
-  color: var(--color-muted);
-  margin: 0;
-  flex-grow: 1;
-}
-
-.home-offer__link {
-  font-size: var(--fs-sm);
-  font-weight: 600;
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--color-espresso);
-  text-decoration: none;
-}
-
-.home-offer__link:hover {
-  color: var(--color-muted);
-}
-
 .home-offer__note {
   margin-inline: auto;
   text-align: center;
@@ -181,10 +148,6 @@
 .nicole-grid > .text-review-card::after,
 .nicole-slider .text-review-card::after {
   background-image: url("../../assets/kokardka-biala-2.png");
-}
-
-.home-cta__kicker {
-  color: var(--color-beige-warm);
 }
 
 .home-instagram-section {

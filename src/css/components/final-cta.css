@@ -73,3 +73,7 @@
   object-fit: cover;
   object-position: center 20%;
 }
+
+.home-cta__kicker {
+  color: var(--color-beige-warm);
+}
