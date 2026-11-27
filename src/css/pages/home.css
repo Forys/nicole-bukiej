@@ -1,8 +1,8 @@
 @import url("../swiadomy/tokens-extra.css");
 @import url("../swiadomy/layout.css");
 @import url("../components/cards.css");
-@import url("../swiadomy/reviews.css");
-@import url("../swiadomy/reviews-slider.css");
+@import url("../components/reviews.css");
+@import url("../components/reviews-slider.css");
 @import url("../swiadomy/utilities.css");
 @import url("../swiadomy/final-cta.css");
 @import url("../components/intro.css");

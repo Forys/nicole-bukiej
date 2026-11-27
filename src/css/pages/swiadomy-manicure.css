@@ -7,14 +7,14 @@
 @import url("../components/cards.css");
 @import url("../swiadomy/cards.css");
 @import url("../swiadomy/quote-split.css");
-@import url("../swiadomy/reviews.css");
+@import url("../components/reviews.css");
 @import url("../swiadomy/cases.css");
 @import url("../swiadomy/bonuses.css");
 @import url("../swiadomy/manifest.css");
 @import url("../swiadomy/skins.css");
 @import url("../swiadomy/packages.css");
 @import url("../swiadomy/comparison.css");
-@import url("../swiadomy/reviews-slider.css");
+@import url("../components/reviews-slider.css");
 @import url("../swiadomy/program.css");
 @import url("../swiadomy/faq.css");
 @import url("../swiadomy/final-cta.css");
