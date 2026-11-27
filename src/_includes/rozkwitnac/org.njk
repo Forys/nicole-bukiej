@@ -1,0 +1,16 @@
+{% from "ui/macros.njk" import sectionHeader, checkList, deco %}
+<section class="section-py clip-band" id="organizacja" aria-labelledby="rozkwitnac-org-title">
+    {{ deco("flowers") }}
+    <div class="container">
+        <div class="clip-card">
+            {{ deco("clip") }}
+            {{ sectionHeader(
+                id="rozkwitnac-org-title",
+                title=rozkwitnac.org.title,
+                class="section-header--sm"
+            ) }}
+            {{ checkList(rozkwitnac.org.items) }}
+            {{ checkList(rozkwitnac.org.notes, false, "check-list--heart") }}
+        </div>
+    </div>
+</section>

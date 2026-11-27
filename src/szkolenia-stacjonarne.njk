@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+title: Szkolenia stacjonarne — Nicole Bukiej
+permalink: /szkolenia-stacjonarne.html
+navCurrent: stacjonarne
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-ofert
+extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+extra_head: |
+  <meta property="og:title" content="Szkolenia stacjonarne — Nicole Bukiej">
+  <meta property="og:description" content="Uczę pracy bez przedłużania, czystego manicure i stylizacji, która jest trwała oraz bezpieczna dla naturalnej płytki.">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:type" content="website">
+---
+{% set pageHero = stacjonarne.hero %}
+{% include "home/hero.njk" %}
+<section class="section-py" id="programy" aria-labelledby="stacjonarne-list">
+    <div class="container">
+        <h2 class="sr-only" id="stacjonarne-list">Programy szkoleń stacjonarnych</h2>
+        <div class="nicole-grid nicole-grid-cols-2">
+            {% for course in stacjonarne.courses %}
+            <article class="card home-offer__card">
+                <p class="nicole-eyebrow">{{ course.meta }}</p>
+                <h2 class="home-offer__name">{{ course.title }}</h2>
+                <p>{{ course.lead }}</p>
+                <a class="home-offer__link" href="szkolenia-stacjonarne-{{ course.slug }}.html">{{ stacjonarne.ctaLabel }}</a>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% include "home/cta.njk" %}

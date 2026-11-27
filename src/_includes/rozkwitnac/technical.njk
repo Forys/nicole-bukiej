@@ -1,0 +1,25 @@
+{% from "ui/macros.njk" import sectionHeader, checkList, cardGrid, mediaFrame %}
+<section class="section-py split-section pattern-band" id="filar-techniczny" aria-labelledby="rozkwitnac-tech-title">
+    <div class="container">
+        <div class="panel-card split-section__grid">
+            {{ mediaFrame(rozkwitnac.technical.image, rozkwitnac.technical.imageAlt) }}
+            <div class="split-section__copy">
+                {{ sectionHeader(
+                    id="rozkwitnac-tech-title",
+                    title=rozkwitnac.technical.title,
+                    subtitle=rozkwitnac.technical.subtitle,
+                    lead=rozkwitnac.technical.lead,
+                    class="section-header--sm",
+                    align="start"
+                ) }}
+                {{ checkList(rozkwitnac.technical.items, rozkwitnac.technical.listLabel) }}
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section-py section-py--tight" aria-labelledby="rozkwitnac-plan-title">
+    <div class="container">
+        <h3 class="section-title plan-title" id="rozkwitnac-plan-title">{{ rozkwitnac.technical.planTitle }}</h3>
+        {{ cardGrid(rozkwitnac.technical.sessions, "nicole-grid-cols-2", "rozkwitnac-sessions") }}
+    </div>
+</section>

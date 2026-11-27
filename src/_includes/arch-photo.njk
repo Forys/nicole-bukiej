@@ -1,0 +1,8 @@
+{% macro archPhoto(src, alt="", position=false, className="", width=480, height=600) %}
+<div class="arch-photo{% if className %} {{ className }}{% endif %}">
+    <span class="arch-photo__glow" aria-hidden="true"></span>
+    <div class="arch-photo__frame">
+        <img class="arch-photo__img" src="{{ src }}" alt="{{ alt }}" width="{{ width }}" height="{{ height }}"{% if position %} style="object-position: {{ position }}"{% endif %}>
+    </div>
+</div>
+{% endmacro %}

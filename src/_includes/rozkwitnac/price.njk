@@ -1,0 +1,17 @@
+{% from "ui/macros.njk" import sectionHeader %}
+<article class="enroll-card enroll-card--ice">
+    {{ sectionHeader(
+        id="rozkwitnac-price-title",
+        title=rozkwitnac.price.kicker,
+        class="section-header--sm",
+        align="start"
+    ) }}
+    <p class="nicole-eyebrow">{{ rozkwitnac.price.title }}</p>
+    <p class="price-amount">{{ rozkwitnac.price.amount }} <small>{{ rozkwitnac.price.unit }}</small></p>
+    <p class="pricing-subtitle">{{ rozkwitnac.price.vat }}</p>
+    {% if rozkwitnac.price.cta %}
+    <a class="btn" href="{{ rozkwitnac.price.cta.href }}">{{ rozkwitnac.price.cta.label }}</a>
+    {% endif %}
+    <p class="price-once">{{ rozkwitnac.price.once }}</p>
+    <p class="pricing-subtitle">{{ rozkwitnac.price.note }}</p>
+</article>

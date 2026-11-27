@@ -1,0 +1,28 @@
+---
+layout: layouts/base.njk
+title: Nicole Bukiej — Akademia świadomej stylizacji
+permalink: /index.html
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-home
+extra_css: <link rel="stylesheet" href="css/pages/home.css">
+extra_js: <script src="js/reviews-slider.js"></script>
+extra_head: |
+  <meta property="og:title" content="Nicole Bukiej — Akademia świadomej stylizacji">
+  <meta property="og:description" content="Poznaj programy szkoleniowe oparte na szacunku do naturalnej płytki, czystości pracy i dbałości o każdy detal.">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+---
+{% include "home/hero.njk" %}
+{% include "home/about.njk" %}
+{% include "home/offer.njk" %}
+{% set sliderKicker = home.reviews.kicker %}
+{% set sliderTitle = home.reviews.title %}
+{% set sliderId = "opinie" %}
+{% include "swiadomy/reviews-slider.njk" %}
+{% include "home/cta.njk" %}
+{% include "home/instagram.njk" %}
+{% include "home/gift.njk" %}

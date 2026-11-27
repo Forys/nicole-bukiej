@@ -1,0 +1,24 @@
+<section class="section-py{% if offerCards.alt %} bg-light{% endif %}"{% if offerCards.id %} id="{{ offerCards.id }}"{% endif %} aria-labelledby="{{ offerCards.headingId }}">
+    <div class="container">
+        {% if offerCards.title %}
+        <header class="section-header section-header--md">
+            {% if offerCards.kicker %}<p class="font-script section-kicker">{{ offerCards.kicker }}</p>{% endif %}
+            <h2 class="section-title" id="{{ offerCards.headingId }}">{{ offerCards.title }}</h2>
+            {% if offerCards.lead %}<p class="lead-text rozkwitnac-lead">{{ offerCards.lead }}</p>{% endif %}
+        </header>
+        {% endif %}
+        <div class="nicole-grid {{ offerCards.grid if offerCards.grid else 'nicole-grid-cols-2' }}">
+            {% for item in offerCards.items %}
+            <article class="card home-offer__card">
+                {% if item.kicker %}<p class="nicole-eyebrow">{{ item.kicker }}</p>{% endif %}
+                {% if item.meta %}<p class="nicole-eyebrow">{{ item.meta }}</p>{% endif %}
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                {% if item.body %}<p>{{ item.body }}</p>{% endif %}
+                {% if item.href %}
+                <a class="home-offer__link" href="{{ item.href }}">{{ item.cta if item.cta else offerCards.cta }}</a>
+                {% endif %}
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

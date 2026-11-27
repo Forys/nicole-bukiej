@@ -1,0 +1,12 @@
+{
+  "ariaLabel": "Główne",
+  "items": [
+    { "id": "o-mnie", "label": "O mnie", "href": "o-mnie.html" },
+    { "id": "stacjonarne", "label": "Szkolenia stacjonarne", "href": "szkolenia-stacjonarne.html" },
+    { "id": "online", "label": "Szkolenia online", "href": "szkolenia-online.html" },
+    { "id": "rozkwitnac", "label": "Projekt Pozwól Sobie Rozkwitnąć", "href": "projekt-pozwol-sobie-rozkwitnac.html" },
+    { "id": "marketing", "label": "Kursy marketingowe", "href": "kursy-marketingowe.html" },
+    { "id": "kontakt", "label": "Kontakt", "href": "kontakt.html" }
+  ],
+  "cta": { "label": "Zapisz się", "href": "zapisz-sie.html" }
+}

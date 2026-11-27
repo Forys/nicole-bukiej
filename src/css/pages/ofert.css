@@ -1,0 +1,38 @@
+@import url("about.css");
+@import url("../swiadomy/packages.css");
+
+.home-hero--start .nicole-eyebrow {
+  margin-bottom: var(--space-6);
+}
+
+.rozkwitnac-lead {
+  margin-inline: auto;
+  margin-top: var(--space-4);
+  text-align: center;
+}
+
+.rozkwitnac-list {
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+.container-narrow .lead-text {
+  max-width: none;
+}
+
+.container-narrow .section-title,
+.container-narrow .section-kicker {
+  margin-bottom: var(--space-4);
+}
+
+.container-narrow .btn {
+  margin: var(--space-6) 0 var(--space-8);
+}
+
+.kontakt-form-note {
+  margin-top: var(--space-8);
+}
+
+.pricing-list {
+  width: 100%;
+}

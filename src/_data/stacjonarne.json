@@ -1,0 +1,166 @@
+{
+  "hero": {
+    "kicker": "Szkolenia stacjonarne",
+    "title": "Nauka, która zostaje na zawsze",
+    "lead": "Uczę pracy bez przedłużania, czystego manicure i stylizacji, która jest trwała oraz bezpieczna dla naturalnej płytki. Każde szkolenie odbywa się w kameralnej grupie, z pełnym zaangażowaniem i praktyką na modelkach.",
+    "cta": { "label": "Poznaj programy ↓", "href": "#programy" },
+    "portrait": "assets/PHOTO-2026-10-20-15-43-37.jpg",
+    "portraitAlt": "Nicole Bukiej",
+    "portraitPosition": "48% 18%"
+  },
+  "ctaLabel": "Poznaj program i zapisz się",
+  "courses": [
+    {
+      "slug": "3-dniowe",
+      "title": "Szkolenia 3-dniowe",
+      "meta": "3 dni · 24 godziny praktyki",
+      "lead": "Kompletna transformacja techniki — od fundamentów po zaawansowaną stylizację.",
+      "intro": "Trzy dni intensywnej, świadomej pracy. To szkolenie dla stylistek, które chcą przebudować swoją technikę od podstaw i wyjść z pełnym warsztatem czystej, trwałej stylizacji.",
+      "program": [
+        {
+          "title": "Dzień 1 — Fundamenty i czystość pracy",
+          "items": [
+            "Anatomia naturalnej płytki i zasady pracy bez przedłużania",
+            "Perfekcyjny manicure — przygotowanie skórek krok po kroku",
+            "Dobór frezów i technika pracy bez uszkodzeń",
+            "Praca na modelce: czyste przygotowanie płytki"
+          ]
+        },
+        {
+          "title": "Dzień 2 — Stylizacja i trwałość",
+          "items": [
+            "Budowa idealnej architektury paznokcia",
+            "Aplikacja produktu przy samej skórce — bez zalania",
+            "Najczęstsze błędy powodujące odpryski i jak ich unikać",
+            "Praca na modelce: pełna stylizacja pod nadzorem"
+          ]
+        },
+        {
+          "title": "Dzień 3 — Mistrzowski detal i biznes",
+          "items": [
+            "Fotografia prac i budowanie portfolio",
+            "Wycena usług i rozmowa z klientką",
+            "Indywidualna analiza Twoich prac",
+            "Egzamin praktyczny i wręczenie certyfikatów"
+          ]
+        }
+      ],
+      "sala": [
+        "Kameralna grupa — maksymalnie 6 uczestniczek",
+        "Wszystkie materiały i produkty na miejscu",
+        "Modelki zapewnione przez akademię",
+        "Kawa, przekąski i lunch w cenie",
+        "Certyfikat ukończenia oraz pakiet materiałów do nauki"
+      ],
+      "tips": [
+        "Przyjedź dzień wcześniej, jeśli masz daleko — zaczynamy punktualnie o 9:00 i pierwszy dzień jest intensywny.",
+        "Zabierz własną frezarkę, jeśli ją masz — nauczysz się pracować na swoim sprzęcie.",
+        "Przygotuj paznokcie naturalne, bez stylizacji — będziemy pracować także na sobie.",
+        "Ubierz się wygodnie, ale schludnie — czeka Cię dużo praktyki przy stole."
+      ],
+      "related": ["2-dniowe", "1-dniowe", "indywidualne"]
+    },
+    {
+      "slug": "2-dniowe",
+      "title": "Szkolenia 2-dniowe",
+      "meta": "2 dni · 16 godzin praktyki",
+      "lead": "Dwa dni skupionej praktyki — podnieś jakość i tempo swojej pracy.",
+      "intro": "Idealny balans między intensywnością a czasem. Dwa dni, podczas których dopracujesz technikę, przyspieszysz pracę i nauczysz się stylizacji, która trzyma się tygodniami.",
+      "program": [
+        {
+          "title": "Dzień 1 — Technika i precyzja",
+          "items": [
+            "Czysty manicure i przygotowanie płytki bez uszkodzeń",
+            "Architektura paznokcia dopasowana do dłoni klientki",
+            "Aplikacja produktu blisko skórek — technika krok po kroku",
+            "Praca na modelce pod okiem Nicole"
+          ]
+        },
+        {
+          "title": "Dzień 2 — Tempo i perfekcja",
+          "items": [
+            "Jak skrócić czas stylizacji bez utraty jakości",
+            "Poprawki i naprawa — sytuacje trudne w salonie",
+            "Analiza Twoich prac i indywidualne wskazówki",
+            "Certyfikacja i plan dalszego rozwoju"
+          ]
+        }
+      ],
+      "sala": [
+        "Kameralna grupa — maksymalnie 6 uczestniczek",
+        "Materiały i produkty zapewnione",
+        "Modelki zapewnione przez akademię",
+        "Lunch i przekąski w cenie",
+        "Certyfikat ukończenia"
+      ],
+      "tips": [
+        "Przyjedź wypoczęta — pracujemy intensywnie od pierwszej godziny.",
+        "Zabierz notatnik lub telefon do nagrywania — będzie dużo wiedzy praktycznej.",
+        "Jeśli dojeżdżasz z daleka, rozważ przyjazd dzień wcześniej."
+      ],
+      "related": ["3-dniowe", "1-dniowe", "indywidualne"]
+    },
+    {
+      "slug": "1-dniowe",
+      "title": "Szkolenia 1-dniowe",
+      "meta": "1 dzień · 8 godzin praktyki",
+      "lead": "Jeden dzień, jeden temat — warsztat doskonalący konkretną umiejętność.",
+      "intro": "Skoncentrowany warsztat dla stylistek, które chcą podszlifować jeden obszar: perfekcyjny french, czysty manicure lub szybką stylizację salonową. Maksimum praktyki w jeden dzień.",
+      "program": [
+        {
+          "title": "Program dnia",
+          "items": [
+            "Teoria w pigułce — tylko to, co naprawdę działa",
+            "Demonstracja techniki na żywo przez Nicole",
+            "Intensywna praktyka na modelce z indywidualnym feedbackiem",
+            "Analiza błędów i plan pracy własnej",
+            "Certyfikat ukończenia warsztatu"
+          ]
+        }
+      ],
+      "sala": [
+        "Kameralna grupa — maksymalnie 8 uczestniczek",
+        "Wszystkie materiały na miejscu",
+        "Modelka zapewniona przez akademię",
+        "Kawa i przekąski w cenie"
+      ],
+      "tips": [
+        "Wybierz warsztat dopasowany do Twojego poziomu — napisz do nas, jeśli masz wątpliwości.",
+        "Zabierz swoje narzędzia, jeśli chcesz pracować na własnym sprzęcie.",
+        "Przyjdź 15 minut wcześniej, aby spokojnie się rozgościć."
+      ],
+      "related": ["3-dniowe", "2-dniowe", "indywidualne"]
+    },
+    {
+      "slug": "indywidualne",
+      "title": "Szkolenia indywidualne",
+      "meta": "1–2 dni · program ustalany indywidualnie",
+      "lead": "Program szyty na miarę — tylko Ty i Nicole, w Twoim tempie.",
+      "intro": "Najbardziej ekskluzywna forma nauki. Program budujemy wspólnie, w oparciu o Twoje cele, poziom i tempo pracy. Cała uwaga Nicole należy do Ciebie.",
+      "program": [
+        {
+          "title": "Jak wygląda szkolenie indywidualne",
+          "items": [
+            "Konsultacja przed szkoleniem — określamy Twoje cele i poziom",
+            "Program dopasowany w 100% do Twoich potrzeb",
+            "Praca 1:1 na modelkach z natychmiastową korektą",
+            "Analiza Twojego portfolio i wskazówki biznesowe",
+            "Indywidualny plan rozwoju po szkoleniu"
+          ]
+        }
+      ],
+      "sala": [
+        "Pełna dyspozycyjność Nicole tylko dla Ciebie",
+        "Termin ustalany indywidualnie",
+        "Materiały, produkty i modelki zapewnione",
+        "Certyfikat oraz miesiąc wsparcia online po szkoleniu"
+      ],
+      "tips": [
+        "Przed szkoleniem prześlij zdjęcia swoich prac — dzięki temu program będzie idealnie dopasowany.",
+        "Zapisz pytania i tematy, które chcesz poruszyć — wykorzystamy każdą minutę.",
+        "Szkolenie indywidualne to także świetny moment, aby porozmawiać o rozwoju Twojego biznesu."
+      ],
+      "related": ["3-dniowe", "2-dniowe", "1-dniowe"]
+    }
+  ]
+}

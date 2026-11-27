@@ -1,0 +1,20 @@
+{% set reviewsBlock = reviewsBlock if reviewsBlock else home.reviews %}
+<section class="section-py bg-light" id="opinie" aria-labelledby="home-reviews-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <p class="font-script section-kicker">{{ reviewsBlock.kicker }}</p>
+            <h2 class="section-title" id="home-reviews-title">{{ reviewsBlock.title }}</h2>
+        </header>
+        <div class="{% if reviewsBlock.items | length > 1 %}nicole-grid nicole-grid-cols-3{% else %}home-reviews{% endif %}">
+            {% for item in reviewsBlock.items %}
+            <article class="text-review-card">
+                <div class="review-stars" aria-label="5 na 5 gwiazdek">★★★★★</div>
+                <p class="review-quote">„{{ item.quote }}”</p>
+                <footer class="review-author">
+                    <div class="author-info"><strong>{{ item.name }}</strong></div>
+                </footer>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

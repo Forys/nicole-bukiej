@@ -1,0 +1,11 @@
+<section class="section-py rozkwitnac-venue" aria-labelledby="rozkwitnac-venue-name">
+    <div class="container rozkwitnac-venue__grid">
+        <div>
+            <p class="nicole-eyebrow" id="rozkwitnac-venue-name">{{ rozkwitnac.venue.name }}</p>
+            <p class="lead-text">{{ rozkwitnac.venue.address | safe }}</p>
+        </div>
+        {% if rozkwitnac.venue.legal %}
+        <p class="lead-text rozkwitnac-venue__legal">{{ rozkwitnac.venue.legal }}</p>
+        {% endif %}
+    </div>
+</section>

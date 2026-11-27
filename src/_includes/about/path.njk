@@ -1,0 +1,17 @@
+<section class="section-py bg-light" id="droga" aria-labelledby="about-path-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <p class="font-script section-kicker">{{ about.path.kicker }}</p>
+            <h2 class="section-title" id="about-path-title">{{ about.path.title }}</h2>
+        </header>
+        <ol class="about-path">
+            {% for item in about.path.items %}
+            <li class="about-path__step">
+                <span class="about-path__dot" aria-hidden="true"></span>
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <p>{{ item.body }}</p>
+            </li>
+            {% endfor %}
+        </ol>
+    </div>
+</section>

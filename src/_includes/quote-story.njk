@@ -1,0 +1,44 @@
+{% set story = quoteStory if quoteStory else {} %}
+{% set storyHeadingId = story.headingId if story.headingId else (story.id + "-title" if story.id else "quote-story-title") %}
+<section class="section-py quote-story{% if story.class %} {{ story.class }}{% endif %}"{% if story.id %} id="{{ story.id }}"{% endif %}{% if story.title %} aria-labelledby="{{ storyHeadingId }}"{% endif %}>
+    <div class="container">
+        <div class="quote-story__card">
+            {% if story.image %}
+            <figure class="quote-story__media">
+                <img
+                    class="quote-story__img"
+                    src="{{ story.image }}"
+                    alt="{{ story.imageAlt }}"
+                    width="640"
+                    height="800"
+                    {% if story.imagePosition %}style="object-position: {{ story.imagePosition }}"{% endif %}
+                >
+            </figure>
+            {% endif %}
+            <div class="quote-story__copy">
+                {% if story.quote %}
+                <blockquote class="quote-story__blockquote">
+                    <span class="quote-story__ornament" aria-hidden="true">“</span>
+                    <p class="quote-story__quote">„{{ story.quote }}”</p>
+                    {% if story.cite %}
+                    <footer class="quote-story__cite nicole-eyebrow">{{ story.cite }}</footer>
+                    {% endif %}
+                </blockquote>
+                {% endif %}
+                <div class="quote-story__body">
+                    {% if story.kicker %}
+                    <p class="quote-story__kicker">{{ story.kicker }}</p>
+                    {% endif %}
+                    {% if story.title %}
+                    <h2 class="quote-story__title" id="{{ storyHeadingId }}">{{ story.title }}</h2>
+                    {% endif %}
+                    {% for item in story.paragraphs %}
+                    <p class="quote-story__p{% if item.emphasis %} quote-story__p--emphasis{% endif %}">
+                        {% if item.html %}{{ item.html | safe }}{% else %}{{ item.text }}{% endif %}
+                    </p>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

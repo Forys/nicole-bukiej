@@ -1,0 +1,15 @@
+<section class="section-py bg-white">
+    <div class="container-narrow">
+        <header class="section-header section-header--lg">
+            <h2 class="section-title">Najczęstsze pytania:</h2>
+        </header>
+        <div class="faq-accordion">
+            {% for item in swiadomy.faq %}
+            <article class="faq-item">
+                <button type="button" class="faq-question">{{ item.q }} <span class="faq-toggle">+</span></button>
+                <div class="faq-answer"><p>{{ item.a }}</p></div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

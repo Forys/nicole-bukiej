@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Kursy marketingowe — Nicole Bukiej
+permalink: /kursy-marketingowe.html
+navCurrent: marketing
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-ofert
+extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+extra_head: |
+  <meta property="og:title" content="Kursy marketingowe — Nicole Bukiej">
+  <meta property="og:description" content="Sama perfekcyjna technika to dziś za mało, by wypełnić kalendarz. Zgłoś zainteresowanie pierwszą edycją.">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:type" content="website">
+---
+{% set pageHero = marketing.hero %}
+{% include "home/hero.njk" %}
+{% include "home/cta.njk" %}

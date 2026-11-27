@@ -1,0 +1,18 @@
+{% from "ui/macros.njk" import sectionHeader, checkList %}
+<section class="section-py outcomes-band pattern-band" aria-labelledby="rozkwitnac-outcomes-title">
+    <div class="container">
+        {{ sectionHeader(
+            id="rozkwitnac-outcomes-title",
+            title=rozkwitnac.outcomes.title,
+            class="section-header--sm"
+        ) }}
+        <div class="nicole-grid nicole-grid-cols-2">
+            {% for col in rozkwitnac.outcomes.columns %}
+            <article class="outcome-card{% if loop.last %} outcome-card--mint{% endif %}">
+                <h3 class="card__title">{{ col.title }}</h3>
+                {{ checkList(col.items) }}
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

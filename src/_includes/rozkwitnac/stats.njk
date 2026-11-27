@@ -1,0 +1,9 @@
+<div class="container rozkwitnac-stats" aria-label="{{ rozkwitnac.statsNote }}">
+    {% for item in rozkwitnac.stats %}
+    <div class="rozkwitnac-stats__item">
+        <p class="rozkwitnac-stats__n">{{ item.n }}</p>
+        <p class="rozkwitnac-stats__label">{{ item.label }}</p>
+    </div>
+    {% endfor %}
+</div>
+<p class="nicole-eyebrow rozkwitnac-stats__note">{{ rozkwitnac.statsNote }}</p>

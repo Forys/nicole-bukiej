@@ -1,0 +1,128 @@
+{
+  "offerPlaceholderNote": "Opisy czterech kart oferty są placeholderem z mockupu Lovable — do podmiany.",
+  "hero": {
+    "kicker": "Akademia świadomej stylizacji",
+    "title": "Czyste, trwałe i estetyczne stylizacje.",
+    "lead": "Poznaj programy szkoleniowe oparte na szacunku do naturalnej płytki, czystości pracy i dbałości o każdy detal.",
+    "cta": { "label": "Poznaj ofertę szkoleń ↓", "href": "#oferta" },
+    "portrait": "assets/PHOTO-2026-10-20-15-42-29.jpg",
+    "portraitAlt": "Nicole Bukiej"
+  },
+  "about": {
+    "kicker": "O mnie",
+    "quote": "Wierzę, że idealna stylizacja zaczyna się od zdrowej, naturalnej płytki. Uczę, jak pracować czysto, bezpiecznie i z najwyższą dbałością o detal, aby każda praca była wizytówką Twojego salonu.",
+    "name": "Nicole",
+    "portrait": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
+    "portraitAlt": "Nicole Bukiej",
+    "portraitPosition": "48% 18%",
+    "more": { "label": "Więcej o mnie", "href": "o-mnie.html" }
+  },
+  "offer": {
+    "kicker": "Oferta",
+    "title": "Wybierz swoją drogę",
+    "note": "Zainwestuj w swój rozwój bez kompromisów. Oferujemy wygodne płatności ratalne na wszystkie szkolenia.",
+    "cta": "Poznaj szczegóły",
+    "items": [
+      {
+        "title": "Szkolenia Stacjonarne",
+        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "href": "szkolenia-stacjonarne.html",
+        "image": "assets/PHOTO-2026-10-20-15-43-37.jpg",
+        "imageAlt": "Nicole Bukiej podczas szkolenia stacjonarnego",
+        "imagePosition": "48% 18%"
+      },
+      {
+        "title": "Szkolenia Online",
+        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "href": "szkolenia-online.html",
+        "image": "assets/szkolenia-online-hero.jpg",
+        "imageAlt": "Nauka online — stanowisko pracy stylistki",
+        "imagePosition": "58% 42%"
+      },
+      {
+        "title": "Projekt Pozwól Sobie Rozkwitnąć",
+        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "href": "projekt-pozwol-sobie-rozkwitnac.html",
+        "image": "assets/rozkwitnac-hero.jpg",
+        "imageAlt": "Nicole Bukiej — projekt Rozkwitnąć",
+        "imagePosition": "52% 22%"
+      },
+      {
+        "title": "Kursy Marketingowe",
+        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "href": "kursy-marketingowe.html",
+        "image": "assets/PHOTO-2026-10-20-15-43-36.jpg",
+        "imageAlt": "Detal stylizacji — dbałość o każdy element",
+        "imagePosition": "50% 38%"
+      }
+    ]
+  },
+  "reviews": {
+    "kicker": "Opinie",
+    "title": "Historie moich kursantek",
+    "items": [
+      {
+        "quote": "Nicole zmieniła nie tylko moją technikę, ale też sposób myślenia o jakości. Każdy detal ma teraz znaczenie.",
+        "name": "Aleksandra"
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Twój moment",
+    "title": "Gotowa na kolejny krok?",
+    "button": {
+      "label": "Wybierz termin i zapisz się na szkolenie",
+      "href": "zapisz-sie.html"
+    },
+    "image": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
+    "imageAlt": "Nicole Bukiej"
+  },
+  "instagram": {
+    "kicker": "Instagram",
+    "title": "Zajrzyj do mojego świata",
+    "href": "https://www.instagram.com/nicole.bukiej/",
+    "images": [
+      {
+        "src": "assets/ig-darmowa-lekcja.jpg",
+        "alt": "Rolka Nicole — darmowa lekcja manicure",
+        "caption": "Darmowa lekcja",
+        "script": "Manicure",
+        "href": "https://www.instagram.com/nicole.bukiej/reel/Dew5KV_KBna/"
+      },
+      {
+        "src": "assets/ig-metamorfoza.jpg",
+        "alt": "Rolka Nicole — metamorfoza paznokci",
+        "caption": "Metamorfoza",
+        "href": "https://www.instagram.com/nicole.bukiej/reel/Deb9XgWqY_s/"
+      },
+      {
+        "src": "assets/ig-upraszczam.jpg",
+        "alt": "Rolka Nicole — upraszczam to, co inni komplikują",
+        "caption": "Upraszczam",
+        "href": "https://www.instagram.com/nicole.bukiej/reel/Dbd69BbKZN4/"
+      },
+      {
+        "src": "assets/ig-kiwi-manicure.jpg",
+        "alt": "Rolka Nicole — co łączy kiwi i manicure",
+        "caption": "Co łączy kiwi i",
+        "script": "Manicure",
+        "href": "https://www.instagram.com/nicole.bukiej/reel/DfPkS1btb5N/"
+      },
+      {
+        "src": "assets/ig-darmowa-lekcja-2.jpg",
+        "alt": "Rolka Nicole — odbierz darmową lekcję manicure",
+        "caption": "Darmowa lekcja",
+        "script": "Manicure",
+        "href": "https://www.instagram.com/nicole.bukiej/reel/DfFdVE0K6zH/"
+      }
+    ]
+  },
+  "gift": {
+    "kicker": "Prezent od Nicole",
+    "title": "Odbierz darmowy poradnik",
+    "lead": "Zostaw swój e-mail i pobierz ekskluzywny materiał, który wzniesie Twoje stylizacje na wyższy poziom.",
+    "emailLabel": "Adres e-mail",
+    "placeholder": "E-mail",
+    "submit": "Pobierz teraz"
+  }
+}

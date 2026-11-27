@@ -1,0 +1,15 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-banner);
+  padding: var(--space-4) var(--container-pad) var(--space-2);
+  background: linear-gradient(var(--color-white) 70%, transparent);
+}
+
+body:has(main > .home-hero--backdrop:first-child) .header,
+body:has(main > .home-hero--bloom:first-child) .header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  background: transparent;
+}

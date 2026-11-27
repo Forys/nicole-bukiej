@@ -1,0 +1,16 @@
+{% from "ui/macros.njk" import sectionHeader %}
+<div class="enroll-card">
+    {{ sectionHeader(
+        id="rozkwitnac-dates-title",
+        title=rozkwitnac.dates.title,
+        class="section-header--sm",
+        align="start"
+    ) }}
+    <ul class="date-list">
+        {% for item in rozkwitnac.dates.items %}
+        <li>{{ item.body }}</li>
+        {% endfor %}
+    </ul>
+    <p class="lead-text">{{ rozkwitnac.dates.note }}</p>
+    <p class="payment-note">{{ rozkwitnac.dates.disclaimer }}</p>
+</div>

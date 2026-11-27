@@ -1,0 +1,13 @@
+<section class="section-py bg-light">
+    <div class="container text-center">
+        <h2 class="section-title section-title--skins mb-8">{{ swiadomy.skins.title }}</h2>
+        <div class="skins-slider-wrapper">
+            <div class="skins-slider">
+                {% for img in swiadomy.skins.images %}
+                <img src="{{ img.src }}" alt="{{ img.alt }}" class="skin-slide-img">
+                {% endfor %}
+            </div>
+            <p class="text-muted skins-hint">{{ swiadomy.skins.hint }}</p>
+        </div>
+    </div>
+</section>

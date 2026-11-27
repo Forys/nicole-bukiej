@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "kicker": "O mnie",
+    "scriptKicker": true,
+    "title": "Perła powstaje z cierpliwości.",
+    "lead": "Jestem Nicole — edukatorką, dla której stylizacja paznokci to rzemiosło oparte na wiedzy, świadomości i szacunku do naturalnej płytki.",
+    "portrait": "assets/PHOTO-2026-10-20-15-43-38 - obrocone.png",
+    "portraitAlt": "Nicole Bukiej",
+    "portraitPosition": "50% 18%"
+  },
+  "philosophy": {
+    "id": "filozofia",
+    "kicker": "Moja filozofia",
+    "quote": "Wierzę, że idealna stylizacja zaczyna się od zdrowej, naturalnej płytki. Uczę, jak pracować czysto, bezpiecznie i z najwyższą dbałością o detal, aby każda praca była wizytówką Twojego salonu.",
+    "name": "Nicole",
+    "portrait": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
+    "portraitAlt": "Nicole Bukiej",
+    "portraitPosition": "48% 18%"
+  },
+  "pillars": {
+    "kicker": "W co wierzę",
+    "title": "Trzy filary mojej pracy",
+    "items": [
+      {
+        "n": "01",
+        "title": "Zdrowie naturalnej płytki",
+        "body": "Każda stylizacja zaczyna od diagnozy i ochrony płytki. Uczę, jak pracować bez uszkodzeń i budować zaufanie klientek."
+      },
+      {
+        "n": "02",
+        "title": "Czystość pracy",
+        "body": "Precyzja, higiena i powtarzalność to podstawa mistrzostwa. Pokazuję system, który pozwala utrzymać najwyższy standard."
+      },
+      {
+        "n": "03",
+        "title": "Detal i estetyka",
+        "body": "Różnica między dobrą a wybitną pracą tkwi w detalach. Uczę dostrzegać je i świadomie je kształtować."
+      }
+    ]
+  },
+  "path": {
+    "kicker": "Moja droga",
+    "title": "Od pierwszej stylizacji do akademii",
+    "items": [
+      {
+        "title": "Początek",
+        "body": "Pierwsze kroki w branży i odkrycie, że stylizacja to rzemiosło wymagające wiedzy, nie tylko talentu."
+      },
+      {
+        "title": "Mistrzostwo",
+        "body": "Lata praktyki i ciągłej edukacji za granicą, by zbudować własną, powtarzalną metodologię pracy."
+      },
+      {
+        "title": "Akademia",
+        "body": "Powstanie programów szkoleniowych, które przekazują wiedzę w sposób ustrukturyzowany i przystępny."
+      }
+    ]
+  }
+}

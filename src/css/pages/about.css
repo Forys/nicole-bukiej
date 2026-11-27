@@ -1,0 +1,61 @@
+@import url("home.css");
+
+.about-path {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-10);
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .about-path {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+  }
+
+  .about-path::before {
+    content: "";
+    position: absolute;
+    top: 0.7rem;
+    left: 8%;
+    right: 8%;
+    height: 1px;
+    background: var(--color-border);
+  }
+}
+
+.about-path__step {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  position: relative;
+  z-index: var(--z-base);
+}
+
+@media (min-width: 768px) {
+  .about-path__step {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.about-path__dot {
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: var(--radius-circle);
+  background: var(--color-espresso);
+  box-shadow: 0 0 0 6px var(--color-beige-light);
+  flex-shrink: 0;
+}
+
+.about-path__step p {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-muted);
+  margin: 0;
+  max-width: 22rem;
+}

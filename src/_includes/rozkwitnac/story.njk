@@ -1,0 +1,21 @@
+<section class="section-py rozkwitnac-story" id="historia" aria-labelledby="rozkwitnac-story-title">
+    <div class="container rozkwitnac-story__grid">
+        <div class="embed-wrapper">
+            <iframe
+                class="embed-wrapper__frame"
+                src="https://www.youtube-nocookie.com/embed/{{ rozkwitnac.story.videoId }}?rel=0"
+                title="{{ rozkwitnac.story.videoTitle }}"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+            ></iframe>
+        </div>
+        <div class="rozkwitnac-story__copy">
+            <h2 class="section-title" id="rozkwitnac-story-title">{{ rozkwitnac.story.title }}</h2>
+            {% for p in rozkwitnac.story.paragraphs %}
+            <p class="lead-text">{{ p | safe }}</p>
+            {% endfor %}
+            <a class="btn" href="{{ rozkwitnac.story.cta.href }}">{{ rozkwitnac.story.cta.label }}</a>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,43 @@
+<section id="pakiety" class="section-py bg-white">
+    <div class="container">
+        <header class="section-header section-header--lg">
+            <h2 class="section-title section-title--xl">{{ swiadomy.packages.title }}</h2>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-3 pricing-grid">
+            {% for pack in swiadomy.packages.items %}
+            <article class="pricing-card{% if pack.modifier %} pricing-card--{{ pack.modifier }}{% endif %}">
+                {% if pack.bow %}<img src="{{ pack.bow }}" class="premium-bow-pin" alt="">{% endif %}
+                {% if pack.badge %}
+                <div class="badge badge-{{ pack.modifier }}">{{ pack.badge }}</div>
+                {% endif %}
+                <header class="pricing-header">
+                    <h3 class="pricing-name">{{ pack.name }}</h3>
+                    {% if pack.script %}<p class="font-script pricing-script">{{ pack.script }}</p>{% endif %}
+                    <div class="pricing-price">{{ pack.price }} <small>zł + VAT</small></div>
+                    {% if pack.was %}<p class="price-was">{{ pack.was }}</p>{% endif %}
+                    {% if pack.savings %}
+                    <div class="badge-savings"><p>{{ pack.savings }}</p></div>
+                    {% endif %}
+                    <p class="pricing-subtitle">{{ pack.subtitle }}</p>
+                </header>
+                <div class="pricing-body">
+                    <p class="pricing-label">Co otrzymujesz:</p>
+                    <ul class="pricing-list">
+                        {% for feat in pack.features %}
+                        <li>{{ feat | safe }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                <footer class="pricing-footer">
+                    <a href="#pakiety" class="btn btn-primary nicole-btn-pearl btn--block">{{ swiadomy.packages.cta }}</a>
+                </footer>
+            </article>
+            {% endfor %}
+        </div>
+        <div class="payment-note">
+            <p class="payment-note__title">{{ swiadomy.packages.paymentTitle }}</p>
+            <p>{{ swiadomy.packages.payment }}</p>
+        </div>
+        {% include "swiadomy/comparison.njk" %}
+    </div>
+</section>

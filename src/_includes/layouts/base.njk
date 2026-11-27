@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    {% block extra_css %}{% endblock %}
+    {{ extra_css | safe if extra_css }}
+    {% block extra_head %}{% endblock %}
+    {{ extra_head | safe if extra_head }}
+    <link rel="icon" type="image/png" href="{{ site.favicon }}">
+</head>
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+    {% block header %}
+    {% include "header.njk" %}
+    {% endblock %}
+    <main>
+        {{ content | safe }}
+    </main>
+    {% include "footer.njk" %}
+    {% block extra_js %}{% endblock %}
+    {{ extra_js | safe if extra_js }}
+</body>
+</html>

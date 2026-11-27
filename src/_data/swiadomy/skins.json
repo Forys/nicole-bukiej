@@ -1,0 +1,15 @@
+{
+  "title": "Przykłady skór, które omawiam w szkoleniu",
+  "hint": "Przesuń w bok, aby zobaczyć więcej",
+  "images": [
+    { "src": "assets/skora1.jpeg", "alt": "Skóra 1" },
+    { "src": "assets/skora2.jpg", "alt": "Skóra 2" },
+    { "src": "assets/skora3.jpg", "alt": "Skóra 3" },
+    { "src": "assets/skora4.jpg", "alt": "Skóra 4" },
+    { "src": "assets/skora5.jpg", "alt": "Skóra 5" },
+    { "src": "assets/skora6.jpg", "alt": "Skóra 6" },
+    { "src": "assets/skora7.jpg", "alt": "Skóra 7" },
+    { "src": "assets/skora8.jpeg", "alt": "Skóra 8" },
+    { "src": "assets/skora9.jpeg", "alt": "Skóra 9" }
+  ]
+}

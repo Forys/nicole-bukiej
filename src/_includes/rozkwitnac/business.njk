@@ -1,0 +1,18 @@
+{% from "ui/macros.njk" import sectionHeader, checkList, mediaFrame %}
+<section class="section-py bg-light split-section split-section--flip" id="filar-biznesowy" aria-labelledby="rozkwitnac-biz-title">
+    <div class="container">
+        <div class="panel-card split-section__grid">
+            <div class="split-section__copy">
+                {{ sectionHeader(
+                    id="rozkwitnac-biz-title",
+                    title=rozkwitnac.business.title,
+                    lead=rozkwitnac.business.lead,
+                    class="section-header--sm",
+                    align="start"
+                ) }}
+                {{ checkList(rozkwitnac.business.items) }}
+            </div>
+            {{ mediaFrame(rozkwitnac.business.image, rozkwitnac.business.imageAlt) }}
+        </div>
+    </div>
+</section>

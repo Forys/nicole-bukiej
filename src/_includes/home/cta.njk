@@ -1,0 +1,12 @@
+{% set cta = pageCta if pageCta else home.cta %}
+<section class="final-cta-section"{% if cta.id %} id="{{ cta.id }}"{% endif %} aria-labelledby="home-cta-title">
+    <div class="final-cta-content">
+        <p class="font-script section-kicker home-cta__kicker">{{ cta.kicker }}</p>
+        <h2 class="final-cta-title" id="home-cta-title">{{ cta.title }}</h2>
+        {% if cta.lead %}<p class="lead-text final-cta-lead">{{ cta.lead }}</p>{% endif %}
+        <a class="btn final-cta-btn" href="{{ cta.button.href }}">{{ cta.button.label }}</a>
+    </div>
+    <div class="final-cta-image">
+        <img src="{{ cta.image }}" alt="{{ cta.imageAlt }}">
+    </div>
+</section>

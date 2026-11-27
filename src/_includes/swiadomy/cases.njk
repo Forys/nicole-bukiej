@@ -1,0 +1,34 @@
+<section class="section-py bg-light">
+    <div class="container">
+        <header class="section-header section-header--sm">
+            <h2 class="section-title section-title--md mb-6">{{ swiadomy.cases.title }}</h2>
+            <p class="text-muted lead-text lead-text--muted">{{ swiadomy.cases.leadMuted }}</p>
+            <p class="lead-text lead-text--emphasis">{{ swiadomy.cases.leadEmphasis }}</p>
+        </header>
+        <div class="cases-showcase-wrapper">
+            <div class="cases-track" id="cases-track">
+                {% for img in swiadomy.cases.images %}
+                <article class="case-card">
+                    <div class="case-media"><img src="{{ img.src }}" alt="{{ img.alt }}" loading="lazy"></div>
+                </article>
+                {% endfor %}
+            </div>
+            <div class="cases-dots" id="cases-dots">
+                {% for img in swiadomy.cases.images %}
+                <span class="case-dot{% if loop.first %} is-active{% endif %}" data-index="{{ loop.index0 }}"></span>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="outcome-panel">
+            <h3 class="outcome-panel__title">{{ swiadomy.cases.outcomesTitle }}</h3>
+            <div class="nicole-grid nicole-grid-cols-1">
+                {% for text in swiadomy.cases.outcomes %}
+                <div class="check-item"><img src="assets/kokardka-niebieska.png" alt="" class="check-item__icon"><p>{{ text }}</p></div>
+                {% endfor %}
+            </div>
+            <div class="text-center mt-14">
+                <a href="{{ swiadomy.cases.cta.href }}" class="btn btn-primary nicole-btn-pearl">{{ swiadomy.cases.cta.label }}</a>
+            </div>
+        </div>
+    </div>
+</section>

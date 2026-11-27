@@ -1,0 +1,9 @@
+{
+  "ariaLabel": "Stopka",
+  "links": [
+    { "label": "Kontakt", "href": "kontakt.html" },
+    { "label": "Regulamin", "href": "regulamin.html" },
+    { "label": "Polityka prywatności", "href": "polityka-prywatnosci.html" },
+    { "label": "Instagram", "href": "https://www.instagram.com/", "external": true }
+  ]
+}

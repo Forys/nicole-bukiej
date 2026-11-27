@@ -1,0 +1,26 @@
+{% from "arch-photo.njk" import archPhoto %}
+<section class="section-py" id="oferta" aria-labelledby="home-offer-title">
+    <div class="container home-offer">
+        <header class="home-offer__header">
+            <p class="nicole-eyebrow">{{ home.offer.kicker }}</p>
+            <h2 class="section-title" id="home-offer-title">{{ home.offer.title }}</h2>
+        </header>
+        <div class="home-offer__paths">
+            {% for item in home.offer.items %}
+            <a class="home-offer__path" href="{{ item.href }}">
+                {% if item.image %}
+                <div class="home-offer__path-media">
+                    {{ archPhoto(item.image, item.imageAlt, item.imagePosition, "arch-photo--offer") }}
+                </div>
+                {% endif %}
+                <div class="home-offer__path-body">
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <p>{{ item.body }}</p>
+                <span class="home-offer__cta">{{ home.offer.cta }}</span>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+        <p class="lead-text home-offer__note">{{ home.offer.note }}</p>
+    </div>
+</section>

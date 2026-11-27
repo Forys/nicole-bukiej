@@ -1,0 +1,37 @@
+/* --- Manifest --- */
+.section-manifest {
+  background-color: var(--color-espresso);
+  padding: var(--space-20) var(--container-pad);
+  position: relative;
+  overflow: hidden;
+}
+
+.manifest-bg {
+  position: absolute;
+  top: 0;
+  transform: rotate(-5deg);
+  left: -45%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.25;
+  pointer-events: none;
+  z-index: var(--z-base);
+}
+
+.section-manifest .container {
+  position: relative;
+  z-index: var(--z-raised);
+}
+
+.manifest-title {
+  font-size: var(--fs-manifest);
+  font-weight: 300;
+  color: var(--color-white) !important;
+  margin-bottom: var(--space-5);
+}
+
+.manifest-script {
+  font-size: var(--fs-manifest-script);
+  color: var(--color-beige-warm) !important;
+}

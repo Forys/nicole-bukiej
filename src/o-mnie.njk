@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+title: O mnie — Nicole Bukiej
+permalink: /o-mnie.html
+navCurrent: o-mnie
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-about
+extra_css: <link rel="stylesheet" href="css/pages/about.css">
+extra_head: |
+  <meta property="og:title" content="O mnie — Nicole Bukiej">
+  <meta property="og:description" content="Jestem Nicole — edukatorką, dla której stylizacja paznokci to rzemiosło oparte na wiedzy, świadomości i szacunku do naturalnej płytki.">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+---
+{% set pageHero = about.hero %}
+{% include "home/hero.njk" %}
+{% set quoteBlock = about.philosophy %}
+{% include "home/about.njk" %}
+{% include "about/pillars.njk" %}
+{% include "about/path.njk" %}
+{% include "home/cta.njk" %}

@@ -1,0 +1,41 @@
+---
+layout: layouts/base.njk
+title: Szkolenia online — Nicole Bukiej
+permalink: /szkolenia-online.html
+navCurrent: online
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-ofert
+extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+extra_head: |
+  <meta property="og:title" content="Szkolenia online — Nicole Bukiej">
+  <meta property="og:description" content="Czysta technika. Świadome decyzje. Poznaj kierunki rozwoju, które możesz omówić ze mną bez wychodzenia z domu.">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:type" content="website">
+---
+{% set pageHero = online.hero %}
+{% include "home/hero.njk" %}
+<section class="section-py" id="kierunki" aria-labelledby="online-topics-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <p class="font-script section-kicker">{{ online.topics.kicker }}</p>
+            <h2 class="section-title" id="online-topics-title">{{ online.topics.title }}</h2>
+            <p class="lead-text rozkwitnac-lead">{{ online.topics.lead }}</p>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-3">
+            {% for item in online.topics.items %}
+            <article class="card home-offer__card">
+                <p class="nicole-eyebrow">{{ item.kicker }}</p>
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <p>{{ item.body }}</p>
+                <a class="home-offer__link" href="{{ item.href }}">{{ online.topics.cta }}</a>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% set quoteBlock = online.philosophy %}
+{% include "home/about.njk" %}
+{% set pageCta = online.cta %}
+{% include "home/cta.njk" %}

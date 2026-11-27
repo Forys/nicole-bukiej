@@ -1,0 +1,18 @@
+<footer class="footer" id="kontakt">
+    {% set className = "footer__brand" %}
+    {% set wordmarkClass = "footer__wordmark" %}
+    {% set width = 72 %}
+    {% set height = 72 %}
+    {% include "brand.njk" %}
+
+    <div class="footer__meta">
+        <nav class="footer__nav" aria-label="{{ footer.ariaLabel }}">
+            {% for link in footer.links %}
+            <a class="footer__link" href="{{ link.href }}"{% if link.external %} rel="noopener noreferrer" target="_blank"{% endif %}>{{ link.label }}</a>
+            {% endfor %}
+        </nav>
+        {% if site.copyright %}
+        <p class="footer__copy">{{ site.copyright | safe }}</p>
+        {% endif %}
+    </div>
+</footer>

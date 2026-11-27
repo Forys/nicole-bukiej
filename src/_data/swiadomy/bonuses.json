@@ -1,0 +1,9 @@
+{
+  "title": "Tylko w tej edycji otrzymujesz 2 bonusy",
+  "intro": "(dostępne do pakietu PRO i KOMPLETNY SYSTEM)",
+  "items": [
+    { "src": "assets/okladka.jpeg", "alt": "Okładka kursu Świadomy Manicure", "title": "Świadomy Manicure", "subtitle": "Kurs online" },
+    { "src": "assets/okladka-skrypt1.png", "alt": "Okładka kursu Świadomy Manicure scrypt", "title": "Świadomy Manicure", "subtitle": "(Scrypt techniczny)" },
+    { "src": "assets/okladka-manicure-meski.png", "alt": "Okładka wideo Manicure męski", "title": "Bonus wideo", "subtitle": "(Manicure męski)", "wide": true }
+  ]
+}

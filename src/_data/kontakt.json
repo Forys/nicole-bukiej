@@ -1,0 +1,35 @@
+{
+  "hero": {
+    "kicker": "Kontakt · Nicole Bukiej",
+    "title": "Porozmawiajmy.",
+    "lead": "O Twojej technice. O Twoim biznesie. O kolejnym kroku, który chcesz zrobić.",
+    "align": "start",
+    "cta": { "label": "Napisz do mnie", "href": "https://wa.me/message/5ZTG32TPBETOH1", "external": true }
+  },
+  "talk": {
+    "kicker": "Bezpośrednio ze mną",
+    "title": "Zacznijmy od rozmowy",
+    "lead": "Masz pytanie o szkolenie lub projekt „Pozwól sobie rozkwitnąć”? Opowiedz mi o swoim doświadczeniu i o tym, czego potrzebujesz.",
+    "whatsapp": "Porozmawiaj na WhatsApp",
+    "formNote": "Wolisz zostawić zgłoszenie na szkolenie?",
+    "formCta": "Przejdź do formularza",
+    "formHref": "zapisz-sie.html"
+  },
+  "venue": {
+    "kicker": "Spotkajmy się we Wrocławiu",
+    "title": "NB Centrum Szkoleniowe",
+    "address": "Kryształowa 4B",
+    "city": "Wrocław · Polska",
+    "mapsLabel": "Wyznacz trasę",
+    "mapsHref": "https://www.google.com/maps/search/?api=1&query=NB%20Centrum%20Szkoleniowe%20Kryształowa%204B%20Wrocław"
+  },
+  "paths": {
+    "kicker": "Twoja droga w akademii",
+    "title": "Każdy kolejny krok zaczyna się od Ciebie.",
+    "items": [
+      { "title": "Szkolenia stacjonarne", "href": "szkolenia-stacjonarne.html", "body": "Kameralne grupy, praktyka na modelkach." },
+      { "title": "Szkolenia online", "href": "szkolenia-online.html", "body": "Czysta technika, którą omawiasz ze mną zdalnie." },
+      { "title": "Kursy marketingowe", "href": "kursy-marketingowe.html", "body": "Marka, cennik i Instagram, który sprzedaje." }
+    ]
+  }
+}

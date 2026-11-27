@@ -1,0 +1,19 @@
+{% from "arch-photo.njk" import archPhoto %}
+{% set aboutBlock = quoteBlock if quoteBlock else home.about %}
+<section class="section-py bg-white" id="{{ aboutBlock.id if aboutBlock.id else 'o-mnie' }}" aria-labelledby="home-about-kicker">
+    <div class="container home-about">
+        <div class="home-about__media">
+            {{ archPhoto(aboutBlock.portrait, aboutBlock.portraitAlt, aboutBlock.portraitPosition, "arch-photo--sm") }}
+        </div>
+        <div class="home-about__copy">
+            <p class="nicole-eyebrow" id="home-about-kicker">{{ aboutBlock.kicker }}</p>
+            <blockquote class="home-about__quote">
+                <p>„{{ aboutBlock.quote }}”</p>
+            </blockquote>
+            <p class="home-about__name">{{ aboutBlock.name }}</p>
+            {% if aboutBlock.more %}
+            <a class="home-offer__link" href="{{ aboutBlock.more.href }}">{{ aboutBlock.more.label }}</a>
+            {% endif %}
+        </div>
+    </div>
+</section>

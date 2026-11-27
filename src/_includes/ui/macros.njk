@@ -1,0 +1,80 @@
+{% macro sectionHeader(id, title, kicker=false, subtitle=false, lead=false, titleScript=false, class="section-header--md", align=false) %}
+<header class="section-header {{ class }}{% if align %} section-header--{{ align }}{% endif %}">
+    {% if kicker %}
+    <p class="font-script section-kicker">{{ kicker }}</p>
+    {% endif %}
+    <h2 class="section-title{% if titleScript %} section-title--script{% endif %}" id="{{ id }}">{{ title }}</h2>
+    {% if subtitle %}
+    <p class="font-script section-kicker section-kicker--after">{{ subtitle }}</p>
+    {% endif %}
+    {% if lead %}
+    <p class="lead-text">{{ lead }}</p>
+    {% endif %}
+</header>
+{% endmacro %}
+
+{% macro card(item) %}
+<article class="card card--stack">
+    {% if item.n %}
+    <span class="card__pearl" aria-hidden="true">
+        <img class="card__pearl-img" src="assets/rozkwitnac/perla-soft.webp" alt="" width="80" height="80">
+    </span>
+    {% endif %}
+    {% if item.label %}
+    <p class="nicole-eyebrow">{{ item.label }}</p>
+    {% endif %}
+    {% if item.title %}
+    <h3 class="card__title">{{ item.title }}</h3>
+    {% endif %}
+    {% if item.body %}
+    <p class="card__body">{{ item.body }}</p>
+    {% endif %}
+</article>
+{% endmacro %}
+
+{% macro cardGrid(items, cols="nicole-grid-cols-2", class="") %}
+<div class="nicole-grid {{ cols }} {{ class }}">
+    {% for item in items %}
+    {{ card(item) }}
+    {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro checkList(items, label=false, class="") %}
+{% if label %}
+<p class="pricing-label">{{ label }}</p>
+{% endif %}
+<ul class="check-list {{ class }}">
+    {% for item in items %}
+    {% if item.title %}
+    <li>
+        <strong>{{ item.title }}</strong>
+        {% if item.body %}<span>{{ item.body }}</span>{% endif %}
+    </li>
+    {% else %}
+    <li>{{ item }}</li>
+    {% endif %}
+    {% endfor %}
+</ul>
+{% endmacro %}
+
+{% macro mediaFrame(src, alt, class="") %}
+<figure class="media-frame {{ class }}">
+    <img class="media-frame__img" src="{{ src }}" alt="{{ alt }}" width="720" height="900">
+</figure>
+{% endmacro %}
+
+{% macro deco(kind) %}
+{% if kind == "pearls-left" %}
+{% set file = "perly-left.webp" %}
+{% elif kind == "pearls-right" %}
+{% set file = "perly-right.webp" %}
+{% elif kind == "flower" %}
+{% set file = "kwiat.webp" %}
+{% elif kind == "flowers" %}
+{% set file = "kwiaty.webp" %}
+{% else %}
+{% set file = "klip.webp" %}
+{% endif %}
+<img class="deco deco--{{ kind }}" src="assets/rozkwitnac/{{ file }}" alt="" aria-hidden="true">
+{% endmacro %}

@@ -1,0 +1,103 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: stacjonarne.courses
+  size: 1
+  alias: course
+permalink: "/szkolenia-stacjonarne-{{ course.slug }}.html"
+eleventyComputed:
+  title: "{{ course.title }} — Nicole Bukiej"
+navCurrent: stacjonarne
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-ofert
+extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+extra_head: |
+  <meta property="og:title" content="Szkolenia stacjonarne — Nicole Bukiej">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:type" content="website">
+---
+{% set pageHero = {
+  kicker: "Szkolenia stacjonarne",
+  title: course.title,
+  lead: course.intro,
+  meta: course.meta,
+  align: "start",
+  cta: { label: "Zapisz się", href: "zapisz-sie.html" }
+} %}
+{% include "home/hero.njk" %}
+
+<section class="section-py bg-light" id="program" aria-labelledby="course-program-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <h2 class="section-title" id="course-program-title">Program szkolenia</h2>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-2">
+            {% for day in course.program %}
+            <article class="card home-offer__card">
+                <h3 class="home-offer__name">{{ day.title }}</h3>
+                <ul class="pricing-list">
+                    {% for item in day.items %}
+                    <li>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="section-py" id="sala" aria-labelledby="course-sala-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <h2 class="section-title" id="course-sala-title">Co Cię czeka na sali</h2>
+        </header>
+        <ul class="pricing-list rozkwitnac-list">
+            {% for item in course.sala %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+
+<section class="section-py bg-light" id="rady" aria-labelledby="course-tips-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <h2 class="section-title" id="course-tips-title">Rady przed przyjazdem</h2>
+        </header>
+        <ul class="pricing-list rozkwitnac-list">
+            {% for item in course.tips %}
+            <li>{{ item }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+
+{% set pageCta = {
+  kicker: "Zapisz się",
+  title: course.title,
+  button: { label: "Przejdź do formularza", href: "zapisz-sie.html" },
+  image: "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
+  imageAlt: "Nicole Bukiej"
+} %}
+{% include "home/cta.njk" %}
+
+<section class="section-py" aria-labelledby="course-related-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <h2 class="section-title" id="course-related-title">Zobacz także</h2>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-3">
+            {% for other in stacjonarne.courses %}
+            {% if other.slug in course.related %}
+            <article class="card home-offer__card">
+                <p class="nicole-eyebrow">{{ other.meta }}</p>
+                <h3 class="home-offer__name">{{ other.title }}</h3>
+                <a class="home-offer__link" href="szkolenia-stacjonarne-{{ other.slug }}.html">Poznaj program</a>
+            </article>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+</section>

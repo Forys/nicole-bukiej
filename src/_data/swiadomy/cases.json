@@ -1,0 +1,19 @@
+{
+  "title": "Jedna technika. Różne skóry. Zero pracy na oślep.",
+  "leadMuted": "I nie interesuje mnie wyłącznie to, jak skóra wygląda minutę po manicure.",
+  "leadEmphasis": "Interesuje mnie, z jaką skórą klientka wróci do Ciebie za kilka tygodni.",
+  "images": [
+    { "src": "assets/case-01-triptych.jpg", "alt": "Przypadek 01" },
+    { "src": "assets/case-03-duo.jpg", "alt": "Przypadek 02 - dwa kadry" },
+    { "src": "assets/case-02-triptych.jpg", "alt": "Przypadek 03" }
+  ],
+  "outcomesTitle": "Po tym szkoleniu:",
+  "outcomes": [
+    "Pracujesz bezpiecznie i z większą pewnością siebie. Wiesz co robisz, dlaczego to robisz i kiedy powinnaś skończyć opracowanie.",
+    "Uzyskasz czysty, minimalistyczny manicure, bez nadmiernej ingerencji, w którym skóra wygląda zdrowo i naturalnie.",
+    "Osiągniesz powtarzalne rezultaty i świadomość pracy z różnymi rodzajami skóry.",
+    "Pracujesz jednym frezem przy każdym typie skóry.",
+    "Naprawdę zrozumiesz pracę ze skórą i potrafisz samodzielnie analizować to co robisz."
+  ],
+  "cta": { "href": "#pakiety", "label": "Chcę mieć takie efekty" }
+}

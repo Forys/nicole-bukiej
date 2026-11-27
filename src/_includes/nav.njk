@@ -1,0 +1,24 @@
+<nav class="nav" aria-label="{{ nav.ariaLabel }}">
+    {% set className = "nav__brand" %}
+    {% set wordmarkClass = "nav__wordmark" %}
+    {% set width = 56 %}
+    {% set height = 51 %}
+    {% include "brand.njk" %}
+
+    <input class="nav__checkbox" type="checkbox" id="nav-open">
+    <label class="nav__toggle" for="nav-open">
+        <span class="nav__toggle-bar"></span>
+        <span class="sr-only">Menu</span>
+    </label>
+
+    <ul class="nav__list">
+        {% for item in nav.items %}
+        <li class="nav__item">
+            <a class="nav__link{% if navCurrent == item.id %} is-active{% endif %}" href="{{ item.href }}">{{ item.label }}</a>
+        </li>
+        {% endfor %}
+    </ul>
+
+    {% set cta = navCta if navCta else nav.cta %}
+    <a class="btn nav__cta" href="{{ cta.href }}">{{ cta.label }}</a>
+</nav>

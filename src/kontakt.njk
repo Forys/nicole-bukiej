@@ -1,0 +1,56 @@
+---
+layout: layouts/base.njk
+title: Kontakt — Nicole Bukiej
+permalink: /kontakt.html
+navCurrent: kontakt
+navCta:
+  label: Zapisz się
+  href: zapisz-sie.html
+bodyClass: page-ofert
+extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+extra_head: |
+  <meta property="og:title" content="Kontakt — Nicole Bukiej">
+  <meta property="og:description" content="Porozmawiajmy o Twojej technice, biznesie i kolejnym kroku, który chcesz zrobić.">
+  <meta property="og:image" content="assets/og-image.jpeg">
+  <meta property="og:type" content="website">
+---
+{% set pageHero = kontakt.hero %}
+{% include "home/hero.njk" %}
+
+<section class="section-py bg-light" id="rozmowa" aria-labelledby="kontakt-talk-title">
+    <div class="container-narrow">
+        <p class="font-script section-kicker">{{ kontakt.talk.kicker }}</p>
+        <h2 class="section-title" id="kontakt-talk-title">{{ kontakt.talk.title }}</h2>
+        <p class="lead-text">{{ kontakt.talk.lead }}</p>
+        <a class="btn" href="{{ site.whatsapp }}" rel="noopener noreferrer" target="_blank">{{ kontakt.talk.whatsapp }}</a>
+        <p class="lead-text kontakt-form-note">{{ kontakt.talk.formNote }}</p>
+        <a class="home-offer__link" href="{{ kontakt.talk.formHref }}">{{ kontakt.talk.formCta }}</a>
+    </div>
+</section>
+
+<section class="section-py" id="spotkajmy-sie" aria-labelledby="kontakt-venue-title">
+    <div class="container-narrow">
+        <p class="font-script section-kicker">{{ kontakt.venue.kicker }}</p>
+        <h2 class="section-title" id="kontakt-venue-title">{{ kontakt.venue.title }}</h2>
+        <p class="lead-text">{{ kontakt.venue.address }}<br>{{ kontakt.venue.city }}</p>
+        <a class="home-offer__link" href="{{ kontakt.venue.mapsHref }}" rel="noopener noreferrer" target="_blank">{{ kontakt.venue.mapsLabel }}</a>
+    </div>
+</section>
+
+<section class="section-py bg-light" aria-labelledby="kontakt-paths-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <p class="font-script section-kicker">{{ kontakt.paths.kicker }}</p>
+            <h2 class="section-title" id="kontakt-paths-title">{{ kontakt.paths.title }}</h2>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-3">
+            {% for item in kontakt.paths.items %}
+            <article class="card home-offer__card">
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <p>{{ item.body }}</p>
+                <a class="home-offer__link" href="{{ item.href }}">Poznaj ofertę</a>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

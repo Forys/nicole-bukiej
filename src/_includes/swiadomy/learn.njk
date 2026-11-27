@@ -1,0 +1,16 @@
+<section class="section-py bg-light">
+    <div class="container-narrow">
+        <header class="section-header section-header--lg">
+            <p class="font-script section-kicker">Świadomy manicure</p>
+            <h2 class="section-title section-title--learn">Czego się nauczysz?</h2>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-1 learn-grid">
+            {% for text in swiadomy.learn %}
+            <article class="card nicole-card nicole-card--dark">
+                <img src="assets/kokardka-niebieska.png" alt="" class="learn-card__icon">
+                <p>{{ text }}</p>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

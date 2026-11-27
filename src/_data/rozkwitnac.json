@@ -1,0 +1,247 @@
+{
+  "hero": {
+    "kicker": "Projekt · 4. edycja",
+    "title": "Pozwól sobie rozkwitnąć 4.0",
+    "lead": "Celem projektu jest spójny system stylizacji paznokci i biznesu – nie ilość technik, a jakość, logika i powtarzalność.",
+    "meta": "Styczeń – Kwiecień | 4. edycja",
+    "cta": { "label": "Dołącz do kolejnej edycji ↓", "href": "#jak-dolaczyc" },
+    "portrait": "assets/rozkwitnac-hero.jpg",
+    "portraitAlt": "Nicole Bukiej — projekt Pozwól sobie rozkwitnąć",
+    "portraitPosition": "80% 28%",
+    "blooms": "assets/rozkwitnac/kwiaty.webp",
+    "stats": [
+      { "n": "4", "label": "miesiące rozwoju" },
+      { "n": "4", "label": "zjazdy stacjonarne" },
+      { "n": "3", "label": "spotkania online" }
+    ]
+  },
+  "stats": [
+    { "n": "4", "label": "miesiące rozwoju" },
+    { "n": "4", "label": "zjazdy stacjonarne" },
+    { "n": "3", "label": "spotkania online" }
+  ],
+  "statsNote": "4 miesiące pracy technicznej i mentoringowej",
+  "intro": {
+    "title": "To projekt dla czynnie pracujących stylistek paznokci i instruktorek, które chcą wejść na wyższy poziom – technicznie, mentalnie i biznesowo.",
+    "lead": "Zbudujesz system pracy, który pozwoli Ci wykonywać powtarzalne stylizacje na każdej klientce, myśleć kilka kroków do przodu i zyskać pewność siebie w pracy.",
+    "body": "Projekt opiera się na 4 stacjonarnych zjazdach (2 dni w miesiącu) oraz 3 spotkaniach online. Całość podzielona jest na dwa kluczowe filary: Techniczny i Biznesowy. Na zjazdach przepracowujemy dany temat na 3 modelkach."
+  },
+  "quoteStory": {
+    "id": "program",
+    "image": "assets/rozkwitnac/paznokcie.webp",
+    "imageAlt": "Stylizacja paznokci — detal pracy Nicole",
+    "imagePosition": "center 20%",
+    "quote": "Robię 10 lat paznokcie i jak do tej pory to są najlepiej zainwestowane pieniądze",
+    "cite": "Słowa kursantki",
+    "kicker": "4 miesiące pracy technicznej i mentoringowej",
+    "title": "To projekt dla czynnie pracujących stylistek paznokci i instruktorek, które chcą wejść na wyższy poziom – technicznie, mentalnie i biznesowo.",
+    "paragraphs": [
+      {
+        "emphasis": true,
+        "html": "Zbudujesz system pracy, który pozwoli Ci wykonywać powtarzalne stylizacje na każdej klientce, myśleć kilka kroków do przodu i zyskać <span class=\"quote-story__highlight\">pewność siebie</span> w pracy."
+      },
+      {
+        "html": "Projekt opiera się na 4 stacjonarnych zjazdach (2 dni w miesiącu) oraz 3 spotkaniach online. Całość podzielona jest na <span class=\"quote-story__strong\">dwa kluczowe filary: Techniczny i Biznesowy</span>."
+      },
+      {
+        "text": "Na zjazdach przepracowujemy dany temat na 3 modelkach."
+      }
+    ]
+  },
+  "technical": {
+    "title": "Filar Techniczny",
+    "subtitle": "na sali szkoleniowej",
+    "image": "assets/rozkwitnac/warsztaty.webp",
+    "imageAlt": "Zajęcia praktyczne w projekcie Pozwól sobie rozkwitnąć",
+    "lead": "Wierzę, że najlepsze efekty osiąga się poprzez prostotę, dlatego maksymalnie upraszczam technikę pracy, skupiając się na tym, co naprawdę ma znaczenie.",
+    "listLabel": "Skupimy się na:",
+    "items": [
+      "Świadomym i bezpiecznym ściąganiu stylizacji",
+      "Czystym manicure wykonywanym jednym zestawem narzędzi, dopasowanym do różnych typów skóry",
+      "Cienkiej i równej aplikacji hybrydy z ramowym malowaniem koloru",
+      "Logicznej, cienkiej i trwałej aplikacji żelu (w butelce i klasycznego) z minimalną ilością piłowania",
+      "Babyboomerze konstrukcyjnym z płynnym przejściem i frenchu malowanym",
+      {
+        "title": "Analizowaniu, obserwowaniu i zrozumieniu, dlaczego wykonujesz dany etap w konkretny sposób i jak ważna jest otwarta głowa na nowe"
+      }
+    ],
+    "planTitle": "Twój plan zjazdów stacjonarnych",
+    "sessions": [
+      {
+        "n": "1",
+        "label": "1 zjazd",
+        "title": "Manicure hybrydowy",
+        "body": "Świadome i bezpieczne ściąganie stylizacji, czysty manicure jednym zestawem narzędzi. Cienka aplikacja hybrydy + ramowe malowanie kolorem."
+      },
+      {
+        "n": "2",
+        "label": "2 zjazd",
+        "title": "Naturalny żel",
+        "body": "Praca z żelem na naturalnej płytce z elementami korekty. Niewielka ilość produktu i minimalna ilość piłowania."
+      },
+      {
+        "n": "3",
+        "label": "3 zjazd",
+        "title": "French malowany",
+        "body": "Praca żelem klasycznym lub w systemie łączonym. Kwadrat po mojemu i french malowany."
+      },
+      {
+        "n": "4",
+        "label": "4 zjazd",
+        "title": "Babyboomer konstrukcyjny",
+        "body": "Praca żelem w pędzelku, płynne przejście w babyboomerze konstrukcyjnym i kształt owal."
+      }
+    ]
+  },
+  "business": {
+    "title": "Filar Biznesowy",
+    "lead": "3 spotkania online między zjazdami.",
+    "image": "assets/rozkwitnac-hero.jpg",
+    "imageAlt": "Nicole Bukiej — filar biznesowy projektu",
+    "items": [
+      {
+        "title": "Cennik i rentowność",
+        "body": "Policzymy rentowność usług, przyjrzymy się cenom i kosztom, określimy cele finansowe oraz klientkę, którą chcesz przyciągać."
+      },
+      {
+        "title": "Marka i doświadczenie klientki",
+        "body": "Określimy Twoje wyróżniki, wartości i skojarzenia z marką. Uporządkujemy Twojego Instagram tak, aby profil budował zaufanie klientek, pokazywał wartość usług i wspierał sprzedaż."
+      },
+      {
+        "title": "Content i sprzedaż",
+        "body": "Omówimy co publikować na Instagramie, jak tworzyć rolki i stories, budować eksperckość i relacje z odbiorcami oraz prowadzić klientkę od pierwszego kontaktu do rezerwacji."
+      }
+    ]
+  },
+  "org": {
+    "title": "Jak wygląda organizacja szkolenia?",
+    "items": [
+      {
+        "title": "Projekt jest mocno praktyczny",
+        "body": "Pracujemy na modelkach, a każda stylizacja jest dokładnie analizowana."
+      },
+      "W pierwszym dniu pracujemy na jednej modelce, w drugim na dwóch (poza ostatnim zjazdem).",
+      {
+        "title": "Materiały edukacyjne",
+        "body": "Otrzymujesz ode mnie obszerny skrypt oraz nagrania z części praktycznej, a między zjazdami wspólnie omawiamy prace w zamkniętej grupie."
+      },
+      {
+        "title": "Wszystko pod ręką",
+        "body": "Na sali zapewnione są wszystkie produkty, narzędzia, napoje oraz obiad dla Ciebie i modelki – nie musisz nic ze sobą zabierać."
+      },
+      {
+        "title": "Niespodzianka",
+        "body": "Otrzymasz również wyjątkowy gift box produktowy – prosto od serca!"
+      },
+      {
+        "title": "Pracujemy w kameralnej 4 osobowej grupie."
+      }
+    ],
+    "notes": [
+      "Po projekcie jestem z Tobą w stałym kontakcie!"
+    ]
+  },
+  "reviews": {
+    "title": "Co mówią moje kursantki?",
+    "titleScript": false,
+    "shots": [
+      { "src": "assets/rozkwitnac/opinia-1.webp", "alt": "Wiadomość kursantki o pewności siebie i podniesieniu cen" },
+      { "src": "assets/rozkwitnac/opinia-2.webp", "alt": "Opinia o trwalszych stylizacjach i świadomej pracy" },
+      { "src": "assets/rozkwitnac/opinia-3.png", "alt": "Opinia kosmos.naildesign z Instagrama" },
+      { "src": "assets/rozkwitnac/opinia-4.png", "alt": "Opinia nails_studio_wp z Instagrama" }
+    ]
+  },
+  "story": {
+    "title": "Projekt Pozwól Sobie Rozkwitnąć",
+    "videoId": "bdyX2M-b_sA",
+    "videoTitle": "Justyna o projekcie Pozwól sobie rozkwitnąć",
+    "paragraphs": [
+      "Justyna wzięła udział w poprzedniej edycji projektu. Jej największą obawą były pieniądze – dziś powiedziała:",
+      "<strong>„Żeby znaleźć rozwiązanie trzeba zapłacić – każda wydana kasa na to, jest warta tego”</strong>",
+      "„<strong>Dzięki Tobie mam taką pewność siebie, wiem że umiem to robić,</strong> to mi dało takie poczucie, że wiem co robię. <strong>Przyjechałam z zamysłem, że wiem co chcę zmienić i zmieniłam.</strong>”"
+    ],
+    "cta": {
+      "label": "Dołącz do kolejnej edycji",
+      "href": "#jak-dolaczyc"
+    }
+  },
+  "outcomes": {
+    "kicker": "Efekty, które osiągniesz",
+    "title": "Po projekcie…",
+    "titleScript": false,
+    "lead": "Zobacz jakość, precyzję i czystość stylizacji w projekcie.",
+    "gallery": [
+      { "src": "assets/rozkwitnac/paznokcie.webp", "alt": "Stylizacja babyboomer z projektu" },
+      { "src": "assets/PHOTO-2026-10-20-15-43-36.jpg", "alt": "Detal czystej stylizacji" },
+      { "src": "assets/PHOTO-2026-10-20-15-43-37.jpg", "alt": "Stylizacja z projektu" },
+      { "src": "assets/PHOTO-2026-10-20-15-43-38.jpg", "alt": "Praca kursantki z projektu" }
+    ],
+    "columns": [
+      {
+        "title": "Wyjdziesz z wiedzą techniczną",
+        "items": [
+          "Tworzysz cienkie, trwałe stylizacje bez zapowietrzeń",
+          "Pracujesz pewnie zarówno żelem w butelce, jak i klasycznym",
+          "Potrafisz wykonać estetyczną korektę i pracować na wymagających płytkach",
+          "Malujesz kolor równo, bez zalewania skórek",
+          "Wykonujesz babyboomer konstrukcyjny z płynnym przejściem",
+          "Tworzysz poprawne, salonowe kształty i perfekcyjny french",
+          "Osiągasz powtarzalność na każdej klientce"
+        ]
+      },
+      {
+        "title": "Poukładasz biznes",
+        "items": [
+          "Budujesz cennik w oparciu o liczby i wartość swojej pracy",
+          "Podnosisz ceny świadomie i bez ciągłego tłumaczenia się",
+          "Budujesz markę, która ma swoje wyróżniki i jest zapamiętywana",
+          "Komunikujesz wartość usług, zamiast konkurować ceną",
+          "Tworzysz treści, które budują zaufanie i wiesz co publikować",
+          "Sprzedajesz swoje usługi naturalnie, bez ciągłego „mam wolny termin”",
+          "Budujesz biznes, który jest rentowny i spójny z Tobą"
+        ]
+      }
+    ]
+  },
+  "dates": {
+    "title": "Terminy zjazdów",
+    "titleScript": false,
+    "items": [
+      { "body": "📅 7–8 stycznia" },
+      { "body": "📅 1–2 lutego" },
+      { "body": "📅 1–2 marca" },
+      { "body": "📅 1–2 kwietnia" }
+    ],
+    "note": "Ostatni zjazd zakończony jest uroczystą kolacją.",
+    "disclaimer": "Program i daty szkolenia mogą ulec zmianie za potrzebą i zgodą uczestniczek. Daty spotkań online – do ustalenia z grupą."
+  },
+  "price": {
+    "kicker": "Inwestycja w rozwój",
+    "title": "Płatność na raty",
+    "titleScript": false,
+    "amount": "2 700",
+    "unit": "zł / zjazd",
+    "vat": "Cena brutto (zawiera 23% VAT)",
+    "cta": { "label": "Dowiedz się więcej", "href": "#jak-dolaczyc" },
+    "once": "🌸 Płatność jednorazowa: 10 800 zł",
+    "note": "🌸 Możliwość rozłożenia na raty (MediRaty): do kwoty 9600 zł, w ratach na 4, 8, 12, 24 miesiące. W przypadku płatności co zjazd, przed każdy kolejnym obowiązuje zadatek."
+  },
+  "join": {
+    "id": "jak-dolaczyc",
+    "kicker": "Jak dołączyć?",
+    "title": "Jak dołączyć?",
+    "lead": "Zanim oficjalnie zajmiesz swoje miejsce, chcę Cię bliżej poznać! Przed zapisem chętnie przeprowadzę z Tobą krótką rozmowę, by poznać Twoje potrzeby i idealnie dopasować poziom naszej grupy.",
+    "button": {
+      "label": "Umów się ze mną na krótką rozmowę",
+      "href": "https://wa.me/message/5ZTG32TPBETOH1",
+      "external": true
+    },
+    "image": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
+    "imageAlt": "Nicole Bukiej"
+  },
+  "venue": {
+    "name": "NB Centrum Szkoleniowe",
+    "address": "Kryształowa 4B, Wrocław<br>Polska",
+    "legal": "Treść niniejszej oferty stanowi własność intelektualną autora. Kopiowanie i powielanie jej w całości lub w części jest zabronione."
+  }
+}

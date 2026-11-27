@@ -1,0 +1,17 @@
+<section class="section-py" id="filary" aria-labelledby="about-pillars-title">
+    <div class="container">
+        <header class="section-header section-header--md">
+            <p class="font-script section-kicker">{{ about.pillars.kicker }}</p>
+            <h2 class="section-title" id="about-pillars-title">{{ about.pillars.title }}</h2>
+        </header>
+        <div class="nicole-grid nicole-grid-cols-3">
+            {% for item in about.pillars.items %}
+            <article class="card home-offer__card">
+                <span class="nicole-card-number" aria-hidden="true">{{ item.n }}</span>
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <p>{{ item.body }}</p>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

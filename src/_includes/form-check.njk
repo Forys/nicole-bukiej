@@ -1,0 +1,6 @@
+{% macro check(id, name, required=false) %}
+<p class="form-check">
+    <input class="form-check__input" type="checkbox" id="{{ id }}" name="{{ name }}"{% if required %} required{% endif %}>
+    <label class="form-check__label" for="{{ id }}">{{ caller() }}</label>
+</p>
+{% endmacro %}

@@ -1,0 +1,36 @@
+<section class="section-py home-instagram-section" id="instagram" aria-labelledby="home-instagram-title">
+    <div class="container">
+        <header class="section-header home-instagram__header">
+            <p class="font-script section-kicker">{{ home.instagram.kicker }}</p>
+            <h2 class="section-title" id="home-instagram-title">{{ home.instagram.title }}</h2>
+        </header>
+        <div class="home-instagram">
+            {% for image in home.instagram.images %}
+            <a class="home-instagram__item" href="{{ image.href or home.instagram.href }}" rel="noopener noreferrer" target="_blank" aria-label="{{ image.caption }}{% if image.script %} {{ image.script }}{% endif %} — Instagram">
+                <img class="home-instagram__image" src="{{ image.src }}" alt="">
+                <span class="home-instagram__reel" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+                        <path d="M8 5V3M12 5V3M16 5V3"></path>
+                        <path d="M10 10.5 16 12.5 10 14.5Z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                </span>
+                <span class="home-instagram__overlay" aria-hidden="true">
+                    <span class="home-instagram__meta">
+                        <span class="home-instagram__stat">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor" d="M12.001 21.243 10.55 19.93C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.43Z"/>
+                            </svg>
+                        </span>
+                        <span class="home-instagram__stat">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v12.5A2 2 0 0 0 4 18.5h3.2L12 22l4.8-3.5H20a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2Z"/>
+                            </svg>
+                        </span>
+                    </span>
+                </span>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>

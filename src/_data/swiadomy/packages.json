@@ -1,0 +1,58 @@
+{
+  "title": "Pakiety:",
+  "paymentTitle": "Za szkolenie zapłacisz szybko, wygodnie i bezpiecznie:",
+  "payment": "Płatność online (BLIK, karta, Apple/Google Pay) • Płatności odroczone (PayPo, Twisto - zapłać za 30 dni) • Raty 0% (5 rat, RRSO 0%)",
+  "cta": "KUPUJĘ",
+  "items": [
+    {
+      "name": "BASIC",
+      "modifier": "",
+      "price": "249",
+      "subtitle": "Poznasz fundament świadomego manicure.",
+      "features": [
+        "Pełną część teoretyczną",
+        "System krok po kroku - narzędzia, kierunki, ruchy, ustawienie frezu, obroty, nacisk i technika cięcia.",
+        "1 kompletne nagranie manicure",
+        "Lista produktów w PDF",
+        "Certyfikat ukończenia szkolenia",
+        "<strong>Dostęp: 2 miesiące</strong>"
+      ]
+    },
+    {
+      "name": "PRO",
+      "modifier": "featured",
+      "badge": "Najczęściej wybierany",
+      "script": "Pełny Świadomy Manicure",
+      "price": "499",
+      "subtitle": "Nauczysz się pracować świadomie z różnymi skórami.",
+      "features": [
+        "Wszystko, co zawiera BASIC.",
+        "10 różnych przypadków skóry, w większości pokazanych na całej dłoni (2 filmy pokazują 2 paznokcie, a nie całą dłoń).",
+        "Lista produktów w PDF",
+        "Bonus wideo: Manicure męski.",
+        "Scrypt techniczny „Świadomy Manicure” w formie PDF do wydruku.",
+        "Certyfikat ukończenia szkolenia",
+        "<strong>Dostęp: 6 miesięcy</strong>"
+      ]
+    },
+    {
+      "name": "KOMPLETNY SYSTEM",
+      "modifier": "premium",
+      "badge": "Najbogatsza opcja",
+      "bow": "assets/kokardka-z-perel.png",
+      "price": "649",
+      "was": "Łącznie przy zakupie osobno 798 zł",
+      "savings": "Oszczędność: 149 zł",
+      "subtitle": "Dwa szkolenia, które uzupełniają się w czystości i trwałości stylizacji.",
+      "features": [
+        "Wszystko, co zawiera PRO, w tym 10 przypadków skóry.",
+        "Lista produktów w PDF",
+        "Bonus: Manicure męski.",
+        "Scrypt techniczny PDF do wydruku.",
+        "<strong>Drugie pełne szkolenie online: „Bezpieczne Ściąganie Stylizacji”.</strong>",
+        "Certyfikaty ukończenia obu szkoleń",
+        "<strong>Dostęp: 6 miesięcy do obu szkoleń</strong>"
+      ]
+    }
+  ]
+}

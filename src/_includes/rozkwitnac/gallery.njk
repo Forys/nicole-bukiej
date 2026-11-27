@@ -1,0 +1,18 @@
+{% from "ui/macros.njk" import sectionHeader %}
+<section class="section-py outcomes-band pattern-band" id="efekty" aria-labelledby="rozkwitnac-outcomes-kicker">
+    <div class="container">
+        <div class="panel-card">
+            {{ sectionHeader(
+                id="rozkwitnac-outcomes-kicker",
+                title=rozkwitnac.outcomes.kicker,
+                lead=rozkwitnac.outcomes.lead,
+                class="section-header--sm"
+            ) }}
+            <div class="gallery-row">
+                {% for img in rozkwitnac.outcomes.gallery %}
+                <img src="{{ img.src }}" alt="{{ img.alt }}" width="480" height="640">
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>

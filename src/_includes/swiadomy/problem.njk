@@ -1,0 +1,15 @@
+<section id="problem" class="section-py bg-light">
+    <div class="container">
+        <div class="section-heading-row">
+            <svg class="animated-arrow" width="40" height="60" viewBox="0 0 40 60" fill="none" stroke="var(--color-espresso)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 5 Q 15 30 20 55 M 10 45 L 20 55 L 30 45" />
+            </svg>
+            <h2 class="font-script section-kicker--znajome">Znajome?</h2>
+        </div>
+        <div class="nicole-grid nicole-grid-cols-3 problem-grid">
+            {% for item in swiadomy.problem %}
+            <article class="card nicole-card{% if item.span %} nicole-span-2-desktop{% endif %}"><span class="nicole-card-number">{{ item.n }}</span><p>{{ item.html | safe }}</p></article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

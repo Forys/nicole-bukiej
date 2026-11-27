@@ -1,0 +1,49 @@
+{% from "arch-photo.njk" import archPhoto %}
+{% set hero = pageHero if pageHero else home.hero %}
+<section class="section-py home-hero{% if hero.align == 'start' %} home-hero--start{% endif %}{% if hero.portrait %} home-hero--split{% endif %}{% if hero.backdrop %} home-hero--backdrop{% endif %}{% if hero.backdropFigure %} home-hero--backdrop-figure{% endif %}{% if hero.blooms %} home-hero--bloom{% endif %}" aria-labelledby="home-hero-title"{% if hero.titleMax %} style="--hero-title-max: {{ hero.titleMax }}"{% endif %}>
+    {% if hero.backdrop %}
+    <div class="home-hero__scene" aria-hidden="true">
+        <img class="home-hero__backdrop" src="{{ hero.backdrop }}" alt="" width="1600" height="1067"{% if hero.backdropPosition %} style="object-position: {{ hero.backdropPosition }}"{% endif %}>
+        <span class="home-hero__wash"></span>
+    </div>
+    {% endif %}
+    {% if hero.blooms %}
+    <div class="home-hero__blooms" aria-hidden="true">
+        <img class="home-hero__bloom home-hero__bloom--tl" src="{{ hero.blooms }}" alt="" width="576" height="1024">
+        <img class="home-hero__bloom home-hero__bloom--tr" src="{{ hero.blooms }}" alt="" width="576" height="1024">
+        <img class="home-hero__bloom home-hero__bloom--bl" src="{{ hero.blooms }}" alt="" width="576" height="1024">
+        <img class="home-hero__bloom home-hero__bloom--br" src="{{ hero.blooms }}" alt="" width="576" height="1024">
+    </div>
+    {% endif %}
+    <div class="container{% if not hero.blooms %} home-hero__inner{% endif %}">
+        {% if hero.blooms %}<div class="home-hero__inner">{% endif %}
+        <div class="home-hero__copy">
+            <p class="{% if (hero.portrait or hero.backdrop) and not hero.scriptKicker %}nicole-eyebrow{% else %}font-script section-kicker{% endif %}">{{ hero.kicker }}</p>
+            <h1 class="section-title" id="home-hero-title">{{ hero.title }}</h1>
+            <p class="lead-text home-hero__lead">{{ hero.lead }}</p>
+            {% if hero.meta and (not hero.backdrop or hero.stats) %}
+            <p class="nicole-eyebrow{% if hero.backdrop %} home-hero__detail{% endif %}">{{ hero.meta }}</p>
+            {% endif %}
+            {% if hero.cta %}
+            <a class="btn" href="{{ hero.cta.href }}"{% if hero.cta.external %} rel="noopener noreferrer" target="_blank"{% endif %}>{{ hero.cta.label }}</a>
+            {% endif %}
+            {% if hero.stats %}
+            <ul class="home-hero__stats">
+                {% for item in hero.stats %}
+                <li>
+                    <p class="home-hero__stat-n">{{ item.n }}</p>
+                    <p class="home-hero__stat-label">{{ item.label }}</p>
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+            {% if hero.meta and hero.backdrop and not hero.stats %}
+            <p class="nicole-eyebrow home-hero__meta">{{ hero.meta }}</p>
+            {% endif %}
+        </div>
+        {% if hero.portrait %}
+        {{ archPhoto(hero.portrait, hero.portraitAlt, hero.portraitPosition) }}
+        {% endif %}
+        {% if hero.blooms %}</div>{% endif %}
+    </div>
+</section>

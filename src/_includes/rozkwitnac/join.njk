@@ -1,0 +1,16 @@
+<section class="section-py rozkwitnac-join pattern-band" id="{{ rozkwitnac.join.id }}" aria-labelledby="rozkwitnac-join-title">
+    <div class="container rozkwitnac-join__grid">
+        <figure class="media-frame">
+            <img class="media-frame__img" src="{{ rozkwitnac.join.image }}" alt="{{ rozkwitnac.join.imageAlt }}" width="640" height="800">
+        </figure>
+        <div class="rozkwitnac-join__copy">
+            <h2 class="section-title" id="rozkwitnac-join-title">{{ rozkwitnac.join.title }}</h2>
+            <p class="lead-text">{{ rozkwitnac.join.lead }}</p>
+            <a
+                class="btn"
+                href="{{ rozkwitnac.join.button.href }}"
+                {% if rozkwitnac.join.button.external %}rel="noopener noreferrer" target="_blank"{% endif %}
+            >{{ rozkwitnac.join.button.label }}</a>
+        </div>
+    </div>
+</section>

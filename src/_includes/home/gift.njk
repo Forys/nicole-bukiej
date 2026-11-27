@@ -1,0 +1,14 @@
+<section class="section-py bg-light" id="prezent" aria-labelledby="home-gift-title">
+    <div class="container-narrow home-gift">
+        <header class="section-header section-header--sm">
+            <p class="font-script section-kicker">{{ home.gift.kicker }}</p>
+            <h2 class="section-title" id="home-gift-title">{{ home.gift.title }}</h2>
+            <p class="lead-text home-gift__lead">{{ home.gift.lead }}</p>
+        </header>
+        <form class="home-gift__form" action="#" method="post">
+            <label class="sr-only" for="gift-email">{{ home.gift.emailLabel }}</label>
+            <input class="form-group__control" id="gift-email" name="email" type="email" autocomplete="email" placeholder="{{ home.gift.placeholder }}" required>
+            <button class="btn" type="submit">{{ home.gift.submit }}</button>
+        </form>
+    </div>
+</section>

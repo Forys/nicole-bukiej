@@ -1,0 +1,17 @@
+{% macro field(id, name, label, type="text", autocomplete=false, inputmode=false, placeholder="", required=false, modifier="", options=false, rows=5) %}
+<p class="form-group{% if modifier %} form-group--{{ modifier }}{% endif %}">
+    <label class="form-group__label" for="{{ id }}">{{ label }}</label>
+    {% if type == "select" %}
+    <select class="form-group__control form-group__control--select" id="{{ id }}" name="{{ name }}"{% if required %} required{% endif %}>
+        <option value="" disabled selected>{{ placeholder }}</option>
+        {% for option in options %}
+        <option value="{{ option.value }}">{{ option.label }}</option>
+        {% endfor %}
+    </select>
+    {% elif type == "textarea" %}
+    <textarea class="form-group__control form-group__control--area" id="{{ id }}" name="{{ name }}" rows="{{ rows }}"{% if placeholder %} placeholder="{{ placeholder }}"{% endif %}{% if required %} required{% endif %}></textarea>
+    {% else %}
+    <input class="form-group__control" id="{{ id }}" name="{{ name }}" type="{{ type }}"{% if autocomplete %} autocomplete="{{ autocomplete }}"{% endif %}{% if inputmode %} inputmode="{{ inputmode }}"{% endif %}{% if placeholder %} placeholder="{{ placeholder }}"{% endif %}{% if required %} required{% endif %}>
+    {% endif %}
+</p>
+{% endmacro %}

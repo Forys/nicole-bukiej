@@ -1,0 +1,92 @@
+/* --- Cards --- */
+.card,
+.nicole-card {
+  background-color: var(--color-white);
+  padding: 1.75rem var(--space-8);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-subtle);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-5);
+  transition: transform var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+  position: relative;
+}
+
+.card:hover,
+.nicole-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.nicole-card-number {
+  font-size: var(--fs-4xl);
+  font-weight: 700;
+  color: var(--color-espresso);
+  line-height: var(--lh-tight);
+  flex-shrink: 0;
+}
+
+.nicole-card p {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  margin: 0;
+}
+
+#problem {
+  overflow: hidden !important;
+}
+
+#problem .nicole-card {
+  border: 2px solid var(--color-espresso);
+}
+
+#problem .nicole-card::after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 65px;
+  height: 65px;
+  background-image: url("assets/kokardka-biala.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  transform: rotate(15deg);
+  pointer-events: none;
+}
+
+.card--dark,
+.nicole-card--dark {
+  background-color: var(--color-espresso) !important;
+  border: 1px solid var(--color-espresso-hover) !important;
+  align-items: center;
+}
+
+.card--dark p,
+.nicole-card--dark p {
+  color: var(--color-white) !important;
+}
+
+.card__icon,
+.check-item__icon,
+.learn-card__icon {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.check-item__icon { margin-top: 4px; }
+.learn-card__icon { margin-top: 3px; }
+
+.animated-arrow {
+  display: block;
+  opacity: 0.8;
+  animation: floatDown 2s infinite ease-in-out;
+}
+
+@keyframes floatDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(12px); }
+}
