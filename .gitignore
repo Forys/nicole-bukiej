@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Eleventy - generated website
+_site/
+
+# macOS
+.DS_Store
+
+# Local editor settings (optional)
+.cursor/
