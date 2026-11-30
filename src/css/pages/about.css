@@ -1,4 +1,8 @@
-@import url("home.css");
+@import url("../swiadomy/tokens-extra.css");
+@import url("../swiadomy/layout.css");
+@import url("../components/cards.css");
+@import url("../components/final-cta.css");
+@import url("../components/intro.css");
 
 .about-path {
   list-style: none;

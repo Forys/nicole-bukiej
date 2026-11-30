@@ -1,4 +1,7 @@
-@import url("home.css");
+@import url("../swiadomy/tokens-extra.css");
+@import url("../swiadomy/layout.css");
+@import url("../components/cards.css");
+@import url("../components/intro.css");
 @import url("../swiadomy/packages.css");
 
 /* --- Page theme: cool blue, scoped so other offers stay warm --- */
