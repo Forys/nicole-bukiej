@@ -4,6 +4,10 @@
 @import url("../components/final-cta.css");
 @import url("../components/intro.css");
 
+.home-hero--split .arch-photo__img {
+  transform: scaleX(-1);
+}
+
 .about-path {
   list-style: none;
   display: grid;

@@ -7,6 +7,119 @@
 @import url("../components/final-cta.css");
 @import url("../components/intro.css");
 
+.page-home .home-hero--split {
+  background:
+    linear-gradient(
+      var(--color-white),
+      color-mix(in srgb, var(--color-white) 78%, transparent) var(--space-6),
+      color-mix(in srgb, var(--color-white) 24%, transparent) var(--space-16),
+      transparent calc(var(--space-16) + var(--space-12)),
+      transparent 86%,
+      var(--color-white)
+    ),
+    radial-gradient(ellipse at 76% 48%, var(--color-beige-warm), transparent 74%),
+    color-mix(in srgb, var(--color-beige-warm) 34%, var(--color-white));
+}
+
+.page-home .home-hero--split .arch-photo::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--space-2)) calc(-1 * var(--space-3));
+  border: 1px solid color-mix(in srgb, var(--color-espresso) 20%, var(--color-beige-warm));
+  border-radius: 50% 50% var(--radius-3xl) var(--radius-3xl);
+  pointer-events: none;
+}
+
+.page-home .home-hero--split .arch-photo {
+  --arch-photo-position: 50% 50%;
+}
+
+.home-about-section--editorial {
+  --home-about-padding: clamp(var(--space-12), 5vw, var(--space-16));
+  padding-block: var(--home-about-padding) calc(0.82 * var(--home-about-padding));
+}
+
+.home-about--editorial {
+  gap: var(--space-10);
+  align-items: center;
+}
+
+.home-about--editorial .home-about__media {
+  position: relative;
+  isolation: isolate;
+  justify-self: center;
+  width: min(82%, 22rem);
+}
+
+.home-about--editorial .home-about__media::before {
+  content: "";
+  position: absolute;
+  inset: var(--space-3) var(--space-3) calc(-1 * var(--space-3)) calc(-1 * var(--space-3));
+  z-index: -2;
+  background-color: var(--color-beige-warm);
+  border-radius: var(--radius-xs);
+  pointer-events: none;
+}
+
+.home-about--editorial .home-about__portrait {
+  width: 100%;
+  border-radius: var(--space-2);
+  box-shadow: var(--shadow-arch);
+}
+
+.home-about--editorial .home-about__copy {
+  max-width: 32rem;
+}
+
+.home-about--editorial .home-about__copy .nicole-eyebrow {
+  margin-bottom: var(--space-1);
+}
+
+.home-about--editorial .home-about__quote {
+  margin-bottom: var(--space-4);
+}
+
+.home-about--editorial .home-about__quote p {
+  font-size: clamp(1.25rem, 2.1vw, 1.8rem);
+  line-height: 1.5;
+}
+
+.home-about--editorial .home-about__quote-mark {
+  display: block;
+  margin-bottom: var(--space-5);
+  color: color-mix(in srgb, var(--color-espresso) 28%, var(--color-beige-warm));
+  font-size: clamp(3.5rem, 5vw, 4rem);
+  line-height: 0.54;
+}
+
+.home-about--editorial .home-offer__link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 0.36em;
+}
+
+@media (min-width: 768px) {
+  .home-about--editorial {
+    grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+    gap: clamp(var(--space-10), 6vw, var(--space-20));
+  }
+
+  .home-about--editorial .home-about__media::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: calc(-1 * (var(--space-8) + var(--space-3)));
+    inset-block-end: calc(-1 * var(--space-8));
+    z-index: -1;
+    width: min(46%, 10rem);
+    aspect-ratio: 492 / 619;
+    background: url("../../assets/koronka-i-kwiat-2.png") center / contain no-repeat;
+    opacity: 0.72;
+    pointer-events: none;
+  }
+}
+
 .home-offer__header {
   margin-bottom: var(--space-14);
 }
@@ -70,7 +183,11 @@
   flex-direction: column;
   align-items: center;
   flex: 1;
-  padding: var(--space-6) var(--space-5) var(--space-8);
+  padding: var(--space-6) var(--space-5);
+}
+
+.home-offer__path[href="projekt-pozwol-sobie-rozkwitnac.html"] .home-offer__path-body {
+  background-color: color-mix(in srgb, var(--color-accent) 24%, var(--color-beige-light));
 }
 
 .home-offer__path .arch-photo {
@@ -79,21 +196,27 @@
 
 .home-offer__path .home-offer__name {
   font-size: clamp(1.2rem, 1.35vw, var(--fs-2xl));
-  font-weight: 300;
+  font-weight: 400;
   line-height: var(--lh-heading);
   color: var(--color-espresso);
-  margin: 0 0 var(--space-4);
-  min-height: 3.4em;
+  margin: 0 0 var(--space-3);
   max-width: 13rem;
+  text-wrap: balance;
+}
+
+@media (min-width: 768px) {
+  .home-offer__path .home-offer__name {
+    min-height: 2lh;
+  }
 }
 
 .home-offer__path p {
   font-size: var(--fs-body-sm);
   line-height: var(--lh-relaxed);
-  color: var(--color-muted);
-  margin: 0 0 var(--space-6);
+  color: color-mix(in srgb, var(--color-muted) 80%, var(--color-espresso));
+  margin: 0 0 var(--space-5);
   flex-grow: 1;
-  max-width: 13.5rem;
+  max-width: 15rem;
 }
 
 .home-offer__cta {
@@ -114,7 +237,8 @@
 }
 
 .home-offer__cta::after {
-  content: " →";
+  content: "→";
+  margin-inline-start: var(--space-1);
   transition: transform var(--duration-fast) ease;
   display: inline-block;
 }
@@ -288,13 +412,62 @@
   }
 }
 
+.home-gift-section {
+  padding-inline: var(--container-pad);
+  background-color: color-mix(in srgb, var(--color-beige-warm) 64%, var(--color-white));
+}
+
 .home-gift {
+  position: relative;
+  max-width: 50rem;
+  padding: clamp(3.5rem, 7vw, 4.5rem) clamp(var(--space-4), 5vw, var(--space-16)) clamp(var(--space-8), 5vw, var(--space-12));
+  border: 1px solid color-mix(in srgb, var(--color-espresso) 20%, var(--color-beige-warm));
+  border-radius: var(--radius-2xl);
+  background-color: color-mix(in srgb, var(--color-beige-warm) 20%, var(--color-white));
   text-align: center;
 }
 
+.home-gift::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 0;
+  left: 50%;
+  z-index: var(--z-base);
+  width: clamp(5.5rem, 11vw, 8rem);
+  aspect-ratio: 693 / 368;
+  background: url("../../assets/kokardka_biala.png") center / contain no-repeat;
+  transform: translate(-50%, -40%);
+  filter: drop-shadow(0 2px 3px color-mix(in srgb, var(--color-espresso) 16%, transparent));
+  pointer-events: none;
+}
+
+.home-gift::after {
+  content: "";
+  position: absolute;
+  inset: var(--space-2);
+  border: 1px solid color-mix(in srgb, var(--color-espresso) 12%, var(--color-beige-warm));
+  border-radius: calc(var(--radius-2xl) - var(--space-2) - 1px);
+  pointer-events: none;
+}
+
+.home-gift .section-header {
+  margin-bottom: var(--space-6);
+}
+
+.home-gift .section-kicker {
+  margin-bottom: var(--space-2);
+  font-size: var(--fs-script-md);
+  line-height: var(--lh-tight);
+}
+
+.home-gift .section-title {
+  font-size: var(--fs-section-lg);
+  text-wrap: balance;
+}
+
 .home-gift__lead {
-  margin-inline: auto;
-  margin-top: var(--space-4);
+  max-width: 28rem;
+  margin: var(--space-4) auto 0;
 }
 
 .home-gift__form {
@@ -305,6 +478,29 @@
   margin-inline: auto;
 }
 
+.home-gift__form .form-group__control,
+.home-gift__form .btn {
+  min-height: var(--space-12);
+}
+
+.home-gift__form .form-group__control {
+  border-color: color-mix(in srgb, var(--color-muted) 72%, var(--color-beige-warm));
+  font-size: 1rem;
+}
+
+.home-gift__form .form-group__control::placeholder {
+  color: var(--color-muted);
+  opacity: 1;
+}
+
+.home-gift__form .form-group__control:hover {
+  border-color: var(--color-muted);
+}
+
+.home-gift__form .form-group__control:focus-visible {
+  border-color: var(--color-espresso);
+}
+
 @media (min-width: 768px) {
   .home-gift__form {
     flex-direction: row;
@@ -313,5 +509,12 @@
 
   .home-gift__form .form-group__control {
     flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .home-gift::before {
+    width: min(13.5vw, 9.75rem);
   }
 }

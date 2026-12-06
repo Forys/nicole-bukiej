@@ -1,5 +1,4 @@
 {
-  "offerPlaceholderNote": "Opisy czterech kart oferty są placeholderem z mockupu Lovable — do podmiany.",
   "hero": {
     "kicker": "Akademia świadomej stylizacji",
     "title": "Czyste, trwałe i estetyczne stylizacje.",
@@ -12,9 +11,10 @@
     "kicker": "O mnie",
     "quote": "Wierzę, że idealna stylizacja zaczyna się od zdrowej, naturalnej płytki. Uczę, jak pracować czysto, bezpiecznie i z najwyższą dbałością o detal, aby każda praca była wizytówką Twojego salonu.",
     "name": "Nicole",
-    "portrait": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
-    "portraitAlt": "Nicole Bukiej",
-    "portraitPosition": "48% 18%",
+    "portrait": "assets/PHOTO-2026-10-20-15-43-36.jpg",
+    "portraitAlt": "Nicole Bukiej z profilu, z dłońmi na pierwszym planie i pierścionkiem",
+    "portraitWidth": 1467,
+    "portraitHeight": 2200,
     "more": { "label": "Więcej o mnie", "href": "o-mnie.html" }
   },
   "offer": {
@@ -25,7 +25,7 @@
     "items": [
       {
         "title": "Szkolenia Stacjonarne",
-        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "body": "Praktyczna nauka świadomej techniki w kameralnych grupach, z pracą na modelkach.",
         "href": "szkolenia-stacjonarne.html",
         "image": "assets/PHOTO-2026-10-20-15-43-37.jpg",
         "imageAlt": "Nicole Bukiej podczas szkolenia stacjonarnego",
@@ -33,7 +33,7 @@
       },
       {
         "title": "Szkolenia Online",
-        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "body": "Rozwijaj precyzję, technikę i estetykę stylizacji bez wychodzenia z domu.",
         "href": "szkolenia-online.html",
         "image": "assets/szkolenia-online-hero.jpg",
         "imageAlt": "Nauka online — stanowisko pracy stylistki",
@@ -41,7 +41,7 @@
       },
       {
         "title": "Projekt Pozwól Sobie Rozkwitnąć",
-        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "body": "Cztery miesiące rozwoju technicznego i biznesowego pod moim okiem.",
         "href": "projekt-pozwol-sobie-rozkwitnac.html",
         "image": "assets/rozkwitnac-hero.jpg",
         "imageAlt": "Nicole Bukiej — projekt Rozkwitnąć",
@@ -49,11 +49,11 @@
       },
       {
         "title": "Kursy Marketingowe",
-        "body": "Praktyczne warsztaty masterclass w kameralnych grupach.",
+        "body": "Buduj świadomie swoją markę, wyceniaj pracę i rozwijaj sprzedaż.",
         "href": "kursy-marketingowe.html",
-        "image": "assets/PHOTO-2026-10-20-15-43-36.jpg",
-        "imageAlt": "Detal stylizacji — dbałość o każdy element",
-        "imagePosition": "50% 38%"
+        "image": "assets/PHOTO-2026-10-20-15-43-38 4.jpg",
+        "imageAlt": "Uśmiechnięta Nicole Bukiej w jasnym garniturze, z telefonem w dłoniach",
+        "imagePosition": "50% 56%"
       }
     ]
   },

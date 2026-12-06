@@ -1,14 +1,15 @@
 {% from "arch-photo.njk" import archPhoto %}
 {% set aboutBlock = quoteBlock if quoteBlock else home.about %}
-<section class="section-py bg-white" id="{{ aboutBlock.id if aboutBlock.id else 'o-mnie' }}" aria-labelledby="home-about-kicker">
-    <div class="container home-about">
+<section class="section-py bg-white{% if editorialAbout %} home-about-section--editorial{% endif %}" id="{{ aboutBlock.id if aboutBlock.id else 'o-mnie' }}" aria-labelledby="home-about-kicker">
+    <div class="container home-about{% if editorialAbout %} home-about--editorial{% endif %}">
         <div class="home-about__media">
-            {{ archPhoto(aboutBlock.portrait, aboutBlock.portraitAlt, aboutBlock.portraitPosition, "arch-photo--sm") }}
+            {% if editorialAbout %}<img class="home-about__portrait" src="{{ aboutBlock.portrait }}" alt="{{ aboutBlock.portraitAlt }}" width="{{ aboutBlock.portraitWidth }}" height="{{ aboutBlock.portraitHeight }}" loading="lazy">{% else %}{{ archPhoto(aboutBlock.portrait, aboutBlock.portraitAlt, aboutBlock.portraitPosition, "arch-photo--sm") }}{% endif %}
         </div>
         <div class="home-about__copy">
             <p class="nicole-eyebrow" id="home-about-kicker">{{ aboutBlock.kicker }}</p>
             <blockquote class="home-about__quote">
-                <p>„{{ aboutBlock.quote }}”</p>
+                {% if editorialAbout %}<span class="home-about__quote-mark" aria-hidden="true">„</span>
+                <p>{{ aboutBlock.quote }}</p>{% else %}<p>„{{ aboutBlock.quote }}”</p>{% endif %}
             </blockquote>
             <p class="home-about__name">{{ aboutBlock.name }}</p>
             {% if aboutBlock.more %}

@@ -17,8 +17,11 @@
 .home-hero--start .home-hero__inner {
   align-items: flex-start;
   text-align: left;
-  margin-inline: 0;
-  max-width: 42rem;
+  max-width: var(--container-max);
+}
+
+.home-hero--start .home-hero__copy {
+  max-width: calc(42rem - 2 * var(--container-pad));
 }
 
 .home-hero--start .home-hero__lead {
