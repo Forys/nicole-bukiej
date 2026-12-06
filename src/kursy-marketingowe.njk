@@ -6,14 +6,40 @@ navCurrent: marketing
 navCta:
   label: Zapisz się
   href: zapisz-sie.html
-bodyClass: page-ofert
-extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+bodyClass: page-ofert page-marketing
+extra_css: |
+  <link rel="stylesheet" href="css/pages/ofert.css">
+  <link rel="stylesheet" href="css/pages/marketing.css">
 extra_head: |
   <meta property="og:title" content="Kursy marketingowe — Nicole Bukiej">
   <meta property="og:description" content="Sama perfekcyjna technika to dziś za mało, by wypełnić kalendarz. Zgłoś zainteresowanie pierwszą edycją.">
   <meta property="og:image" content="assets/og-image.jpeg">
   <meta property="og:type" content="website">
 ---
+{% from "ui/macros.njk" import sectionHeader %}
 {% set pageHero = marketing.hero %}
 {% include "home/hero.njk" %}
-{% include "home/cta.njk" %}
+
+<section class="section-py marketing-topics" aria-labelledby="marketing-topics-title">
+    <div class="container">
+        {{ sectionHeader("marketing-topics-title", marketing.topics.title, marketing.topics.kicker, class="section-header--sm") }}
+        <div class="nicole-grid nicole-grid-cols-3">
+            {% for topic in marketing.topics.items %}
+            <article class="card home-offer__card">
+                <span class="nicole-card-number" aria-hidden="true">{{ topic.number }}</span>
+                <h3 class="home-offer__name">{{ topic.title }}</h3>
+                <p>{{ topic.body }}</p>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="final-cta-section marketing-cta" aria-labelledby="marketing-cta-title">
+    <div class="final-cta-content">
+        <p class="font-script section-kicker home-cta__kicker">{{ marketing.cta.kicker }}</p>
+        <h2 class="final-cta-title" id="marketing-cta-title">{{ marketing.cta.title }}</h2>
+        <p class="lead-text">{{ marketing.cta.lead }}</p>
+        <a class="btn final-cta-btn" href="{{ pageHero.cta.href }}">{{ pageHero.cta.label }}</a>
+    </div>
+</section>

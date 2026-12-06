@@ -1,10 +1,38 @@
 {
   "hero": {
     "kicker": "Kursy marketingowe",
-    "title": "Wyjdź z cienia i zbuduj markę premium.",
+    "title": "Wyjdź z cienia i\u00a0zbuduj markę premium.",
     "lead": "Sama perfekcyjna technika to dziś za mało, by wypełnić kalendarz. Przygotowuję dla Ciebie dedykowane materiały biznesowe, dzięki którym nauczysz się, jak świadomie wyceniać swoją pracę i prowadzić Instagrama, który realnie sprzedaje.",
     "meta": "Zbieramy chętnych na pierwszą edycję.",
-    "align": "start",
+    "portrait": "assets/PHOTO-2026-10-20-15-43-37 2.jpg",
+    "portraitAlt": "Nicole Bukiej w jasnej satynowej bluzce, siedząca na tle kremowej ściany",
+    "portraitPosition": "center 38%",
     "cta": { "label": "Zgłoś zainteresowanie", "href": "zapisz-sie.html" }
+  },
+  "topics": {
+    "kicker": "Więcej niż technika",
+    "title": "Zbuduj markę na własnych zasadach",
+    "items": [
+      {
+        "number": "01",
+        "title": "Marka premium",
+        "body": "Buduj spójny wizerunek, który komunikuje jakość Twojej pracy."
+      },
+      {
+        "number": "02",
+        "title": "Świadoma wycena",
+        "body": "Wyceniaj swoje usługi w sposób odzwierciedlający jakość Twojej pracy."
+      },
+      {
+        "number": "03",
+        "title": "Instagram i sprzedaż",
+        "body": "Rozwijaj komunikację, która wspiera sprzedaż Twoich usług."
+      }
+    ]
+  },
+  "cta": {
+    "kicker": "Bądź na bieżąco",
+    "title": "Twój kolejny krok w biznesie",
+    "lead": "Interesuje Cię pierwsza edycja kursów marketingowych? Zgłoś swoje zainteresowanie."
   }
 }
