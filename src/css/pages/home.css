@@ -7,89 +7,8 @@
 @import url("../components/final-cta.css");
 @import url("../components/intro.css");
 
-.page-home .home-hero--split {
-  background:
-    linear-gradient(
-      var(--color-white),
-      color-mix(in srgb, var(--color-white) 78%, transparent) var(--space-6),
-      color-mix(in srgb, var(--color-white) 24%, transparent) var(--space-16),
-      transparent calc(var(--space-16) + var(--space-12)),
-      transparent 86%,
-      var(--color-white)
-    ),
-    radial-gradient(ellipse at 76% 48%, var(--color-beige-warm), transparent 74%),
-    color-mix(in srgb, var(--color-beige-warm) 34%, var(--color-white));
-}
-
-.page-home .home-hero--split .arch-photo::before {
-  content: "";
-  position: absolute;
-  inset: calc(-1 * var(--space-2)) calc(-1 * var(--space-3));
-  border: 1px solid color-mix(in srgb, var(--color-espresso) 20%, var(--color-beige-warm));
-  border-radius: 50% 50% var(--radius-3xl) var(--radius-3xl);
-  pointer-events: none;
-}
-
 .page-home .home-hero--split .arch-photo {
   --arch-photo-position: 50% 50%;
-}
-
-.home-about-section--editorial {
-  --home-about-padding: clamp(var(--space-12), 5vw, var(--space-16));
-  padding-block: var(--home-about-padding) calc(0.82 * var(--home-about-padding));
-}
-
-.home-about--editorial {
-  gap: var(--space-10);
-  align-items: center;
-}
-
-.home-about--editorial .home-about__media {
-  position: relative;
-  isolation: isolate;
-  justify-self: center;
-  width: min(82%, 22rem);
-}
-
-.home-about--editorial .home-about__media::before {
-  content: "";
-  position: absolute;
-  inset: var(--space-3) var(--space-3) calc(-1 * var(--space-3)) calc(-1 * var(--space-3));
-  z-index: -2;
-  background-color: var(--color-beige-warm);
-  border-radius: var(--radius-xs);
-  pointer-events: none;
-}
-
-.home-about--editorial .home-about__portrait {
-  width: 100%;
-  border-radius: var(--space-2);
-  box-shadow: var(--shadow-arch);
-}
-
-.home-about--editorial .home-about__copy {
-  max-width: 32rem;
-}
-
-.home-about--editorial .home-about__copy .nicole-eyebrow {
-  margin-bottom: var(--space-1);
-}
-
-.home-about--editorial .home-about__quote {
-  margin-bottom: var(--space-4);
-}
-
-.home-about--editorial .home-about__quote p {
-  font-size: clamp(1.25rem, 2.1vw, 1.8rem);
-  line-height: 1.5;
-}
-
-.home-about--editorial .home-about__quote-mark {
-  display: block;
-  margin-bottom: var(--space-5);
-  color: color-mix(in srgb, var(--color-espresso) 28%, var(--color-beige-warm));
-  font-size: clamp(3.5rem, 5vw, 4rem);
-  line-height: 0.54;
 }
 
 .home-about--editorial .home-offer__link {
@@ -101,11 +20,6 @@
 }
 
 @media (min-width: 768px) {
-  .home-about--editorial {
-    grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
-    gap: clamp(var(--space-10), 6vw, var(--space-20));
-  }
-
   .home-about--editorial .home-about__media::after {
     content: "";
     position: absolute;

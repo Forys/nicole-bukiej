@@ -13,9 +13,11 @@
     "kicker": "Moja filozofia",
     "quote": "Wierzę, że idealna stylizacja zaczyna się od zdrowej, naturalnej płytki. Uczę, jak pracować czysto, bezpiecznie i z najwyższą dbałością o detal, aby każda praca była wizytówką Twojego salonu.",
     "name": "Nicole",
-    "portrait": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
-    "portraitAlt": "Nicole Bukiej",
-    "portraitPosition": "48% 18%"
+    "portrait": "assets/PHOTO-2026-10-20-15-43-38 3.jpg",
+    "portraitAlt": "Nicole Bukiej spogląda w górę, z dłońmi przy twarzy i widocznym jasnym manicurem",
+    "portraitWidth": 1467,
+    "portraitHeight": 2200,
+    "portraitPosition": "50% 64%"
   },
   "pillars": {
     "kicker": "W co wierzę",

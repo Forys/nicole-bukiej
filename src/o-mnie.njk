@@ -7,6 +7,7 @@ navCta:
   label: Zapisz się
   href: zapisz-sie.html
 bodyClass: page-about
+editorialAbout: true
 extra_css: <link rel="stylesheet" href="css/pages/about.css">
 extra_head: |
   <meta property="og:title" content="O mnie — Nicole Bukiej">
@@ -22,4 +23,12 @@ extra_head: |
 {% include "home/about.njk" %}
 {% include "about/pillars.njk" %}
 {% include "about/path.njk" %}
+{% set pageCta = {
+  kicker: home.cta.kicker,
+  title: home.cta.title,
+  button: home.cta.button,
+  image: "assets/PHOTO-2026-10-20-15-43-38 6.jpg",
+  imageAlt: "Nicole Bukiej w jasnym garniturze, siedząca na fotelu",
+  imagePosition: "50% 38%"
+} %}
 {% include "home/cta.njk" %}

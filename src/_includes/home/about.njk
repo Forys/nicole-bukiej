@@ -3,7 +3,7 @@
 <section class="section-py bg-white{% if editorialAbout %} home-about-section--editorial{% endif %}" id="{{ aboutBlock.id if aboutBlock.id else 'o-mnie' }}" aria-labelledby="home-about-kicker">
     <div class="container home-about{% if editorialAbout %} home-about--editorial{% endif %}">
         <div class="home-about__media">
-            {% if editorialAbout %}<img class="home-about__portrait" src="{{ aboutBlock.portrait }}" alt="{{ aboutBlock.portraitAlt }}" width="{{ aboutBlock.portraitWidth }}" height="{{ aboutBlock.portraitHeight }}" loading="lazy">{% else %}{{ archPhoto(aboutBlock.portrait, aboutBlock.portraitAlt, aboutBlock.portraitPosition, "arch-photo--sm") }}{% endif %}
+            {% if editorialAbout %}<img class="home-about__portrait" src="{{ aboutBlock.portrait }}" alt="{{ aboutBlock.portraitAlt }}" width="{{ aboutBlock.portraitWidth }}" height="{{ aboutBlock.portraitHeight }}" loading="lazy"{% if aboutBlock.portraitPosition %} style="object-position: {{ aboutBlock.portraitPosition }}"{% endif %}>{% else %}{{ archPhoto(aboutBlock.portrait, aboutBlock.portraitAlt, aboutBlock.portraitPosition, "arch-photo--sm") }}{% endif %}
         </div>
         <div class="home-about__copy">
             <p class="nicole-eyebrow" id="home-about-kicker">{{ aboutBlock.kicker }}</p>
