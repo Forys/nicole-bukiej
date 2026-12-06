@@ -14,7 +14,12 @@
       "slug": "3-dniowe",
       "title": "Szkolenia 3-dniowe",
       "meta": "3 dni · 24 godziny praktyki",
-      "lead": "Kompletna transformacja techniki — od fundamentów po zaawansowaną stylizację.",
+      "overview": {
+        "number": "03",
+        "unit": "dni",
+        "detail": "24 godziny praktyki",
+        "lead": "Kompletna transformacja techniki — od fundamentów po zaawansowaną stylizację."
+      },
       "intro": "Trzy dni intensywnej, świadomej pracy. To szkolenie dla stylistek, które chcą przebudować swoją technikę od podstaw i wyjść z pełnym warsztatem czystej, trwałej stylizacji.",
       "program": [
         {
@@ -64,7 +69,12 @@
       "slug": "2-dniowe",
       "title": "Szkolenia 2-dniowe",
       "meta": "2 dni · 16 godzin praktyki",
-      "lead": "Dwa dni skupionej praktyki — podnieś jakość i tempo swojej pracy.",
+      "overview": {
+        "number": "02",
+        "unit": "dni",
+        "detail": "16 godzin praktyki",
+        "lead": "Podnieś jakość i tempo swojej pracy dzięki skupionej praktyce."
+      },
       "intro": "Idealny balans między intensywnością a czasem. Dwa dni, podczas których dopracujesz technikę, przyspieszysz pracę i nauczysz się stylizacji, która trzyma się tygodniami.",
       "program": [
         {
@@ -104,7 +114,12 @@
       "slug": "1-dniowe",
       "title": "Szkolenia 1-dniowe",
       "meta": "1 dzień · 8 godzin praktyki",
-      "lead": "Jeden dzień, jeden temat — warsztat doskonalący konkretną umiejętność.",
+      "overview": {
+        "number": "01",
+        "unit": "dzień",
+        "detail": "8 godzin praktyki",
+        "lead": "Warsztat poświęcony doskonaleniu jednej konkretnej umiejętności."
+      },
       "intro": "Skoncentrowany warsztat dla stylistek, które chcą podszlifować jeden obszar: perfekcyjny french, czysty manicure lub szybką stylizację salonową. Maksimum praktyki w jeden dzień.",
       "program": [
         {
@@ -135,7 +150,11 @@
       "slug": "indywidualne",
       "title": "Szkolenia indywidualne",
       "meta": "1–2 dni · program ustalany indywidualnie",
-      "lead": "Program szyty na miarę — tylko Ty i Nicole, w Twoim tempie.",
+      "overview": {
+        "number": "1:1",
+        "detail": "1–2 dni · program ustalany indywidualnie",
+        "lead": "Pracujesz z Nicole w swoim tempie."
+      },
       "intro": "Najbardziej ekskluzywna forma nauki. Program budujemy wspólnie, w oparciu o Twoje cele, poziom i tempo pracy. Cała uwaga Nicole należy do Ciebie.",
       "program": [
         {

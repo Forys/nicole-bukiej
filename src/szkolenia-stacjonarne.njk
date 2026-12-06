@@ -6,7 +6,7 @@ navCurrent: stacjonarne
 navCta:
   label: Zapisz się
   href: zapisz-sie.html
-bodyClass: page-ofert
+bodyClass: page-ofert page-stacjonarne
 extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
 extra_head: |
   <meta property="og:title" content="Szkolenia stacjonarne — Nicole Bukiej">
@@ -14,21 +14,48 @@ extra_head: |
   <meta property="og:image" content="assets/og-image.jpeg">
   <meta property="og:type" content="website">
 ---
+{% from "ui/macros.njk" import sectionHeader %}
 {% set pageHero = stacjonarne.hero %}
 {% include "home/hero.njk" %}
-<section class="section-py" id="programy" aria-labelledby="stacjonarne-list">
+<section class="section-py stacjonarne-programs" id="programy" aria-labelledby="stacjonarne-list">
     <div class="container">
-        <h2 class="sr-only" id="stacjonarne-list">Programy szkoleń stacjonarnych</h2>
+        {{ sectionHeader("stacjonarne-list", "Wybierz program dla siebie", "Twój kierunek rozwoju") }}
         <div class="nicole-grid nicole-grid-cols-2">
             {% for course in stacjonarne.courses %}
             <article class="card home-offer__card">
-                <p class="nicole-eyebrow">{{ course.meta }}</p>
-                <h2 class="home-offer__name">{{ course.title }}</h2>
-                <p>{{ course.lead }}</p>
-                <a class="home-offer__link" href="szkolenia-stacjonarne-{{ course.slug }}.html">{{ stacjonarne.ctaLabel }}</a>
+                <h3 class="home-offer__name" id="program-{{ course.slug }}">{{ course.title }}</h3>
+                <p class="stacjonarne-programs__format">
+                    <span><span class="nicole-card-number">{{ course.overview.number }}</span>{% if course.overview.unit %} {{ course.overview.unit }}{% endif %}</span>
+                    <span>{{ course.overview.detail }}</span>
+                </p>
+                <p>{{ course.overview.lead }}</p>
+                <a class="home-offer__link" href="szkolenia-stacjonarne-{{ course.slug }}.html" id="link-{{ course.slug }}" aria-labelledby="link-{{ course.slug }} program-{{ course.slug }}">{{ stacjonarne.ctaLabel }}</a>
             </article>
             {% endfor %}
         </div>
     </div>
 </section>
-{% include "home/cta.njk" %}
+<section class="section-py stacjonarne-practice" aria-labelledby="stacjonarne-practice-title">
+    <div class="container">
+        {{ sectionHeader("stacjonarne-practice-title", "Praktyka, która robi różnicę", "Nauka przez doświadczenie") }}
+        <div class="stacjonarne-practice__gallery">
+            <figure>
+                <img src="assets/rozkwitnac/warsztaty.webp" alt="Uczestniczki pracują przy stanowiskach do manicure" width="682" height="1024" loading="lazy">
+                <figcaption>Zajęcia w projekcie „Pozwól sobie rozkwitnąć”</figcaption>
+            </figure>
+            <img src="assets/skora3.jpg" alt="Zbliżenie naturalnej płytki i skórek podczas pracy w rękawiczkach" width="1320" height="1709" loading="lazy">
+            <img src="assets/rozkwitnac/paznokcie.webp" alt="Gotowa stylizacja z mlecznoróżowym przejściem babyboomer" width="588" height="1024" loading="lazy">
+        </div>
+    </div>
+</section>
+{% set cta = home.cta %}
+<section class="final-cta-section" aria-labelledby="home-cta-title">
+    <div class="final-cta-content">
+        <p class="font-script section-kicker home-cta__kicker">{{ cta.kicker }}</p>
+        <h2 class="final-cta-title" id="home-cta-title">{{ cta.title }}</h2>
+        <a class="btn final-cta-btn" href="{{ cta.button.href }}">{{ cta.button.label }}</a>
+    </div>
+    <div class="final-cta-image">
+        <img src="{{ cta.image }}" alt="Nicole Bukiej w brązowej sukience, na tle wnęki w kształcie łuku" width="1467" height="2200" loading="lazy">
+    </div>
+</section>

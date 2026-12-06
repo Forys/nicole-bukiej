@@ -6,7 +6,8 @@ navCurrent: online
 navCta:
   label: Zapisz się
   href: zapisz-sie.html
-bodyClass: page-ofert
+bodyClass: page-ofert page-online
+editorialAbout: true
 extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
 extra_head: |
   <meta property="og:title" content="Szkolenia online — Nicole Bukiej">
@@ -26,10 +27,9 @@ extra_head: |
         <div class="nicole-grid nicole-grid-cols-3">
             {% for item in online.topics.items %}
             <article class="card home-offer__card">
-                <p class="nicole-eyebrow">{{ item.kicker }}</p>
-                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <h3 class="home-offer__name" id="online-topic-{{ loop.index }}">{{ item.title }}</h3>
                 <p>{{ item.body }}</p>
-                <a class="home-offer__link" href="{{ item.href }}">{{ online.topics.cta }}</a>
+                <a class="home-offer__link" href="{{ item.href }}" id="online-topic-link-{{ loop.index }}" aria-labelledby="online-topic-link-{{ loop.index }} online-topic-{{ loop.index }}">{{ item.cta if item.cta else online.topics.cta }}</a>
             </article>
             {% endfor %}
         </div>

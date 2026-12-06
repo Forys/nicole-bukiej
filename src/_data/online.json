@@ -15,22 +15,21 @@
     "cta": "Poznaj temat",
     "items": [
       {
-        "kicker": "Technika stylizacji",
         "title": "Czysty manicure",
         "body": "Świadoma praca z naturalną płytką, precyzja i estetyczne wykończenie.",
         "href": "swiadomy-manicure.html"
       },
       {
-        "kicker": "Technika stylizacji",
         "title": "Naturalny żel",
         "body": "Mniej produktu. Więcej kontroli. Naturalna stylizacja z dbałością o detal.",
-        "href": "zapisz-sie.html"
+        "href": "zapisz-sie.html",
+        "cta": "Zapytaj o szkolenie"
       },
       {
-        "kicker": "Technika stylizacji",
         "title": "French i babyboomer",
         "body": "Salonowa elegancja oparta na proporcjach, czystości i płynnym przejściu.",
-        "href": "zapisz-sie.html"
+        "href": "zapisz-sie.html",
+        "cta": "Zapytaj o szkolenie"
       }
     ]
   },
@@ -38,7 +37,11 @@
     "id": "filozofia",
     "kicker": "Filozofia Nicole",
     "quote": "Idealna stylizacja zaczyna się od zdrowej, naturalnej płytki.",
-    "name": "Nicole"
+    "name": "Nicole",
+    "portrait": "assets/after.png",
+    "portraitAlt": "Zbliżenie naturalnych paznokci po manicure, na tle białej rękawiczki",
+    "portraitWidth": 954,
+    "portraitHeight": 680
   },
   "cta": {
     "kicker": "Porozmawiajmy o Twoim celu",
@@ -47,7 +50,11 @@
       "label": "Porozmawiaj ze mną",
       "href": "kontakt.html"
     },
-    "image": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
-    "imageAlt": "Nicole Bukiej"
+    "image": "assets/PHOTO-2026-10-20-15-43-37 2.jpg",
+    "imageAlt": "Nicole Bukiej siedząca w jasnej satynowej bluzce",
+    "imageWidth": 1467,
+    "imageHeight": 2200,
+    "imageLazy": true,
+    "imagePosition": "50% 28%"
   }
 }

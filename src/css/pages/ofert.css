@@ -40,3 +40,189 @@
 .pricing-list {
   width: 100%;
 }
+
+.page-stacjonarne .stacjonarne-programs,
+.page-stacjonarne .stacjonarne-practice {
+  padding-block: clamp(var(--space-12), 6vw, var(--space-20));
+}
+
+.page-stacjonarne :is(.stacjonarne-programs, .stacjonarne-practice) .section-header {
+  margin-bottom: clamp(var(--space-8), 4vw, var(--space-14));
+}
+
+.page-stacjonarne .stacjonarne-programs .home-offer__card {
+  gap: var(--space-4);
+  padding: var(--space-6) clamp(var(--space-4), 2.4vw, var(--space-8));
+  background-color: color-mix(in srgb, var(--color-beige-warm) 27%, var(--color-white));
+  border-radius: var(--radius-2xl);
+  transition: none;
+  transform: none;
+}
+
+.page-stacjonarne .stacjonarne-programs .home-offer__name {
+  font-weight: 500;
+}
+
+.page-stacjonarne .stacjonarne-programs .home-offer__card p {
+  color: color-mix(in srgb, var(--color-muted) 75%, var(--color-espresso));
+}
+
+.page-stacjonarne .stacjonarne-programs .stacjonarne-programs__format {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2) var(--space-4);
+  align-self: stretch;
+  flex-grow: 0;
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.page-stacjonarne .stacjonarne-programs .nicole-card-number {
+  color: var(--color-muted);
+  font-size: clamp(2.5rem, 4vw, 2.9375rem);
+  font-weight: 300;
+  line-height: 1;
+}
+
+.page-stacjonarne .stacjonarne-programs .home-offer__link {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.page-stacjonarne .stacjonarne-practice {
+  background-color: color-mix(in srgb, var(--color-beige-warm) 24%, var(--color-white));
+}
+
+.page-stacjonarne .stacjonarne-practice__gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(var(--space-3), 2.8vw, var(--space-8));
+  max-width: 49rem;
+  margin-inline: auto;
+}
+
+.page-stacjonarne .stacjonarne-practice__gallery figure {
+  grid-column: 1 / -1;
+  margin: 0 auto;
+  width: min(100%, 20rem);
+}
+
+.page-stacjonarne .stacjonarne-practice__gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--space-2);
+}
+
+.page-stacjonarne .stacjonarne-practice__gallery figcaption {
+  margin-top: var(--space-2);
+  color: var(--color-espresso);
+  font-size: var(--fs-body);
+}
+
+@media (min-width: 768px) {
+  .page-stacjonarne .stacjonarne-practice__gallery {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 0.8fr);
+    align-items: center;
+  }
+
+  .page-stacjonarne .stacjonarne-practice__gallery figure {
+    grid-column: auto;
+  }
+}
+
+@media (min-width: 992px) {
+  .page-stacjonarne .stacjonarne-practice__gallery {
+    max-width: 60rem;
+  }
+
+  .page-stacjonarne .stacjonarne-practice__gallery figure {
+    width: 100%;
+  }
+}
+
+.page-online #kierunki {
+  padding-block: clamp(var(--space-12), 6vw, var(--space-20));
+  scroll-margin-top: var(--space-12);
+}
+
+.page-online #kierunki .section-header {
+  margin-bottom: clamp(var(--space-8), 4vw, var(--space-14));
+}
+
+.page-online #kierunki .home-offer__card {
+  gap: var(--space-3);
+  padding: var(--space-6) clamp(var(--space-4), 2.4vw, var(--space-8));
+  background-color: color-mix(in srgb, var(--color-beige-warm) 27%, var(--color-white));
+  border-radius: var(--radius-2xl);
+  transition: none;
+  transform: none;
+}
+
+.page-online #kierunki .home-offer__name {
+  font-weight: 600;
+}
+
+.page-online #kierunki .home-offer__link {
+  align-self: stretch;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.page-online #filozofia {
+  padding-block: clamp(var(--space-8), 2.5vw, var(--space-10))
+    calc(var(--home-about-padding) + var(--space-2));
+}
+
+.page-online #filozofia .home-about__media {
+  width: min(94%, 28rem);
+}
+
+.page-online #filozofia .home-about__portrait {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.page-online .final-cta-btn:focus-visible {
+  outline-color: var(--color-white);
+}
+
+@media (768px <= width < 1100px) {
+  .page-online .home-hero__lead {
+    max-width: 41vw;
+  }
+
+  .page-online .home-hero__wash {
+    background: linear-gradient(
+      90deg,
+      var(--color-white) 38%,
+      rgb(255 255 255 / 0.94) 47%,
+      rgb(255 255 255 / 0.52) 60%,
+      transparent 76%
+    );
+  }
+}
+
+@media (992px <= width < 1100px) {
+  .page-online .nav {
+    column-gap: var(--space-2);
+    padding-inline-start: var(--space-4);
+  }
+
+  .page-online .nav__list {
+    gap: var(--space-2);
+  }
+
+  .page-online .nav__wordmark {
+    font-size: 0.52rem;
+    letter-spacing: 0.22em;
+  }
+
+  .page-online .nav__cta {
+    padding-inline: var(--space-4);
+  }
+}

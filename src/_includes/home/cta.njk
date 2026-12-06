@@ -7,6 +7,6 @@
         <a class="btn final-cta-btn" href="{{ cta.button.href }}">{{ cta.button.label }}</a>
     </div>
     <div class="final-cta-image">
-        <img src="{{ cta.image }}" alt="{{ cta.imageAlt }}"{% if cta.imagePosition %} style="object-position: {{ cta.imagePosition }}"{% endif %}>
+        <img src="{{ cta.image }}" alt="{{ cta.imageAlt }}"{% if cta.imageWidth and cta.imageHeight %} width="{{ cta.imageWidth }}" height="{{ cta.imageHeight }}"{% endif %}{% if cta.imageLazy %} loading="lazy"{% endif %}{% if cta.imagePosition %} style="object-position: {{ cta.imagePosition }}"{% endif %}>
     </div>
 </section>
