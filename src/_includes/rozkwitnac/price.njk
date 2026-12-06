@@ -1,17 +1,24 @@
 {% from "ui/macros.njk" import sectionHeader %}
-<article class="enroll-card enroll-card--ice">
+<article class="enroll-card enroll-card--ice" aria-labelledby="rozkwitnac-price-title">
     {{ sectionHeader(
         id="rozkwitnac-price-title",
         title=rozkwitnac.price.kicker,
         class="section-header--sm",
         align="start"
     ) }}
-    <p class="nicole-eyebrow">{{ rozkwitnac.price.title }}</p>
-    <p class="price-amount">{{ rozkwitnac.price.amount }} <small>{{ rozkwitnac.price.unit }}</small></p>
-    <p class="pricing-subtitle">{{ rozkwitnac.price.vat }}</p>
+    <dl class="price-options">
+        <dt>{{ rozkwitnac.price.title }}</dt>
+        <dd class="price-amount">{{ rozkwitnac.price.amount }} <small>{{ rozkwitnac.price.unit }}</small></dd>
+        <dt>{{ rozkwitnac.price.once.label }}</dt>
+        <dd class="price-once">{{ rozkwitnac.price.once.amount }}</dd>
+    </dl>
+    <p class="payment-note">{{ rozkwitnac.price.vat }}</p>
+    <div class="price-financing">
+        <h3>{{ rozkwitnac.price.financing.title }}</h3>
+        <p><strong>{{ rozkwitnac.price.financing.limit }}</strong>, {{ rozkwitnac.price.financing.terms }}</p>
+    </div>
+    <p class="payment-note">{{ rozkwitnac.price.deposit }}</p>
     {% if rozkwitnac.price.cta %}
     <a class="btn" href="{{ rozkwitnac.price.cta.href }}">{{ rozkwitnac.price.cta.label }}</a>
     {% endif %}
-    <p class="price-once">{{ rozkwitnac.price.once }}</p>
-    <p class="pricing-subtitle">{{ rozkwitnac.price.note }}</p>
 </article>

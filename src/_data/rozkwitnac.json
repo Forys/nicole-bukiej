@@ -3,7 +3,7 @@
     "kicker": "Projekt · 4. edycja",
     "title": "Pozwól sobie rozkwitnąć 4.0",
     "lead": "Celem projektu jest spójny system stylizacji paznokci i biznesu – nie ilość technik, a jakość, logika i powtarzalność.",
-    "meta": "Styczeń – Kwiecień | 4. edycja",
+    "meta": "Styczeń – Kwiecień",
     "cta": { "label": "Dołącz do kolejnej edycji ↓", "href": "#jak-dolaczyc" },
     "portrait": "assets/rozkwitnac-hero.jpg",
     "portraitAlt": "Nicole Bukiej — projekt Pozwól sobie rozkwitnąć",
@@ -32,12 +32,12 @@
     "imageAlt": "Stylizacja paznokci — detal pracy Nicole",
     "imagePosition": "center 20%",
     "quote": "Robię 10 lat paznokcie i jak do tej pory to są najlepiej zainwestowane pieniądze",
+    "omitQuoteMarks": true,
     "cite": "Słowa kursantki",
     "kicker": "4 miesiące pracy technicznej i mentoringowej",
     "title": "To projekt dla czynnie pracujących stylistek paznokci i instruktorek, które chcą wejść na wyższy poziom – technicznie, mentalnie i biznesowo.",
     "paragraphs": [
       {
-        "emphasis": true,
         "html": "Zbudujesz system pracy, który pozwoli Ci wykonywać powtarzalne stylizacje na każdej klientce, myśleć kilka kroków do przodu i zyskać <span class=\"quote-story__highlight\">pewność siebie</span> w pracy."
       },
       {
@@ -96,8 +96,8 @@
   "business": {
     "title": "Filar Biznesowy",
     "lead": "3 spotkania online między zjazdami.",
-    "image": "assets/rozkwitnac-hero.jpg",
-    "imageAlt": "Nicole Bukiej — filar biznesowy projektu",
+    "image": "assets/PHOTO-2026-10-20-15-43-38 6.jpg",
+    "imageAlt": "Nicole Bukiej w jasnym garniturze, siedząca ze skrzyżowanymi ramionami",
     "items": [
       {
         "title": "Cennik i rentowność",
@@ -145,20 +145,58 @@
     "title": "Co mówią moje kursantki?",
     "titleScript": false,
     "shots": [
-      { "src": "assets/rozkwitnac/opinia-1.webp", "alt": "Wiadomość kursantki o pewności siebie i podniesieniu cen" },
-      { "src": "assets/rozkwitnac/opinia-2.webp", "alt": "Opinia o trwalszych stylizacjach i świadomej pracy" },
-      { "src": "assets/rozkwitnac/opinia-3.png", "alt": "Opinia kosmos.naildesign z Instagrama" },
-      { "src": "assets/rozkwitnac/opinia-4.png", "alt": "Opinia nails_studio_wp z Instagrama" }
+      {
+        "src": "assets/rozkwitnac/opinia-1.webp",
+        "alt": "Wiadomość kursantki o pewności siebie i podniesieniu cen",
+        "width": 797,
+        "height": 877,
+        "transcript": [
+          "Hej Nicole☺️",
+          "U mnie leci, grafik wydaje mi się że mam znowu przepełniony, moje obawy z podnoszeniem cen były w mojej głowie... klientki zostały, przyszły nowe. Ale gdyby nie ten projekt to nie podniosłabym cen o 30 zł. Ale zmieniło się moje myślenie, jestem teraz pewna siebie, bo wiem co robię, nauczyłaś mnie analizować pracę - to jest sztos! Jaka byłam głupia, że nie robiłam wcześniej zdjęć, dalej się nad tym zastanawiam, na co ja czekałam? No, ale w życiu wszystko jest po coś... mega podobają mi się teraz te pazy co robię, jak kończę to sobie myślę - też bym takie nosiła. Czasami mam chwile zwątpienia, ale to wtedy jak za dużo pracuję, to się wkurzam na siebie, że za dużo. Ale codziennie teraz jak jadę do pracy to sobie myślę, z jakimi skórkami wróci klientka, no i wracają z pięknymi, no jaram się tym! Klientki widzą różnicę, potrafię zauważyć czego już nie mogę frezować, jak ciąć cążkami, żeby nie robić zadziorów, każdy ruch jest przemyślany. Mam czasami problem, że nałożę za dużo żelu, ale walczę z tym, z moimi starymi nawykami. Mam ochotę na więcej, zainspirowałaś mnie do rzeczy, których zawsze się wypierałam.",
+          "Instagram powoli mi to idzie, ale tu nie mam czasu, staram się wrzucać, ale z tym mam najciężej, ale powoli:)",
+          "Nicole cieszę się, że Cię wybrałam na szkoleniowca. Jestem wdzięczna, że pojawiłaś się na mojej zawodowej drodze❤️"
+        ]
+      },
+      {
+        "src": "assets/rozkwitnac/opinia-2.webp",
+        "alt": "Opinia o trwalszych stylizacjach i świadomej pracy",
+        "width": 783,
+        "height": 684,
+        "transcript": [
+          "Projekt całkowicie zmienił moje podejście do pracy. Dziś pracuję świadomie, według konkretnego schematu, dzięki czemu moje stylizacje są trwalsze, a klientki zauważają ogromną różnicę, szczególnie w skórkach które wyglądają dobrze po czterech tygodniach Nauczyłam się też, że mniej produktu znaczy lepiej i potrafię to w prosty sposób wyjaśnić klientkom. Wszystko było przekazane jasno i konkretnie, co dało mi większą pewność siebie i sprawiło, że pracuję spokojniej oraz z dużo lepszymi efektami."
+        ]
+      },
+      {
+        "src": "assets/rozkwitnac/opinia-3.png",
+        "alt": "Opinia kosmos.naildesign z Instagrama",
+        "width": 924,
+        "height": 710,
+        "transcript": [
+          "Wzięłam udział w pierwszej edycji i z perspektywy czasu wiem, że ten projekt był moim najlepszym wyborem oraz najlepszą inwestycją w siebie 🥹🤍 Po każdym innym kursie czułam niedosyt – zawsze miałam wrażenie, że czegoś w nich brakuje: raz teorii, innym razem praktyki, a czasem szkolenie wydawało się po prostu niedokończone. Ten projekt był za to w 100% kompletny 🤍.",
+          "Ogrom wiedzy i praktyki przerósł moje najśmielsze oczekiwania. Do tego dochodzi atmosfera, której nie da się opisać słowami, oraz sama Nicole – nie ma lepszego szkoleniowca! Już po pierwszym dniu wdrożyłam nowe techniki do swojej pracy i natychmiast zobaczyłam efekty. Nie tylko ja je dostrzegłam – moje klientki wracały zachwycone trwałymi rezultatami, które utrzymywały się aż do kolejnej wizyty ✨.",
+          "Nicole, pokazujesz, że można osiągnąć wszystko i za to Ci dziękuję. Nie sądziłam, że ktokolwiek zdoła mi tak bardzo otworzyć oczy 🤍😌"
+        ]
+      },
+      {
+        "src": "assets/rozkwitnac/opinia-4.png",
+        "alt": "Opinia nails_studio_wp z Instagrama",
+        "width": 897,
+        "height": 463,
+        "transcript": [
+          "Byłam na pierwszej edycji projektu prowadzonego przez Nicole! Po prostu WOW. Nie da się tego lepiej opisać, mnóstwo wiedzy merytorycznej, praktyka, która w bardzo przyjemny sposób jest przekazywana przez Nicole, mnóstwo rozmów i niekończąca się dobra energia na szkoleniu 🔥 Tematy idealnie dopasowane, a szkolenia przeprowadzane z dokładnością od ściągania masy po idealne zdjęcia. Z chęcią zapisałabym się na drugą edycję i wiem, że bym tego nie żałowała 🥰😍 Jeszcze raz dziękuję Nicole 🫶🏻 Tymi szkoleniami otworzyłaś mi oczy i moja praca codzienna wskoczyła na zupełnie inny level 📈🤍"
+        ]
+      }
     ]
   },
   "story": {
+    "kicker": "Historia kursantki",
     "title": "Projekt Pozwól Sobie Rozkwitnąć",
     "videoId": "bdyX2M-b_sA",
     "videoTitle": "Justyna o projekcie Pozwól sobie rozkwitnąć",
-    "paragraphs": [
-      "Justyna wzięła udział w poprzedniej edycji projektu. Jej największą obawą były pieniądze – dziś powiedziała:",
-      "<strong>„Żeby znaleźć rozwiązanie trzeba zapłacić – każda wydana kasa na to, jest warta tego”</strong>",
-      "„<strong>Dzięki Tobie mam taką pewność siebie, wiem że umiem to robić,</strong> to mi dało takie poczucie, że wiem co robię. <strong>Przyjechałam z zamysłem, że wiem co chcę zmienić i zmieniłam.</strong>”"
+    "intro": "Justyna wzięła udział w poprzedniej edycji projektu. Jej największą obawą były pieniądze – dziś powiedziała:",
+    "quotes": [
+      "„Żeby znaleźć rozwiązanie trzeba zapłacić – każda wydana kasa na to, jest warta tego”",
+      "„Dzięki Tobie mam taką pewność siebie, wiem że umiem to robić, to mi dało takie poczucie, że wiem co robię. Przyjechałam z zamysłem, że wiem co chcę zmienić i zmieniłam.”"
     ],
     "cta": {
       "label": "Dołącz do kolejnej edycji",
@@ -166,15 +204,23 @@
     }
   },
   "outcomes": {
-    "kicker": "Efekty, które osiągniesz",
+    "kicker": "Galeria manicure",
     "title": "Po projekcie…",
     "titleScript": false,
-    "lead": "Zobacz jakość, precyzję i czystość stylizacji w projekcie.",
+    "lead": "Przykłady estetyki i techniki manicure z materiałów akademii Nicole Bukiej.",
     "gallery": [
-      { "src": "assets/rozkwitnac/paznokcie.webp", "alt": "Stylizacja babyboomer z projektu" },
-      { "src": "assets/PHOTO-2026-10-20-15-43-36.jpg", "alt": "Detal czystej stylizacji" },
-      { "src": "assets/PHOTO-2026-10-20-15-43-37.jpg", "alt": "Stylizacja z projektu" },
-      { "src": "assets/PHOTO-2026-10-20-15-43-38.jpg", "alt": "Praca kursantki z projektu" }
+      {
+        "src": "assets/ig-metamorfoza.jpg",
+        "alt": "Różowy, błyszczący manicure po stylizacji na dłoni opartej na białej rękawiczce",
+        "width": 576,
+        "height": 1024
+      },
+      {
+        "src": "assets/after.png",
+        "alt": "Naturalne, krótkie paznokcie po manicure na tle białej rękawiczki",
+        "width": 954,
+        "height": 680
+      }
     ],
     "columns": [
       {
@@ -207,24 +253,32 @@
     "title": "Terminy zjazdów",
     "titleScript": false,
     "items": [
-      { "body": "📅 7–8 stycznia" },
-      { "body": "📅 1–2 lutego" },
-      { "body": "📅 1–2 marca" },
-      { "body": "📅 1–2 kwietnia" }
+      { "body": "7–8 stycznia" },
+      { "body": "1–2 lutego" },
+      { "body": "1–2 marca" },
+      { "body": "1–2 kwietnia" }
     ],
     "note": "Ostatni zjazd zakończony jest uroczystą kolacją.",
     "disclaimer": "Program i daty szkolenia mogą ulec zmianie za potrzebą i zgodą uczestniczek. Daty spotkań online – do ustalenia z grupą."
   },
   "price": {
     "kicker": "Inwestycja w rozwój",
-    "title": "Płatność na raty",
+    "title": "Płatność za zjazdy",
     "titleScript": false,
     "amount": "2 700",
     "unit": "zł / zjazd",
     "vat": "Cena brutto (zawiera 23% VAT)",
     "cta": { "label": "Dowiedz się więcej", "href": "#jak-dolaczyc" },
-    "once": "🌸 Płatność jednorazowa: 10 800 zł",
-    "note": "🌸 Możliwość rozłożenia na raty (MediRaty): do kwoty 9600 zł, w ratach na 4, 8, 12, 24 miesiące. W przypadku płatności co zjazd, przed każdy kolejnym obowiązuje zadatek."
+    "once": {
+      "label": "Pełna cena programu przy płatności jednorazowej",
+      "amount": "10 800 zł"
+    },
+    "financing": {
+      "title": "Finansowanie MediRaty",
+      "limit": "Do 9 600 zł",
+      "terms": "w ratach na 4, 8, 12 lub 24 miesiące."
+    },
+    "deposit": "Przy płatności za poszczególne zjazdy przed każdym kolejnym obowiązuje zadatek."
   },
   "join": {
     "id": "jak-dolaczyc",
@@ -237,7 +291,7 @@
       "external": true
     },
     "image": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
-    "imageAlt": "Nicole Bukiej"
+    "imageAlt": "Nicole Bukiej w brązowej sukience, na tle łukowej wnęki"
   },
   "venue": {
     "name": "NB Centrum Szkoleniowe",

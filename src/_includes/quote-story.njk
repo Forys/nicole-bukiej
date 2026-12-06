@@ -19,7 +19,7 @@
                 {% if story.quote %}
                 <blockquote class="quote-story__blockquote">
                     <span class="quote-story__ornament" aria-hidden="true">“</span>
-                    <p class="quote-story__quote">„{{ story.quote }}”</p>
+                    <p class="quote-story__quote">{% if story.omitQuoteMarks %}{{ story.quote }}{% else %}„{{ story.quote }}”{% endif %}</p>
                     {% if story.cite %}
                     <footer class="quote-story__cite nicole-eyebrow">{{ story.cite }}</footer>
                     {% endif %}

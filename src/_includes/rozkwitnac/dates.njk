@@ -6,11 +6,14 @@
         class="section-header--sm",
         align="start"
     ) }}
-    <ul class="date-list">
+    <ol class="date-list" role="list">
         {% for item in rozkwitnac.dates.items %}
-        <li>{{ item.body }}</li>
+        <li>
+            <span class="date-list__number">{{ loop.index }}. zjazd</span>
+            <span class="date-list__day">{{ item.body }}</span>
+        </li>
         {% endfor %}
-    </ul>
-    <p class="lead-text">{{ rozkwitnac.dates.note }}</p>
+    </ol>
+    <p class="enroll-card__note">{{ rozkwitnac.dates.note }}</p>
     <p class="payment-note">{{ rozkwitnac.dates.disclaimer }}</p>
 </div>

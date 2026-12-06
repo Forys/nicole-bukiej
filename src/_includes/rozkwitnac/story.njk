@@ -5,15 +5,22 @@
                 class="embed-wrapper__frame"
                 src="https://www.youtube-nocookie.com/embed/{{ rozkwitnac.story.videoId }}?rel=0"
                 title="{{ rozkwitnac.story.videoTitle }}"
+                width="560"
+                height="315"
+                loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen
             ></iframe>
         </div>
         <div class="rozkwitnac-story__copy">
+            <p class="nicole-eyebrow">{{ rozkwitnac.story.kicker }}</p>
             <h2 class="section-title" id="rozkwitnac-story-title">{{ rozkwitnac.story.title }}</h2>
-            {% for p in rozkwitnac.story.paragraphs %}
-            <p class="lead-text">{{ p | safe }}</p>
+            <p class="lead-text">{{ rozkwitnac.story.intro }}</p>
+            {% for quote in rozkwitnac.story.quotes %}
+            <blockquote class="rozkwitnac-story__quote">
+                <p>{{ quote }}</p>
+            </blockquote>
             {% endfor %}
             <a class="btn" href="{{ rozkwitnac.story.cta.href }}">{{ rozkwitnac.story.cta.label }}</a>
         </div>

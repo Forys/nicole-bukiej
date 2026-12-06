@@ -3,11 +3,16 @@
     "kicker": "Kontakt · Nicole Bukiej",
     "title": "Porozmawiajmy.",
     "lead": "O Twojej technice. O Twoim biznesie. O kolejnym kroku, który chcesz zrobić.",
-    "align": "start",
-    "cta": { "label": "Napisz do mnie", "href": "https://wa.me/message/5ZTG32TPBETOH1", "external": true }
+    "portrait": "assets/PHOTO-2026-10-20-15-43-38 4.jpg",
+    "portraitAlt": "Uśmiechnięta Nicole Bukiej w jasnej marynarce, z telefonem w dłoniach",
+    "portraitPosition": "center 68%",
+    "cta": { "label": "Napisz na WhatsApp", "href": "https://wa.me/message/5ZTG32TPBETOH1", "external": true }
+  },
+  "details": {
+    "kicker": "Jestem dla Ciebie",
+    "title": "Skontaktuj się ze mną"
   },
   "talk": {
-    "kicker": "Bezpośrednio ze mną",
     "title": "Zacznijmy od rozmowy",
     "lead": "Masz pytanie o szkolenie lub projekt „Pozwól sobie rozkwitnąć”? Opowiedz mi o swoim doświadczeniu i o tym, czego potrzebujesz.",
     "whatsapp": "Porozmawiaj na WhatsApp",
@@ -27,9 +32,10 @@
     "kicker": "Twoja droga w akademii",
     "title": "Każdy kolejny krok zaczyna się od Ciebie.",
     "items": [
-      { "title": "Szkolenia stacjonarne", "href": "szkolenia-stacjonarne.html", "body": "Kameralne grupy, praktyka na modelkach." },
-      { "title": "Szkolenia online", "href": "szkolenia-online.html", "body": "Czysta technika, którą omawiasz ze mną zdalnie." },
-      { "title": "Kursy marketingowe", "href": "kursy-marketingowe.html", "body": "Marka, cennik i Instagram, który sprzedaje." }
+      { "title": "Szkolenia stacjonarne", "href": "szkolenia-stacjonarne.html" },
+      { "title": "Szkolenia online", "href": "szkolenia-online.html" },
+      { "title": "Pozwól sobie rozkwitnąć", "href": "projekt-pozwol-sobie-rozkwitnac.html" },
+      { "title": "Kursy marketingowe", "href": "kursy-marketingowe.html" }
     ]
   }
 }

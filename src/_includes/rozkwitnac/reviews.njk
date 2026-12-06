@@ -1,17 +1,25 @@
 {% from "ui/macros.njk" import sectionHeader %}
-<section class="section-py shots-band pattern-band" id="opinie" aria-labelledby="home-reviews-title">
+<section class="section-py shots-band" id="opinie" aria-labelledby="home-reviews-title">
     <div class="container">
-        <div class="panel-card panel-card--title">
-            {{ sectionHeader(
-                id="home-reviews-title",
-                title=rozkwitnac.reviews.title,
-                class="section-header--sm"
-            ) }}
-        </div>
+        {{ sectionHeader(
+            id="home-reviews-title",
+            title=rozkwitnac.reviews.title,
+            class="section-header--sm"
+        ) }}
         <div class="shot-grid">
             {% for shot in rozkwitnac.reviews.shots %}
             <figure class="shot-card">
-                <img src="{{ shot.src }}" alt="{{ shot.alt }}" width="720" height="900">
+                <img src="{{ shot.src }}" alt="{{ shot.alt }}" width="{{ shot.width }}" height="{{ shot.height }}" loading="lazy">
+                <figcaption class="shot-card__caption">
+                    <details>
+                        <summary>Przeczytaj opinię<span class="sr-only"> — {{ shot.alt }}</span></summary>
+                        <blockquote class="shot-card__transcript">
+                            {% for paragraph in shot.transcript %}
+                            <p>{{ paragraph }}</p>
+                            {% endfor %}
+                        </blockquote>
+                    </details>
+                </figcaption>
             </figure>
             {% endfor %}
         </div>

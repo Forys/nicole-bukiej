@@ -58,9 +58,9 @@
 </ul>
 {% endmacro %}
 
-{% macro mediaFrame(src, alt, class="") %}
+{% macro mediaFrame(src, alt, class="", lazy=false) %}
 <figure class="media-frame {{ class }}">
-    <img class="media-frame__img" src="{{ src }}" alt="{{ alt }}" width="720" height="900">
+    <img class="media-frame__img" src="{{ src }}" alt="{{ alt }}" width="720" height="900"{% if lazy %} loading="lazy"{% endif %}>
 </figure>
 {% endmacro %}
 

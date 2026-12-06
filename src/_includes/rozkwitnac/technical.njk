@@ -2,7 +2,7 @@
 <section class="section-py split-section pattern-band" id="filar-techniczny" aria-labelledby="rozkwitnac-tech-title">
     <div class="container">
         <div class="panel-card split-section__grid">
-            {{ mediaFrame(rozkwitnac.technical.image, rozkwitnac.technical.imageAlt) }}
+            {{ mediaFrame(rozkwitnac.technical.image, rozkwitnac.technical.imageAlt, lazy=true) }}
             <div class="split-section__copy">
                 {{ sectionHeader(
                     id="rozkwitnac-tech-title",
@@ -17,9 +17,9 @@
         </div>
     </div>
 </section>
-<section class="section-py section-py--tight" aria-labelledby="rozkwitnac-plan-title">
+<section class="section-py rozkwitnac-plan" aria-labelledby="rozkwitnac-plan-title">
     <div class="container">
-        <h3 class="section-title plan-title" id="rozkwitnac-plan-title">{{ rozkwitnac.technical.planTitle }}</h3>
+        <h2 class="section-title plan-title" id="rozkwitnac-plan-title">{{ rozkwitnac.technical.planTitle }}</h2>
         {{ cardGrid(rozkwitnac.technical.sessions, "nicole-grid-cols-2", "rozkwitnac-sessions") }}
     </div>
 </section>

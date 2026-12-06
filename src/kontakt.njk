@@ -6,51 +6,65 @@ navCurrent: kontakt
 navCta:
   label: Zapisz się
   href: zapisz-sie.html
-bodyClass: page-ofert
-extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+bodyClass: page-ofert page-kontakt
+extra_css: |
+  <link rel="stylesheet" href="css/pages/ofert.css">
+  <link rel="stylesheet" href="css/pages/kontakt.css">
 extra_head: |
   <meta property="og:title" content="Kontakt — Nicole Bukiej">
   <meta property="og:description" content="Porozmawiajmy o Twojej technice, biznesie i kolejnym kroku, który chcesz zrobić.">
   <meta property="og:image" content="assets/og-image.jpeg">
   <meta property="og:type" content="website">
 ---
+{% from "ui/macros.njk" import sectionHeader %}
 {% set pageHero = kontakt.hero %}
 {% include "home/hero.njk" %}
 
-<section class="section-py bg-light" id="rozmowa" aria-labelledby="kontakt-talk-title">
-    <div class="container-narrow">
-        <p class="font-script section-kicker">{{ kontakt.talk.kicker }}</p>
-        <h2 class="section-title" id="kontakt-talk-title">{{ kontakt.talk.title }}</h2>
-        <p class="lead-text">{{ kontakt.talk.lead }}</p>
-        <a class="btn" href="{{ site.whatsapp }}" rel="noopener noreferrer" target="_blank">{{ kontakt.talk.whatsapp }}</a>
-        <p class="lead-text kontakt-form-note">{{ kontakt.talk.formNote }}</p>
-        <a class="home-offer__link" href="{{ kontakt.talk.formHref }}">{{ kontakt.talk.formCta }}</a>
-    </div>
-</section>
-
-<section class="section-py" id="spotkajmy-sie" aria-labelledby="kontakt-venue-title">
-    <div class="container-narrow">
-        <p class="font-script section-kicker">{{ kontakt.venue.kicker }}</p>
-        <h2 class="section-title" id="kontakt-venue-title">{{ kontakt.venue.title }}</h2>
-        <p class="lead-text">{{ kontakt.venue.address }}<br>{{ kontakt.venue.city }}</p>
-        <a class="home-offer__link" href="{{ kontakt.venue.mapsHref }}" rel="noopener noreferrer" target="_blank">{{ kontakt.venue.mapsLabel }}</a>
-    </div>
-</section>
-
-<section class="section-py bg-light" aria-labelledby="kontakt-paths-title">
+<section class="section-py kontakt-details" aria-labelledby="kontakt-details-title">
     <div class="container">
-        <header class="section-header section-header--md">
-            <p class="font-script section-kicker">{{ kontakt.paths.kicker }}</p>
-            <h2 class="section-title" id="kontakt-paths-title">{{ kontakt.paths.title }}</h2>
-        </header>
-        <div class="nicole-grid nicole-grid-cols-3">
-            {% for item in kontakt.paths.items %}
-            <article class="card home-offer__card">
-                <h3 class="home-offer__name">{{ item.title }}</h3>
-                <p>{{ item.body }}</p>
-                <a class="home-offer__link" href="{{ item.href }}">Poznaj ofertę</a>
-            </article>
-            {% endfor %}
+        {{ sectionHeader("kontakt-details-title", kontakt.details.title, kontakt.details.kicker, class="section-header--sm") }}
+        <div class="nicole-grid nicole-grid-cols-2">
+            <section class="card kontakt-card" id="rozmowa" aria-labelledby="kontakt-talk-title">
+                <h3 class="home-offer__name" id="kontakt-talk-title">{{ kontakt.talk.title }}</h3>
+                <p class="lead-text">{{ kontakt.talk.lead }}</p>
+                <a class="btn" href="{{ site.whatsapp }}" rel="noopener noreferrer" target="_blank">{{ kontakt.talk.whatsapp }}</a>
+                <div class="kontakt-card__form">
+                    <p class="lead-text">{{ kontakt.talk.formNote }}</p>
+                    <a class="home-offer__link" href="{{ kontakt.talk.formHref }}">{{ kontakt.talk.formCta }}</a>
+                </div>
+            </section>
+            <section class="card kontakt-card" id="spotkajmy-sie" aria-labelledby="kontakt-venue-title">
+                <p class="nicole-eyebrow kontakt-card__location">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path>
+                        <circle cx="12" cy="10" r="2.5"></circle>
+                    </svg>
+                    <span>{{ kontakt.venue.kicker }}</span>
+                </p>
+                <h3 class="home-offer__name" id="kontakt-venue-title">{{ kontakt.venue.title }}</h3>
+                <address class="kontakt-card__address">
+                    <span class="kontakt-card__street">{{ kontakt.venue.address }}</span>
+                    {{ kontakt.venue.city }}
+                </address>
+                <div class="kontakt-card__actions">
+                    <a class="btn btn--ghost kontakt-card__directions" href="{{ kontakt.venue.mapsHref }}" rel="noopener noreferrer" target="_blank">{{ kontakt.venue.mapsLabel }}</a>
+                </div>
+            </section>
         </div>
     </div>
 </section>
+
+<nav class="section-py kontakt-paths" aria-labelledby="kontakt-paths-title">
+    <div class="container">
+        {{ sectionHeader("kontakt-paths-title", kontakt.paths.title, kontakt.paths.kicker, class="section-header--sm") }}
+        <ul class="nicole-grid kontakt-paths__list">
+            {% for item in kontakt.paths.items %}
+            <li>
+                <a class="kontakt-paths__link" href="{{ item.href }}">
+                    {{ item.title }} <span aria-hidden="true">→</span>
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</nav>
