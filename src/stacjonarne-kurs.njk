@@ -7,24 +7,35 @@ pagination:
 permalink: "/szkolenia-stacjonarne-{{ course.slug }}.html"
 eleventyComputed:
   title: "{{ course.title }} — Nicole Bukiej"
+  navCta:
+    label: Zapisz się
+    href: "zapisz-sie.html?track=stacjonarne&course={{ course.slug | urlencode }}"
+  extra_head: |
+    <meta name="description" content="{{ course.intro | escape }}">
+    <meta property="og:title" content="{{ course.title | escape }} — Nicole Bukiej">
+    <meta property="og:description" content="{{ course.intro | escape }}">
+    <meta property="og:image" content="https://nicolebukiej.pl/assets/og-image.jpeg">
+    <meta property="og:type" content="website">
 navCurrent: stacjonarne
-navCta:
-  label: Zapisz się
-  href: zapisz-sie.html
-bodyClass: page-ofert
-extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
-extra_head: |
-  <meta property="og:title" content="Szkolenia stacjonarne — Nicole Bukiej">
-  <meta property="og:image" content="assets/og-image.jpeg">
-  <meta property="og:type" content="website">
+bodyClass: page-ofert page-stacjonarny-kurs
+extra_css: |
+  <link rel="stylesheet" href="css/pages/ofert.css">
+  <link rel="stylesheet" href="css/components/reviews.css">
+  <link rel="stylesheet" href="css/pages/stacjonarne.css">
 ---
+{% from "stacjonarne/dates.njk" import trainingDates %}
+{% from "stacjonarne/gallery.njk" import trainingGallery %}
 {% set pageHero = {
   kicker: "Szkolenia stacjonarne",
   title: course.title,
   lead: course.intro,
   meta: course.meta,
-  align: "start",
-  cta: { label: "Zapisz się", href: "zapisz-sie.html" }
+  portrait: stacjonarne.hero.portrait,
+  portraitAlt: stacjonarne.hero.portraitAlt,
+  portraitWidth: stacjonarne.hero.portraitWidth,
+  portraitHeight: stacjonarne.hero.portraitHeight,
+  portraitPosition: stacjonarne.hero.portraitPosition,
+  cta: navCta
 } %}
 {% include "home/hero.njk" %}
 
@@ -33,7 +44,7 @@ extra_head: |
         <header class="section-header section-header--md">
             <h2 class="section-title" id="course-program-title">Program szkolenia</h2>
         </header>
-        <div class="nicole-grid nicole-grid-cols-2">
+        <div class="nicole-grid stacjonarne-course__program stacjonarne-course__program--{{ course.program.length }}">
             {% for day in course.program %}
             <article class="card home-offer__card">
                 <h3 class="home-offer__name">{{ day.title }}</h3>
@@ -48,7 +59,18 @@ extra_head: |
     </div>
 </section>
 
-<section class="section-py" id="sala" aria-labelledby="course-sala-title">
+{% if course.gallery.effects.length %}
+<section class="section-py" id="efekty" aria-labelledby="course-effects-title">
+    <div class="container">
+        <header class="section-header section-header--sm">
+            <h2 class="section-title" id="course-effects-title">Przykłady stylizacji</h2>
+        </header>
+        {{ trainingGallery(course.gallery.effects, stacjonarne.media) }}
+    </div>
+</section>
+{% endif %}
+
+<section class="section-py{% if course.gallery.effects.length %} bg-light{% endif %}" id="sala" aria-labelledby="course-sala-title">
     <div class="container">
         <header class="section-header section-header--md">
             <h2 class="section-title" id="course-sala-title">Co Cię czeka na sali</h2>
@@ -58,10 +80,11 @@ extra_head: |
             <li>{{ item }}</li>
             {% endfor %}
         </ul>
+        {{ trainingGallery(course.gallery.atmosphere, stacjonarne.media) }}
     </div>
 </section>
 
-<section class="section-py bg-light" id="rady" aria-labelledby="course-tips-title">
+<section class="section-py" id="rady" aria-labelledby="course-tips-title">
     <div class="container">
         <header class="section-header section-header--md">
             <h2 class="section-title" id="course-tips-title">Rady przed przyjazdem</h2>
@@ -74,12 +97,21 @@ extra_head: |
     </div>
 </section>
 
+{% if course.reviews and course.reviews.items.length %}
+{% set reviewsBlock = course.reviews %}
+{% include "home/reviews.njk" %}
+{% endif %}
+{{ trainingDates(stacjonarneTerminy.byCourse[course.slug], course) }}
+
 {% set pageCta = {
   kicker: "Zapisz się",
   title: course.title,
-  button: { label: "Przejdź do formularza", href: "zapisz-sie.html" },
+  button: { label: "Przejdź do formularza", href: navCta.href },
   image: "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
-  imageAlt: "Nicole Bukiej"
+  imageAlt: "Nicole Bukiej w brązowej sukience, na tle wnęki w kształcie łuku",
+  imageWidth: 1467,
+  imageHeight: 2200,
+  imageLazy: true
 } %}
 {% include "home/cta.njk" %}
 

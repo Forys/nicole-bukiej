@@ -2,12 +2,12 @@
 <article class="enroll-card enroll-card--ice" aria-labelledby="rozkwitnac-price-title">
     {{ sectionHeader(
         id="rozkwitnac-price-title",
-        title=rozkwitnac.price.kicker,
+        title=rozkwitnac.price.title,
         class="section-header--sm",
         align="start"
     ) }}
     <dl class="price-options">
-        <dt>{{ rozkwitnac.price.title }}</dt>
+        <dt>{{ rozkwitnac.price.paymentLabel }}</dt>
         <dd class="price-amount">{{ rozkwitnac.price.amount }} <small>{{ rozkwitnac.price.unit }}</small></dd>
         <dt>{{ rozkwitnac.price.once.label }}</dt>
         <dd class="price-once">{{ rozkwitnac.price.once.amount }}</dd>

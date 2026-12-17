@@ -1,0 +1,63 @@
+{
+  "hero": {
+    "kicker": "Indywidualny rozwój",
+    "title": "Konsultacje 1:1",
+    "lead": "Jeśli chcesz spojrzeć na swój biznes z nowej perspektywy, porozmawiajmy o tym, jak połączyć estetykę stylizacji, jakość usług i komunikację Twojej marki.",
+    "portrait": "assets/PHOTO-2026-10-20-15-43-37 2.jpg",
+    "portraitAlt": "Nicole Bukiej w jasnej satynowej bluzce, siedząca na tle kremowej ściany",
+    "portraitWidth": 1467,
+    "portraitHeight": 2200,
+    "portraitPosition": "50% 32%",
+    "cta": { "label": "Zapytaj o konsultację", "href": "kontakt.html" }
+  },
+  "topics": {
+    "id": "obszary-wsparcia",
+    "headingId": "obszary-wsparcia-title",
+    "title": "Obszary indywidualnego wsparcia",
+    "lead": "O tych tematach możemy porozmawiać w zależności od tego, czego potrzebujesz na swoim etapie rozwoju.",
+    "grid": "nicole-grid-cols-3",
+    "items": [
+      {
+        "title": "Marka osobista i Instagram",
+        "body": "Spójny wizerunek, świadoma komunikacja i docieranie do klientek, które cenią Twój styl pracy."
+      },
+      {
+        "title": "Biznes i organizacja pracy",
+        "body": "Rozwój działalności, świadoma wycena i budowanie wysokiego standardu obsługi klientek."
+      },
+      {
+        "title": "Jakość i kierunek rozwoju",
+        "body": "Rozpoznanie wyzwań w Twojej pracy i określenie dalszego kierunku rozwoju zawodowego."
+      }
+    ]
+  },
+  "audience": {
+    "title": "Dla kogo?",
+    "lead": "Dla stylistek paznokci, które chcą świadomie rozwijać swoje usługi i biznes.",
+    "items": [
+      "Potrzebujesz indywidualnego spojrzenia na swój rozwój.",
+      "Chcesz świadomie budować własną markę.",
+      "Chcesz podnosić standard swoich usług.",
+      "Szukasz wsparcia w określeniu dalszego kierunku biznesowego."
+    ]
+  },
+  "cta": {
+    "kicker": "Kontakt",
+    "title": "Porozmawiajmy o Twoim rozwoju",
+    "lead": "Każda stylistka ma inne potrzeby i cele. Skontaktuj się ze mną, aby porozmawiać o możliwościach indywidualnego wsparcia.",
+    "button": { "label": "Zapytaj o konsultację", "href": "kontakt.html" },
+    "image": "assets/PHOTO-2026-10-20-15-43-38 2.jpg",
+    "imageAlt": "Nicole Bukiej w brązowej sukience, stojąca na tle wnęki w kształcie łuku",
+    "imageWidth": 1467,
+    "imageHeight": 2200,
+    "imageLazy": true,
+    "imagePosition": "center 36%"
+  },
+  "homeOffer": {
+    "kicker": "Indywidualne wsparcie",
+    "title": "Konsultacje 1:1",
+    "body": "Rozwijaj swoją markę, jakość usług i biznes z indywidualnym wsparciem dopasowanym do Twoich potrzeb.",
+    "cta": "Poznaj konsultacje 1:1",
+    "href": "konsultacje-1-1.html"
+  }
+}

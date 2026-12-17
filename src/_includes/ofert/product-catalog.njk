@@ -1,0 +1,36 @@
+{% macro productCatalog(catalog) %}
+<section class="section-py online-catalog" id="{{ catalog.id }}" aria-labelledby="{{ catalog.id }}-title">
+    <div class="container">
+        <header class="online-catalog__heading">
+            <h2 class="section-title" id="{{ catalog.id }}-title">{{ catalog.title }}</h2>
+            {% if catalog.related %}
+            <a class="online-catalog__jump" href="{{ catalog.related.href }}">{{ catalog.related.label }} <span aria-hidden="true">↓</span></a>
+            {% endif %}
+        </header>
+        <div class="nicole-grid online-catalog__grid">
+            {% for item in catalog.items %}
+            <article class="card home-offer__card{% if item.image %} online-catalog__card--with-media{% endif %}">
+                {% if item.image %}
+                <div class="online-catalog__media">
+                    <img src="{{ item.image.src }}" alt="{{ item.image.alt }}" width="{{ item.image.width }}" height="{{ item.image.height }}" loading="lazy" decoding="async">
+                </div>
+                {% endif %}
+                <header class="online-catalog__card-header">
+                    <p class="nicole-eyebrow">{{ item.type }}</p>
+                    <h3 class="home-offer__name">{{ item.title }}</h3>
+                </header>
+                <p class="online-catalog__description">{{ item.body }}</p>
+                {% if item.price or item.href %}
+                <footer class="online-catalog__card-footer">
+                    {% if item.price %}<p class="online-catalog__price">{{ item.price }}</p>{% endif %}
+                    {% if item.href %}
+                    <a class="btn online-catalog__action" href="{{ item.href }}">{{ item.cta if item.cta else "Kup dostęp" }}<span class="sr-only"> {{ item.title }}</span></a>
+                    {% endif %}
+                </footer>
+                {% endif %}
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endmacro %}

@@ -2,34 +2,53 @@
   "hero": {
     "kicker": "Akademia Nicole Bukiej",
     "title": "Szkolenia online",
-    "lead": "Czysta technika. Świadome decyzje. Poznaj kierunki rozwoju, które możesz omówić ze mną bez wychodzenia z domu.",
-    "meta": "Technika · Estetyka · Świadomość",
-    "cta": { "label": "Poznaj kierunki ↓", "href": "#kierunki" },
+    "lead": "Kursy, webinary i e-booki do nauki we własnym tempie na WebToLearn.",
+    "cta": { "label": "Zobacz produkty", "href": "#kierunki" },
     "backdrop": "assets/szkolenia-online-hero.jpg",
     "backdropPosition": "72% 48%"
   },
-  "topics": {
-    "kicker": "Twój kierunek rozwoju",
-    "title": "Przyjrzyj się detalom",
-    "lead": "Od naturalnej płytki po dopracowane wykończenie.",
-    "cta": "Poznaj temat",
+  "courses": {
+    "id": "kierunki",
+    "title": "Kursy online i webinary",
+    "related": { "label": "Przejdź do e-booków", "href": "#ebooki" },
     "items": [
       {
-        "title": "Czysty manicure",
-        "body": "Świadoma praca z naturalną płytką, precyzja i estetyczne wykończenie.",
-        "href": "swiadomy-manicure.html"
+        "title": "Bezpieczne ściąganie stylizacji",
+        "type": "Kurs online",
+        "body": "Naucz się kontrolować nacisk frezu i zdejmować stylizację z dbałością o naturalną płytkę.",
+        "image": { "src": "assets/online/sciaganie-stylizacji.webp", "alt": "Okładka kursu Bezpieczne ściąganie stylizacji", "width": 700, "height": 525 },
+        "price": "299 zł",
+        "href": "https://nicolebukiej.elms.pl/s/bezpieczne-sciaganie-stylizacji.html"
       },
       {
-        "title": "Naturalny żel",
-        "body": "Mniej produktu. Więcej kontroli. Naturalna stylizacja z dbałością o detal.",
-        "href": "zapisz-sie.html",
-        "cta": "Zapytaj o szkolenie"
+        "title": "Cienka i równa hybryda",
+        "type": "Webinar",
+        "body": "Dobierz bazę do rodzaju płytki i przejdź krok po kroku przez cienką, równą aplikację bazy i koloru.",
+        "image": { "src": "assets/online/cienka-i-rowna-hybryda.webp", "alt": "Okładka webinaru Cienka i równa hybryda", "width": 700, "height": 525 },
+        "price": "149 zł",
+        "href": "https://nicolebukiej.elms.pl/s/15147852808.html"
       },
       {
-        "title": "French i babyboomer",
-        "body": "Salonowa elegancja oparta na proporcjach, czystości i płynnym przejściu.",
-        "href": "zapisz-sie.html",
-        "cta": "Zapytaj o szkolenie"
+        "title": "Świadomy Manicure",
+        "type": "Kurs online",
+        "body": "Naucz się rozpoznawać potrzeby różnych typów skóry i świadomie dobierać sposób opracowania skórek.",
+        "image": { "src": "assets/okladka.jpeg", "alt": "Okładka kursu Świadomy Manicure", "width": 512, "height": 800 },
+        "href": "https://nicolebukiej.pl/swiadomy-manicure",
+        "cta": "Zobacz szkolenie"
+      }
+    ]
+  },
+  "ebooks": {
+    "id": "ebooki",
+    "title": "E-booki i materiały edukacyjne",
+    "items": [
+      {
+        "title": "Mapa zapowietrzeń",
+        "type": "E-book",
+        "body": "Rozpoznaj przyczyny zapowietrzeń na zdjęciach i przykładach z praktyki. Sprawdź, jak przygotowanie płytki wpływa na trwałość stylizacji.",
+        "image": { "src": "assets/online/mapa-zapowietrzen.webp", "alt": "Okładka e-booka Mapa zapowietrzeń", "width": 700, "height": 525 },
+        "price": "119 zł",
+        "href": "https://nicolebukiej.elms.pl/s/e-book-mapa-zapowietrzen.html"
       }
     ]
   },
@@ -42,6 +61,35 @@
     "portraitAlt": "Zbliżenie naturalnych paznokci po manicure, na tle białej rękawiczki",
     "portraitWidth": 954,
     "portraitHeight": 680
+  },
+  "reviews": [
+    {
+      "quote": "Te szkolenie potrzebne jest CAŁEJ branży paznokciowej",
+      "course": "Bezpieczne ściąganie stylizacji"
+    }
+  ],
+  "platform": {
+    "login": "https://nicolebukiej.elms.pl/next/public/login",
+    "faq": [
+      {
+        "q": "Nie pamiętam hasła do platformy. Jak je zresetować?",
+        "a": "Otwórz formularz przypomnienia hasła i wpisz adres e-mail powiązany z Twoim kontem.",
+        "link": { "label": "Przejdź do formularza resetowania hasła", "href": "https://nicolebukiej.elms.pl/next/public/reminder_password" }
+      },
+      {
+        "q": "Na jak długo otrzymuję dostęp do zakupionych materiałów?",
+        "a": "Dostęp do kupowanego osobno kursu „Bezpieczne ściąganie stylizacji” trwa 30 dni od daty zakupu. Do webinaru „Cienka i równa hybryda” dostęp trwa 30 dni. Czas dostępu do pakietów Świadomego Manicure znajdziesz na stronie szkolenia.",
+        "link": { "label": "Zobacz stronę Świadomego Manicure", "href": "https://nicolebukiej.pl/swiadomy-manicure" }
+      },
+      {
+        "q": "Jak poprosić o fakturę za zakup?",
+        "a": "W formularzu zamówienia WebToLearn zaznacz opcję „Proszę o wystawienie faktury” i uzupełnij dane do faktury."
+      },
+      {
+        "q": "Gdzie znajdę swoje szkolenia i e-booki?",
+        "a": "Materiały znajdziesz na swoim koncie na platformie WebToLearn Nicole Bukiej po zalogowaniu."
+      }
+    ]
   },
   "cta": {
     "kicker": "Porozmawiajmy o Twoim celu",

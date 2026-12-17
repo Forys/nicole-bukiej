@@ -32,3 +32,25 @@
   color: var(--color-muted);
   font-size: var(--fs-body-sm);
 }
+
+.page-enroll .form-group[hidden] {
+  display: none;
+}
+
+.page-enroll .form-group__control {
+  min-width: 0;
+}
+
+.page-enroll .form-group__control::placeholder {
+  color: var(--color-muted);
+}
+
+.enroll__lead a {
+  color: var(--color-espresso);
+  text-underline-offset: 0.2em;
+}
+
+.enroll__status:not(:empty) {
+  margin-top: var(--space-4);
+  color: var(--color-espresso);
+}

@@ -1,0 +1,224 @@
+.stacjonarne-programs {
+  padding-block: clamp(var(--space-10), 5vw, var(--space-16));
+}
+
+.stacjonarne-programs .section-header {
+  margin-bottom: clamp(var(--space-6), 3.5vw, var(--space-10));
+}
+
+.stacjonarne-programs__grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  max-width: 68rem;
+  margin-inline: auto;
+}
+
+@media (min-width: 640px) {
+  .stacjonarne-programs__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.stacjonarne-programs__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+  padding: clamp(var(--space-4), 2.5vw, var(--space-8));
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  background: var(--color-white);
+  color: var(--color-espresso);
+  text-decoration: none;
+  transition: border-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+.stacjonarne-programs__card:hover,
+.stacjonarne-programs__card:focus-visible {
+  border-color: var(--color-muted);
+  box-shadow: var(--shadow-card);
+}
+
+.stacjonarne-programs__summary .home-offer__name {
+  font-size: clamp(1.125rem, 2vw, var(--fs-xl));
+  font-weight: 600;
+  line-height: var(--lh-heading);
+}
+
+.stacjonarne-programs__detail,
+.stacjonarne-programs__description {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.stacjonarne-programs__detail {
+  margin-top: var(--space-1);
+  font-size: var(--fs-body-sm);
+  line-height: var(--lh-body);
+}
+
+.stacjonarne-programs__description {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.stacjonarne-programs__action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+}
+
+.stacjonarne-programs__arrow {
+  display: grid;
+  place-items: center;
+  flex: 0 0 var(--space-8);
+  aspect-ratio: 1;
+  border-radius: var(--radius-circle);
+  background: var(--color-beige-light);
+  font-size: var(--fs-md);
+  line-height: 1;
+}
+
+.stacjonarne-programs__card:is(:hover, :focus-visible) .stacjonarne-programs__arrow {
+  background: var(--color-espresso);
+  color: var(--color-white);
+}
+
+.stacjonarne-dates {
+  background: color-mix(in srgb, var(--color-beige-warm) 22%, var(--color-white));
+}
+
+.stacjonarne-dates__list,
+.stacjonarne-dates__empty {
+  max-width: 62rem;
+  margin-inline: auto;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+}
+
+.stacjonarne-dates__list {
+  list-style: none;
+}
+
+.stacjonarne-dates__row,
+.stacjonarne-dates__empty {
+  display: grid;
+  justify-items: start;
+  align-items: center;
+  gap: var(--space-4);
+  padding: clamp(var(--space-4), 3vw, var(--space-8));
+}
+
+.stacjonarne-dates__row + .stacjonarne-dates__row {
+  border-top: 1px solid var(--color-border);
+}
+
+.stacjonarne-dates :is(p, .btn) {
+  margin: 0;
+}
+
+.stacjonarne-dates__date,
+.stacjonarne-dates__price {
+  font-weight: 600;
+}
+
+.stacjonarne-dates__row a.home-offer__link {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+@media (min-width: 768px) {
+  .stacjonarne-dates__row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) auto;
+  }
+
+  .stacjonarne-dates__empty {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+:is(.page-stacjonarne, .page-stacjonarny-kurs) #opinie .home-reviews {
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+:is(.page-stacjonarne, .page-stacjonarny-kurs) #opinie .text-review-card::after {
+  content: none;
+}
+
+.page-stacjonarny-kurs .home-hero__lead + .nicole-eyebrow {
+  letter-spacing: var(--tracking-wide);
+  font-weight: 600;
+}
+
+.page-stacjonarny-kurs .home-hero .arch-photo {
+  --arch-photo-max: min(22rem, 100%);
+}
+
+.stacjonarne-course__program {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.stacjonarne-course__program .home-offer__card {
+  width: 100%;
+  max-width: 45rem;
+  justify-self: center;
+  padding-inline: clamp(var(--space-4), 3vw, var(--space-8));
+}
+
+.stacjonarne-course__program .home-offer__name {
+  line-height: var(--lh-heading);
+}
+
+@media (min-width: 768px) {
+  .stacjonarne-course__program--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .stacjonarne-course__program--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.stacjonarne-course__gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-6);
+  margin-inline: auto;
+}
+
+.stacjonarne-course__gallery figure {
+  width: min(100%, 22rem);
+  margin: 0;
+}
+
+.stacjonarne-course__gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-2xl);
+}
+
+.stacjonarne-course__gallery figcaption {
+  margin-top: var(--space-2);
+  font-size: var(--fs-body-sm);
+  color: var(--color-muted);
+}
+
+.page-stacjonarny-kurs #sala .stacjonarne-course__gallery {
+  margin-top: var(--space-6);
+}
+
+.page-stacjonarny-kurs .final-cta-btn:focus-visible {
+  outline-color: var(--color-white);
+}

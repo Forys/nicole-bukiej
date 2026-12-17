@@ -1,8 +1,8 @@
-{% macro field(id, name, label, type="text", autocomplete=false, inputmode=false, placeholder="", required=false, modifier="", options=false, rows=5) %}
-<p class="form-group{% if modifier %} form-group--{{ modifier }}{% endif %}">
+{% macro field(id, name, label, type="text", autocomplete=false, inputmode=false, placeholder="", required=false, modifier="", options=false, rows=5, hidden=false, disabled=false) %}
+<p class="form-group{% if modifier %} form-group--{{ modifier }}{% endif %}"{% if hidden %} hidden{% endif %}>
     <label class="form-group__label" for="{{ id }}">{{ label }}</label>
     {% if type == "select" %}
-    <select class="form-group__control form-group__control--select" id="{{ id }}" name="{{ name }}"{% if required %} required{% endif %}>
+    <select class="form-group__control form-group__control--select" id="{{ id }}" name="{{ name }}"{% if required %} required{% endif %}{% if disabled %} disabled{% endif %}>
         <option value="" disabled selected>{{ placeholder }}</option>
         {% for option in options %}
         <option value="{{ option.value }}">{{ option.label }}</option>

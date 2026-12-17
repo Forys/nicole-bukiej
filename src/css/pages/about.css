@@ -140,3 +140,27 @@
     text-align: center;
   }
 }
+
+.about-experience__grid {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.about-experience .home-offer__card {
+  padding-inline: clamp(var(--space-4), 3vw, var(--space-8));
+}
+
+.about-experience .home-offer__link {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.page-about .final-cta-btn {
+  max-width: 100%;
+  padding-inline: clamp(var(--space-4), 4vw, var(--space-8));
+  text-align: center;
+}
+
+.page-about .final-cta-btn:focus-visible {
+  outline-color: var(--color-white);
+}

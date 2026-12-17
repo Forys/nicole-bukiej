@@ -1,0 +1,38 @@
+{% from "ui/macros.njk" import sectionHeader %}
+{% macro trainingDates(sessions, selectedCourse=false) %}
+<section class="section-py stacjonarne-dates" id="terminy" aria-labelledby="stacjonarne-dates-title">
+    <div class="container">
+        {% set heading = "Terminy i inwestycja" if selectedCourse else "Najbliższe terminy szkoleń" %}
+        {{ sectionHeader("stacjonarne-dates-title", heading, class="section-header--sm") }}
+        {% if sessions.length %}
+        <ul class="stacjonarne-dates__list">
+            {% for session in sessions %}
+            <li class="stacjonarne-dates__row">
+                <p class="stacjonarne-dates__date">{{ session.dateLabel }}</p>
+                <div>
+                    {% if not selectedCourse %}
+                    <a class="home-offer__link" href="szkolenia-stacjonarne-{{ session.course.slug }}.html">{{ session.course.title }}</a>
+                    {% endif %}
+                    <p>{{ session.course.meta }}</p>
+                    {% if session.price %}<p class="stacjonarne-dates__price">{{ session.price }}</p>{% endif %}
+                    {% if session.availability %}<p>{{ session.availability }}</p>{% elif not session.registrationOpen %}<p>Zapisy zamknięte</p>{% endif %}
+                </div>
+                {% if session.registrationOpen %}
+                <a class="btn" href="zapisz-sie.html?track=stacjonarne&amp;course={{ session.course.slug | urlencode }}&amp;session={{ session.id | urlencode }}">Zgłoś się<span class="sr-only"> — {{ session.course.title }}, {{ session.dateLabel }}</span></a>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <div class="stacjonarne-dates__empty">
+            {% if selectedCourse and selectedCourse.arrangedIndividually %}
+            <p>Termin ustalamy indywidualnie.</p>
+            {% else %}
+            <p>Skontaktuj się ze mną, aby poznać najbliższe terminy szkoleń.</p>
+            {% endif %}
+            <a class="btn" href="kontakt.html">Skontaktuj się</a>
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endmacro %}

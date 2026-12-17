@@ -1,0 +1,65 @@
+.page-konsultacje .home-hero--split {
+  background: linear-gradient(
+    color-mix(in srgb, var(--color-beige-warm) 34%, var(--color-white)),
+    var(--color-white)
+  );
+}
+
+.page-konsultacje .home-hero .arch-photo {
+  --arch-photo-max: min(25rem, 100%);
+}
+
+.page-konsultacje #obszary-wsparcia .card {
+  gap: var(--space-3);
+  padding: var(--space-6);
+  border-radius: var(--radius-2xl);
+  transform: none;
+  transition: none;
+}
+
+.page-konsultacje .konsultacje-audience {
+  background-color: color-mix(in srgb, var(--color-beige-warm) 30%, var(--color-white));
+}
+
+.page-konsultacje .konsultacje-audience__inner {
+  display: grid;
+  gap: var(--space-6) var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .page-konsultacje .konsultacje-audience__inner {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: start;
+  }
+}
+
+.page-konsultacje .konsultacje-audience h2 {
+  margin-bottom: var(--space-3);
+}
+
+.page-konsultacje .konsultacje-audience__list {
+  display: grid;
+  gap: var(--space-3);
+  padding-inline-start: var(--space-5);
+}
+
+.page-konsultacje .final-cta-title {
+  margin-bottom: var(--space-5);
+}
+
+.page-konsultacje .final-cta-lead {
+  margin-bottom: var(--space-6);
+  color: var(--color-beige-warm);
+}
+
+.page-konsultacje .final-cta-btn {
+  padding-inline: var(--space-6);
+}
+
+.page-konsultacje .final-cta-btn:focus-visible {
+  outline-color: var(--color-white);
+}
+
+.page-konsultacje .final-cta-image {
+  min-height: clamp(20rem, 55vw, 28.125rem);
+}

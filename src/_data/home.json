@@ -33,8 +33,9 @@
       },
       {
         "title": "Szkolenia Online",
-        "body": "Rozwijaj precyzję, technikę i estetykę stylizacji bez wychodzenia z domu.",
-        "href": "szkolenia-online.html",
+        "body": "Kursy, webinary i e-booki do nauki we własnym tempie.",
+        "href": "szkolenia-online.html#kierunki",
+        "cta": "Zobacz kursy i e-booki",
         "image": "assets/szkolenia-online-hero.jpg",
         "imageAlt": "Nauka online — stanowisko pracy stylistki",
         "imagePosition": "58% 42%"

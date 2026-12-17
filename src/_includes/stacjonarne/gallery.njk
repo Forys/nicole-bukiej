@@ -1,0 +1,15 @@
+{% macro trainingGallery(images, media) %}
+{% if images.length %}
+<div class="stacjonarne-course__gallery">
+    {% for key in images %}
+    {% set photo = media[key] %}
+    {% if photo %}
+    <figure>
+        <img src="{{ photo.src }}" alt="{{ photo.alt }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+        {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
+    {% endfor %}
+</div>
+{% endif %}
+{% endmacro %}

@@ -17,16 +17,33 @@ extra_head: |
   <meta property="og:image:height" content="630">
   <meta property="og:type" content="website">
 ---
+{% from "ui/macros.njk" import sectionHeader %}
 {% set pageHero = about.hero %}
 {% include "home/hero.njk" %}
 {% set quoteBlock = about.philosophy %}
 {% include "home/about.njk" %}
 {% include "about/pillars.njk" %}
 {% include "about/path.njk" %}
+<section class="section-py about-experience" aria-labelledby="about-experience-title">
+    <div class="container">
+        {{ sectionHeader("about-experience-title", about.experience.title, class="section-header--sm") }}
+        <div class="nicole-grid nicole-grid-cols-2 about-experience__grid">
+            {% for item in about.experience.items %}
+            <article class="card home-offer__card">
+                <h3 class="home-offer__name">{{ item.title }}</h3>
+                <p>{{ item.body }}</p>
+                {% if item.source %}
+                <a class="home-offer__link" href="{{ item.source.href }}">{{ item.source.label }}</a>
+                {% endif %}
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
 {% set pageCta = {
   kicker: home.cta.kicker,
   title: home.cta.title,
-  button: home.cta.button,
+  button: about.offerButton,
   image: "assets/PHOTO-2026-10-20-15-43-38 6.jpg",
   imageAlt: "Nicole Bukiej w jasnym garniturze, siedząca na fotelu",
   imagePosition: "50% 38%"

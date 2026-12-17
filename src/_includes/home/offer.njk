@@ -16,11 +16,20 @@
                 <div class="home-offer__path-body">
                 <h3 class="home-offer__name">{{ item.title }}</h3>
                 <p>{{ item.body }}</p>
-                <span class="home-offer__cta">{{ home.offer.cta }}</span>
+                <span class="home-offer__cta">{{ item.cta if item.cta else home.offer.cta }}</span>
                 </div>
             </a>
             {% endfor %}
         </div>
+        {% set consultation = konsultacje.homeOffer %}
+        <section class="home-offer__consultation" aria-labelledby="home-consultation-title">
+            <div>
+                <p class="nicole-eyebrow">{{ consultation.kicker }}</p>
+                <h3 class="home-offer__name" id="home-consultation-title">{{ consultation.title }}</h3>
+                <p>{{ consultation.body }}</p>
+            </div>
+            <a class="home-offer__link" href="{{ consultation.href }}">{{ consultation.cta }}</a>
+        </section>
         <p class="lead-text home-offer__note">{{ home.offer.note }}</p>
     </div>
 </section>

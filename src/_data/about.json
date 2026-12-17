@@ -40,6 +40,27 @@
       }
     ]
   },
+  "experience": {
+    "title": "Doświadczenie i osiągnięcia",
+    "items": [
+      {
+        "title": "Ponad dekada w branży",
+        "body": "Moje programy szkoleniowe opieram na doświadczeniu w stylizacji paznokci i pracy z klientkami."
+      },
+      {
+        "title": "Orły Edukacji 2026",
+        "body": "Moje centrum szkoleniowe otrzymało złote wyróżnienie w plebiscycie Orły Edukacji.",
+        "source": {
+          "label": "Zobacz profil laureata",
+          "href": "https://www.orlyedukacji.pl/profile-636478-nicole-bukiej-nails-educator"
+        }
+      }
+    ]
+  },
+  "offerButton": {
+    "label": "Poznaj moje programy szkoleniowe",
+    "href": "index.html#oferta"
+  },
   "path": {
     "kicker": "Moja droga",
     "title": "Od pierwszej stylizacji do akademii",

@@ -1,19 +1,14 @@
 {
   "hero": {
-    "kicker": "Projekt · 4. edycja",
+    "kicker": "Projekt",
     "title": "Pozwól sobie rozkwitnąć 4.0",
     "lead": "Celem projektu jest spójny system stylizacji paznokci i biznesu – nie ilość technik, a jakość, logika i powtarzalność.",
-    "meta": "Styczeń – Kwiecień",
-    "cta": { "label": "Dołącz do kolejnej edycji ↓", "href": "#jak-dolaczyc" },
+    "meta": "Styczeń – kwiecień · 4. edycja",
+    "cta": { "label": "Dołącz do kolejnej edycji", "href": "#jak-dolaczyc" },
     "portrait": "assets/rozkwitnac-hero.jpg",
     "portraitAlt": "Nicole Bukiej — projekt Pozwól sobie rozkwitnąć",
     "portraitPosition": "80% 28%",
-    "blooms": "assets/rozkwitnac/kwiaty.webp",
-    "stats": [
-      { "n": "4", "label": "miesiące rozwoju" },
-      { "n": "4", "label": "zjazdy stacjonarne" },
-      { "n": "3", "label": "spotkania online" }
-    ]
+    "blooms": "assets/rozkwitnac/kwiaty.webp"
   },
   "stats": [
     { "n": "4", "label": "miesiące rozwoju" },
@@ -65,7 +60,7 @@
         "title": "Analizowaniu, obserwowaniu i zrozumieniu, dlaczego wykonujesz dany etap w konkretny sposób i jak ważna jest otwarta głowa na nowe"
       }
     ],
-    "planTitle": "Twój plan zjazdów stacjonarnych",
+    "planTitle": "Twój plan zjazdów stacjonarnych:",
     "sessions": [
       {
         "n": "1",
@@ -189,7 +184,6 @@
     ]
   },
   "story": {
-    "kicker": "Historia kursantki",
     "title": "Projekt Pozwól Sobie Rozkwitnąć",
     "videoId": "bdyX2M-b_sA",
     "videoTitle": "Justyna o projekcie Pozwól sobie rozkwitnąć",
@@ -197,29 +191,37 @@
     "quotes": [
       "„Żeby znaleźć rozwiązanie trzeba zapłacić – każda wydana kasa na to, jest warta tego”",
       "„Dzięki Tobie mam taką pewność siebie, wiem że umiem to robić, to mi dało takie poczucie, że wiem co robię. Przyjechałam z zamysłem, że wiem co chcę zmienić i zmieniłam.”"
-    ],
-    "cta": {
-      "label": "Dołącz do kolejnej edycji",
-      "href": "#jak-dolaczyc"
-    }
+    ]
   },
   "outcomes": {
-    "kicker": "Galeria manicure",
+    "galleryTitle": "Efekty, które osiągniesz",
     "title": "Po projekcie…",
     "titleScript": false,
-    "lead": "Przykłady estetyki i techniki manicure z materiałów akademii Nicole Bukiej.",
+    "lead": "Zobacz jakość, precyzję i czystość stylizacji w projekcie.",
     "gallery": [
       {
-        "src": "assets/ig-metamorfoza.jpg",
-        "alt": "Różowy, błyszczący manicure po stylizacji na dłoni opartej na białej rękawiczce",
-        "width": 576,
-        "height": 1024
+        "src": "assets/rozkwitnac/efekt-1.webp",
+        "alt": "Krótki, jasnobłękitny manicure na dłoni opartej na ciemnej tkaninie",
+        "width": 720,
+        "height": 1280
       },
       {
-        "src": "assets/after.png",
-        "alt": "Naturalne, krótkie paznokcie po manicure na tle białej rękawiczki",
-        "width": 954,
-        "height": 680
+        "src": "assets/rozkwitnac/efekt-2.webp",
+        "alt": "Błyszczący różowy manicure na migdałowych paznokciach obu dłoni",
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "src": "assets/rozkwitnac/efekt-3.webp",
+        "alt": "Francuski manicure z białymi końcówkami na kwadratowych paznokciach",
+        "width": 720,
+        "height": 1267
+      },
+      {
+        "src": "assets/rozkwitnac/efekt-4.webp",
+        "alt": "Różowy manicure z delikatnym przejściem koloru na obu dłoniach",
+        "width": 720,
+        "height": 1280
       }
     ],
     "columns": [
@@ -262,15 +264,15 @@
     "disclaimer": "Program i daty szkolenia mogą ulec zmianie za potrzebą i zgodą uczestniczek. Daty spotkań online – do ustalenia z grupą."
   },
   "price": {
-    "kicker": "Inwestycja w rozwój",
-    "title": "Płatność za zjazdy",
+    "title": "Inwestycja w rozwój",
+    "paymentLabel": "Płatność na raty",
     "titleScript": false,
     "amount": "2 700",
     "unit": "zł / zjazd",
     "vat": "Cena brutto (zawiera 23% VAT)",
     "cta": { "label": "Dowiedz się więcej", "href": "#jak-dolaczyc" },
     "once": {
-      "label": "Pełna cena programu przy płatności jednorazowej",
+      "label": "Płatność jednorazowa",
       "amount": "10 800 zł"
     },
     "financing": {
@@ -286,7 +288,7 @@
     "title": "Jak dołączyć?",
     "lead": "Zanim oficjalnie zajmiesz swoje miejsce, chcę Cię bliżej poznać! Przed zapisem chętnie przeprowadzę z Tobą krótką rozmowę, by poznać Twoje potrzeby i idealnie dopasować poziom naszej grupy.",
     "button": {
-      "label": "Umów się ze mną na krótką rozmowę",
+      "label": "Umów się ze mną na krótką rozmowę 🤍",
       "href": "https://wa.me/message/5ZTG32TPBETOH1",
       "external": true
     },

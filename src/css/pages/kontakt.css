@@ -49,86 +49,111 @@
   padding-block: clamp(var(--space-8), 4.5vw, var(--space-16));
 }
 
-.page-kontakt .kontakt-card {
-  flex-direction: column;
-  gap: var(--space-3);
-  padding: clamp(var(--space-5), 3vw, var(--space-8));
+.kontakt-details__grid {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .kontakt-details__grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+}
+
+.kontakt-card {
+  min-width: 0;
+  padding: clamp(var(--space-4), 3vw, var(--space-8));
   scroll-margin-top: var(--space-28);
-  background: color-mix(in srgb, var(--color-beige-warm) 27%, var(--color-white));
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-2xl);
+  background: var(--color-white);
   box-shadow: var(--shadow-subtle);
-  transition: none;
-  transform: none;
 }
 
-.page-kontakt .kontakt-card :is(.lead-text, .nicole-eyebrow) {
-  margin: 0;
+.kontakt-card--details {
+  background: color-mix(in srgb, var(--color-beige-warm) 27%, var(--color-white));
 }
 
-.page-kontakt .kontakt-card .lead-text {
-  font-size: var(--fs-body);
-}
-
-.page-kontakt .kontakt-card .home-offer__name {
+.kontakt-card .home-offer__name {
+  margin-bottom: var(--space-3);
   font-weight: 500;
-}
-
-.page-kontakt .kontakt-card__form {
-  align-self: stretch;
-  margin-top: var(--space-2);
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--color-border);
-}
-
-.page-kontakt .kontakt-card__form .lead-text {
-  margin-bottom: var(--space-1);
-}
-
-.page-kontakt .kontakt-card__location {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-}
-
-.page-kontakt .kontakt-card__location svg {
-  flex: none;
-}
-
-.page-kontakt .kontakt-card__address {
-  color: var(--color-muted);
-  font-style: normal;
-}
-
-.page-kontakt .kontakt-card__street {
-  display: block;
-  margin-bottom: var(--space-1);
-  color: var(--color-espresso);
-  font-size: var(--fs-section-sm);
-  font-weight: 300;
   line-height: var(--lh-heading);
 }
 
-.page-kontakt .kontakt-card__actions {
-  align-self: stretch;
-  margin-block-start: auto;
-  padding-block-start: var(--space-4);
-  border-top: 1px solid var(--color-border);
+.kontakt-card__address {
+  font-style: normal;
 }
 
-.page-kontakt .kontakt-card__directions {
-  background-color: transparent;
+.kontakt-card__address span {
+  display: block;
+}
+
+.kontakt-card__nip,
+.kontakt-card__note {
+  color: var(--color-muted);
+  font-size: var(--fs-body-sm);
+}
+
+.kontakt-card__nip {
+  margin: var(--space-1) 0 0;
+}
+
+.kontakt-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-block: var(--space-4) var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  list-style: none;
+  font-size: var(--fs-body-sm);
+}
+
+.kontakt-card__links li:first-child {
+  flex-basis: 100%;
+}
+
+.kontakt-card__links a,
+.kontakt-card .home-offer__link {
+  color: var(--color-espresso);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.kontakt-card__links a {
+  overflow-wrap: anywhere;
+}
+
+.kontakt-card__map {
+  display: block;
+  width: 100%;
+  height: clamp(11rem, 23vw, 15rem);
+  margin-bottom: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+.kontakt-form__fields {
+  display: grid;
+  gap: var(--space-4);
+  min-inline-size: 0;
+  margin-bottom: var(--space-5);
+  padding: 0;
+  border: 0;
+}
+
+.kontakt-form .form-check {
+  margin-bottom: var(--space-5);
+}
+
+.kontakt-form .form-group__control,
+.kontakt-form .form-check__input {
   border-color: var(--color-muted);
 }
 
-.page-kontakt .kontakt-card__directions:hover {
-  background-color: var(--color-beige-warm);
-  color: var(--color-espresso);
-  box-shadow: none;
-}
-
-.page-kontakt main .home-offer__link {
-  text-decoration: underline;
-  text-underline-offset: 0.3em;
+.kontakt-form .form__submit:disabled {
+  opacity: 0.65;
+  cursor: default;
 }
 
 .page-kontakt .kontakt-paths {

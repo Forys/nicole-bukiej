@@ -7,7 +7,10 @@ navCta:
   label: Zapisz się
   href: zapisz-sie.html
 bodyClass: page-ofert page-stacjonarne
-extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
+extra_css: |
+  <link rel="stylesheet" href="css/pages/ofert.css">
+  <link rel="stylesheet" href="css/components/reviews.css">
+  <link rel="stylesheet" href="css/pages/stacjonarne.css">
 extra_head: |
   <meta property="og:title" content="Szkolenia stacjonarne — Nicole Bukiej">
   <meta property="og:description" content="Uczę pracy bez przedłużania, czystego manicure i stylizacji, która jest trwała oraz bezpieczna dla naturalnej płytki.">
@@ -15,26 +18,33 @@ extra_head: |
   <meta property="og:type" content="website">
 ---
 {% from "ui/macros.njk" import sectionHeader %}
+{% from "stacjonarne/dates.njk" import trainingDates %}
 {% set pageHero = stacjonarne.hero %}
 {% include "home/hero.njk" %}
 <section class="section-py stacjonarne-programs" id="programy" aria-labelledby="stacjonarne-list">
     <div class="container">
-        {{ sectionHeader("stacjonarne-list", "Wybierz program dla siebie", "Twój kierunek rozwoju") }}
-        <div class="nicole-grid nicole-grid-cols-2">
+        {{ sectionHeader("stacjonarne-list", "Wybierz program dla siebie", class="section-header--sm") }}
+        <div class="nicole-grid stacjonarne-programs__grid">
             {% for course in stacjonarne.courses %}
-            <article class="card home-offer__card">
-                <h3 class="home-offer__name" id="program-{{ course.slug }}">{{ course.title }}</h3>
-                <p class="stacjonarne-programs__format">
-                    <span><span class="nicole-card-number">{{ course.overview.number }}</span>{% if course.overview.unit %} {{ course.overview.unit }}{% endif %}</span>
-                    <span>{{ course.overview.detail }}</span>
-                </p>
-                <p>{{ course.overview.lead }}</p>
-                <a class="home-offer__link" href="szkolenia-stacjonarne-{{ course.slug }}.html" id="link-{{ course.slug }}" aria-labelledby="link-{{ course.slug }} program-{{ course.slug }}">{{ stacjonarne.ctaLabel }}</a>
+            <article>
+                <a class="stacjonarne-programs__card" href="szkolenia-stacjonarne-{{ course.slug }}.html" id="link-{{ course.slug }}"
+                    aria-labelledby="program-{{ course.slug }} action-{{ course.slug }}" aria-describedby="format-{{ course.slug }} opis-{{ course.slug }}">
+                    <div class="stacjonarne-programs__summary">
+                        <h3 class="home-offer__name" id="program-{{ course.slug }}">{{ course.title }}</h3>
+                        <p class="stacjonarne-programs__detail" id="format-{{ course.slug }}">{{ course.overview.detail }}</p>
+                    </div>
+                    <p class="stacjonarne-programs__description" id="opis-{{ course.slug }}">{{ course.overview.lead }}</p>
+                    <span class="stacjonarne-programs__action">
+                        <span id="action-{{ course.slug }}">{{ stacjonarne.ctaLabel }}</span>
+                        <span class="stacjonarne-programs__arrow" aria-hidden="true">→</span>
+                    </span>
+                </a>
             </article>
             {% endfor %}
         </div>
     </div>
 </section>
+{{ trainingDates(stacjonarneTerminy.all) }}
 <section class="section-py stacjonarne-practice" aria-labelledby="stacjonarne-practice-title">
     <div class="container">
         {{ sectionHeader("stacjonarne-practice-title", "Praktyka, która robi różnicę", "Nauka przez doświadczenie") }}
@@ -48,6 +58,10 @@ extra_head: |
         </div>
     </div>
 </section>
+{% if stacjonarne.reviews.items.length %}
+{% set reviewsBlock = stacjonarne.reviews %}
+{% include "home/reviews.njk" %}
+{% endif %}
 {% set cta = home.cta %}
 <section class="final-cta-section" aria-labelledby="home-cta-title">
     <div class="final-cta-content">

@@ -11,31 +11,52 @@ editorialAbout: true
 extra_css: <link rel="stylesheet" href="css/pages/ofert.css">
 extra_head: |
   <meta property="og:title" content="Szkolenia online — Nicole Bukiej">
-  <meta property="og:description" content="Czysta technika. Świadome decyzje. Poznaj kierunki rozwoju, które możesz omówić ze mną bez wychodzenia z domu.">
+  <meta property="og:description" content="Kursy online, webinary i e-booki Nicole Bukiej. Wybierz materiał i uzyskaj dostęp na platformie WebToLearn.">
   <meta property="og:image" content="assets/og-image.jpeg">
   <meta property="og:type" content="website">
 ---
+{% from "ofert/product-catalog.njk" import productCatalog %}
 {% set pageHero = online.hero %}
 {% include "home/hero.njk" %}
-<section class="section-py" id="kierunki" aria-labelledby="online-topics-title">
-    <div class="container">
-        <header class="section-header section-header--md">
-            <p class="font-script section-kicker">{{ online.topics.kicker }}</p>
-            <h2 class="section-title" id="online-topics-title">{{ online.topics.title }}</h2>
-            <p class="lead-text rozkwitnac-lead">{{ online.topics.lead }}</p>
+{{ productCatalog(online.courses) }}
+{{ productCatalog(online.ebooks) }}
+{% set quoteBlock = online.philosophy %}
+{% include "home/about.njk" %}
+{% if online.reviews.length %}
+<section class="section-py bg-light online-reviews" aria-labelledby="online-reviews-title">
+    <div class="container-narrow">
+        <header class="section-header section-header--sm">
+            <h2 class="section-title" id="online-reviews-title">Opinie kursantek</h2>
         </header>
-        <div class="nicole-grid nicole-grid-cols-3">
-            {% for item in online.topics.items %}
-            <article class="card home-offer__card">
-                <h3 class="home-offer__name" id="online-topic-{{ loop.index }}">{{ item.title }}</h3>
-                <p>{{ item.body }}</p>
-                <a class="home-offer__link" href="{{ item.href }}" id="online-topic-link-{{ loop.index }}" aria-labelledby="online-topic-link-{{ loop.index }} online-topic-{{ loop.index }}">{{ item.cta if item.cta else online.topics.cta }}</a>
-            </article>
+        {% for review in online.reviews %}
+        <figure>
+            <blockquote><p>„{{ review.quote }}”</p></blockquote>
+            <figcaption>Kursantka szkolenia „{{ review.course }}”</figcaption>
+        </figure>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
+<section class="section-py" id="faq" aria-labelledby="online-faq-title">
+    <div class="container-narrow">
+        <header class="section-header section-header--sm">
+            <h2 class="section-title" id="online-faq-title">Najczęściej zadawane pytania</h2>
+        </header>
+        <div class="online-faq">
+            {% for item in online.platform.faq %}
+            <details>
+                <summary>{{ item.q }}<span class="online-faq__toggle" aria-hidden="true"></span></summary>
+                <div class="online-faq__answer">
+                    <p>{{ item.a }}</p>
+                    {% if item.link %}<a href="{{ item.link.href }}">{{ item.link.label }}</a>{% endif %}
+                </div>
+            </details>
             {% endfor %}
+            {% if online.platform.login %}
+            <p class="online-faq__login"><a class="home-offer__link" href="{{ online.platform.login }}">Zaloguj się do platformy</a></p>
+            {% endif %}
         </div>
     </div>
 </section>
-{% set quoteBlock = online.philosophy %}
-{% include "home/about.njk" %}
 {% set pageCta = online.cta %}
 {% include "home/cta.njk" %}

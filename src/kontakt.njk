@@ -10,6 +10,7 @@ bodyClass: page-ofert page-kontakt
 extra_css: |
   <link rel="stylesheet" href="css/pages/ofert.css">
   <link rel="stylesheet" href="css/pages/kontakt.css">
+extra_js: <script src="js/contact.js" defer></script>
 extra_head: |
   <meta property="og:title" content="Kontakt — Nicole Bukiej">
   <meta property="og:description" content="Porozmawiajmy o Twojej technice, biznesie i kolejnym kroku, który chcesz zrobić.">
@@ -17,38 +18,48 @@ extra_head: |
   <meta property="og:type" content="website">
 ---
 {% from "ui/macros.njk" import sectionHeader %}
+{% from "form-field.njk" import field %}
+{% from "form-check.njk" import check %}
 {% set pageHero = kontakt.hero %}
 {% include "home/hero.njk" %}
 
 <section class="section-py kontakt-details" aria-labelledby="kontakt-details-title">
     <div class="container">
-        {{ sectionHeader("kontakt-details-title", kontakt.details.title, kontakt.details.kicker, class="section-header--sm") }}
-        <div class="nicole-grid nicole-grid-cols-2">
-            <section class="card kontakt-card" id="rozmowa" aria-labelledby="kontakt-talk-title">
-                <h3 class="home-offer__name" id="kontakt-talk-title">{{ kontakt.talk.title }}</h3>
-                <p class="lead-text">{{ kontakt.talk.lead }}</p>
-                <a class="btn" href="{{ site.whatsapp }}" rel="noopener noreferrer" target="_blank">{{ kontakt.talk.whatsapp }}</a>
-                <div class="kontakt-card__form">
-                    <p class="lead-text">{{ kontakt.talk.formNote }}</p>
-                    <a class="home-offer__link" href="{{ kontakt.talk.formHref }}">{{ kontakt.talk.formCta }}</a>
-                </div>
-            </section>
-            <section class="card kontakt-card" id="spotkajmy-sie" aria-labelledby="kontakt-venue-title">
-                <p class="nicole-eyebrow kontakt-card__location">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path>
-                        <circle cx="12" cy="10" r="2.5"></circle>
-                    </svg>
-                    <span>{{ kontakt.venue.kicker }}</span>
-                </p>
+        {{ sectionHeader("kontakt-details-title", kontakt.details.title, class="section-header--sm") }}
+        <div class="nicole-grid kontakt-details__grid">
+            <section class="kontakt-card kontakt-card--details" id="spotkajmy-sie" aria-labelledby="kontakt-venue-title">
                 <h3 class="home-offer__name" id="kontakt-venue-title">{{ kontakt.venue.title }}</h3>
                 <address class="kontakt-card__address">
-                    <span class="kontakt-card__street">{{ kontakt.venue.address }}</span>
-                    {{ kontakt.venue.city }}
+                    <span>{{ kontakt.venue.address }}</span>
+                    <span>{{ kontakt.venue.city }}</span>
                 </address>
-                <div class="kontakt-card__actions">
-                    <a class="btn btn--ghost kontakt-card__directions" href="{{ kontakt.venue.mapsHref }}" rel="noopener noreferrer" target="_blank">{{ kontakt.venue.mapsLabel }}</a>
-                </div>
+                <p class="kontakt-card__nip">NIP {{ kontakt.venue.nip }}</p>
+                <ul class="kontakt-card__links" aria-label="Kanały kontaktu">
+                    <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+                    <li><a href="{{ site.whatsapp }}">WhatsApp</a></li>
+                    <li><a href="{{ home.instagram.href }}">Instagram <span>@nicole.bukiej</span></a></li>
+                </ul>
+                <iframe class="kontakt-card__map" src="{{ kontakt.venue.mapsEmbed }}" title="Mapa dojazdu do akademii Nicole Bukiej" loading="lazy"
+                    width="480" height="240" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <a class="home-offer__link" href="{{ kontakt.venue.mapsHref }}">{{ kontakt.venue.mapsLabel }} <span aria-hidden="true">→</span></a>
+            </section>
+
+            <section class="kontakt-card" id="rozmowa" aria-labelledby="kontakt-talk-title">
+                <h3 class="home-offer__name" id="kontakt-talk-title">{{ kontakt.talk.title }}</h3>
+                <p class="kontakt-card__note" id="kontakt-form-note">{{ kontakt.talk.note }}</p>
+                <form class="form kontakt-form" action="mailto:{{ site.email }}" method="post" enctype="text/plain"
+                    aria-describedby="kontakt-form-note" data-subject="{{ kontakt.talk.subject }}">
+                    <fieldset class="kontakt-form__fields">
+                        <legend class="sr-only">Dane kontaktowe i wiadomość</legend>
+                        {{ field(id="kontakt-name", name="name", label="Imię i nazwisko", autocomplete="name", required=true) }}
+                        {{ field(id="kontakt-email", name="email", label="Adres e-mail", type="email", autocomplete="email", required=true) }}
+                        {{ field(id="kontakt-message", name="message", label="Treść wiadomości", type="textarea", rows=5, required=true) }}
+                    </fieldset>
+                    {% call check(id="kontakt-privacy", name="privacy", required=true) %}
+                    Wyrażam zgodę na przetwarzanie danych w celu odpowiedzi na wiadomość. <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+                    {% endcall %}
+                    <button class="btn form__submit" type="submit" disabled>{{ kontakt.talk.formCta }} <span aria-hidden="true">→</span></button>
+                </form>
             </section>
         </div>
     </div>

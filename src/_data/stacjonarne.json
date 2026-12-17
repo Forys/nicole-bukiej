@@ -6,19 +6,52 @@
     "cta": { "label": "Poznaj programy ↓", "href": "#programy" },
     "portrait": "assets/PHOTO-2026-10-20-15-43-37.jpg",
     "portraitAlt": "Nicole Bukiej",
+    "portraitWidth": 1467,
+    "portraitHeight": 2200,
     "portraitPosition": "48% 18%"
   },
-  "ctaLabel": "Poznaj program i zapisz się",
+  "ctaLabel": "Zobacz program",
+  "sessions": [],
+  "media": {
+    "natural": {
+      "src": "assets/after.png",
+      "alt": "Naturalne paznokcie i okolica skórek po manicure, na tle białej rękawiczki",
+      "width": 954,
+      "height": 680
+    },
+    "pink": {
+      "src": "assets/rozkwitnac/paznokcie.webp",
+      "alt": "Błyszcząca jasnoróżowa stylizacja na paznokciach w kształcie migdała",
+      "width": 588,
+      "height": 1024
+    },
+    "workshop": {
+      "src": "assets/rozkwitnac/warsztaty.webp",
+      "alt": "Uczestniczki ćwiczą manicure przy oświetlonych stanowiskach",
+      "width": 682,
+      "height": 1024,
+      "caption": "Przykład zajęć z projektu „Pozwól sobie rozkwitnąć”."
+    }
+  },
+  "reviews": {
+    "kicker": "Po szkoleniu",
+    "title": "Opinie kursantek",
+    "items": [
+      {
+        "name": "Wiktoria",
+        "quote": "Szczerze polecam szkolenie u Nicole. Jest bardzo profesjonalna w tym co robi, przekazuje wiedzę konkretnie i jasno."
+      }
+    ]
+  },
   "courses": [
     {
       "slug": "3-dniowe",
+      "gallery": { "effects": ["natural", "pink"], "atmosphere": ["workshop"] },
       "title": "Szkolenia 3-dniowe",
       "meta": "3 dni · 24 godziny praktyki",
       "overview": {
-        "number": "03",
-        "unit": "dni",
         "detail": "24 godziny praktyki",
-        "lead": "Kompletna transformacja techniki — od fundamentów po zaawansowaną stylizację."
+        "lead": "Przejdziesz od podstaw techniki do zaawansowanej stylizacji."
       },
       "intro": "Trzy dni intensywnej, świadomej pracy. To szkolenie dla stylistek, które chcą przebudować swoją technikę od podstaw i wyjść z pełnym warsztatem czystej, trwałej stylizacji.",
       "program": [
@@ -67,11 +100,10 @@
     },
     {
       "slug": "2-dniowe",
+      "gallery": { "effects": ["natural", "pink"], "atmosphere": ["workshop"] },
       "title": "Szkolenia 2-dniowe",
       "meta": "2 dni · 16 godzin praktyki",
       "overview": {
-        "number": "02",
-        "unit": "dni",
         "detail": "16 godzin praktyki",
         "lead": "Podnieś jakość i tempo swojej pracy dzięki skupionej praktyce."
       },
@@ -112,11 +144,10 @@
     },
     {
       "slug": "1-dniowe",
+      "gallery": { "effects": ["natural"], "atmosphere": ["workshop"] },
       "title": "Szkolenia 1-dniowe",
       "meta": "1 dzień · 8 godzin praktyki",
       "overview": {
-        "number": "01",
-        "unit": "dzień",
         "detail": "8 godzin praktyki",
         "lead": "Warsztat poświęcony doskonaleniu jednej konkretnej umiejętności."
       },
@@ -148,12 +179,13 @@
     },
     {
       "slug": "indywidualne",
+      "arrangedIndividually": true,
+      "gallery": { "effects": ["natural", "pink"], "atmosphere": [] },
       "title": "Szkolenia indywidualne",
       "meta": "1–2 dni · program ustalany indywidualnie",
       "overview": {
-        "number": "1:1",
-        "detail": "1–2 dni · program ustalany indywidualnie",
-        "lead": "Pracujesz z Nicole w swoim tempie."
+        "detail": "1–2 dni · praca 1:1 z Nicole",
+        "lead": "Zakres szkolenia dopasujemy do Twoich celów i tempa pracy."
       },
       "intro": "Najbardziej ekskluzywna forma nauki. Program budujemy wspólnie, w oparciu o Twoje cele, poziom i tempo pracy. Cała uwaga Nicole należy do Ciebie.",
       "program": [

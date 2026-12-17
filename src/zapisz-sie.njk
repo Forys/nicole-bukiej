@@ -5,6 +5,7 @@ bodyClass: page-enroll
 permalink: /zapisz-sie.html
 navCurrent: zapisz-sie
 extra_css: <link rel="stylesheet" href="css/pages/enroll.css">
+extra_js: <script src="js/enroll.js" defer></script>
 ---
 {% from "form-field.njk" import field %}
 {% from "form-check.njk" import check %}
@@ -12,7 +13,7 @@ extra_css: <link rel="stylesheet" href="css/pages/enroll.css">
 <section class="enroll" id="zgloszenie" aria-labelledby="enroll-title">
     <p class="enroll__eyebrow">Zapisz się</p>
     <h1 class="enroll__title" id="enroll-title">Formularz<br>zgłoszeniowy</h1>
-    <p class="enroll__lead">Wypełnij poniższy formularz, a skontaktujemy się z Tobą, aby omówić szczegóły szkolenia.</p>
+    <p class="enroll__lead">Tutaj możesz sprawdzić formularz zgłoszeniowy. Aby zgłosić udział, <a href="kontakt.html">skontaktuj się z Nicole</a>.</p>
 
     <form class="form" action="#" method="post">
         <fieldset class="form__section">
@@ -38,6 +39,19 @@ extra_css: <link rel="stylesheet" href="css/pages/enroll.css">
                     { value: "marketing", label: "Kursy marketingowe" }
                 ]
             ) }}
+            {% set courseOptions = [] %}
+            {% for course in stacjonarne.courses %}
+                {% set courseOptions = courseOptions.concat([{ value: course.slug, label: course.title }]) %}
+            {% endfor %}
+            {{ field(id="course", name="course", label="Wybierz szkolenie stacjonarne", type="select", placeholder="Wybierz szkolenie…", required=true, hidden=true, disabled=true, options=courseOptions) }}
+            {{ field(id="session", name="session", label="Preferowany termin", type="select", placeholder="Wybierz termin…", hidden=true, disabled=true, options=[]) }}
+            <template id="enroll-sessions">
+                {% for session in stacjonarneTerminy.all %}
+                {% if session.registrationOpen %}
+                <option value="{{ session.id | escape }}" data-course="{{ session.courseSlug }}">{{ session.dateLabel }}</option>
+                {% endif %}
+                {% endfor %}
+            </template>
             {{ field(
                 id="experience",
                 name="experience",
@@ -58,6 +72,7 @@ extra_css: <link rel="stylesheet" href="css/pages/enroll.css">
         Wyrażam zgodę na przetwarzanie moich danych osobowych przez Nicole Bukiej w celu obsługi zgłoszenia na szkolenie, zgodnie z <a href="polityka-prywatnosci.html">polityką prywatności</a>.
         {% endcall %}
 
-        <button class="btn form__submit" type="submit">Prześlij zgłoszenie <span aria-hidden="true">→</span></button>
+        <button class="btn form__submit" type="submit" disabled>Sprawdź zgłoszenie <span aria-hidden="true">→</span></button>
+        <p class="enroll__status" id="enroll-status" role="status"></p>
     </form>
 </section>

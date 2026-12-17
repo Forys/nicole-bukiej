@@ -6,27 +6,25 @@
     "portrait": "assets/PHOTO-2026-10-20-15-43-38 4.jpg",
     "portraitAlt": "Uśmiechnięta Nicole Bukiej w jasnej marynarce, z telefonem w dłoniach",
     "portraitPosition": "center 68%",
-    "cta": { "label": "Napisz na WhatsApp", "href": "https://wa.me/message/5ZTG32TPBETOH1", "external": true }
+    "cta": { "label": "Napisz do mnie", "href": "#rozmowa" }
   },
   "details": {
-    "kicker": "Jestem dla Ciebie",
     "title": "Skontaktuj się ze mną"
   },
   "talk": {
-    "title": "Zacznijmy od rozmowy",
-    "lead": "Masz pytanie o szkolenie lub projekt „Pozwól sobie rozkwitnąć”? Opowiedz mi o swoim doświadczeniu i o tym, czego potrzebujesz.",
-    "whatsapp": "Porozmawiaj na WhatsApp",
-    "formNote": "Wolisz zostawić zgłoszenie na szkolenie?",
-    "formCta": "Przejdź do formularza",
-    "formHref": "zapisz-sie.html"
+    "title": "Napisz wiadomość",
+    "note": "Zapytaj o ofertę lub zaproponuj współpracę. Formularz otworzy szkic w Twojej poczcie.",
+    "subject": "Wiadomość ze strony Nicole Bukiej",
+    "formCta": "Otwórz szkic e-mail"
   },
   "venue": {
-    "kicker": "Spotkajmy się we Wrocławiu",
-    "title": "NB Centrum Szkoleniowe",
-    "address": "Kryształowa 4B",
-    "city": "Wrocław · Polska",
+    "title": "NB Centrum Szkoleniowe sp. z o.o.",
+    "address": "ul. Kryształowa 4B",
+    "city": "52-214 Wrocław",
+    "nip": "8992805520",
     "mapsLabel": "Wyznacz trasę",
-    "mapsHref": "https://www.google.com/maps/search/?api=1&query=NB%20Centrum%20Szkoleniowe%20Kryształowa%204B%20Wrocław"
+    "mapsHref": "https://www.google.com/maps/dir/?api=1&destination=Kryszta%C5%82owa%204B%2C%2052-214%20Wroc%C5%82aw",
+    "mapsEmbed": "https://maps.google.com/maps?q=Kryszta%C5%82owa%204B%2C%2052-214%20Wroc%C5%82aw&output=embed"
   },
   "paths": {
     "kicker": "Twoja droga w akademii",

@@ -14,7 +14,6 @@
             ></iframe>
         </div>
         <div class="rozkwitnac-story__copy">
-            <p class="nicole-eyebrow">{{ rozkwitnac.story.kicker }}</p>
             <h2 class="section-title" id="rozkwitnac-story-title">{{ rozkwitnac.story.title }}</h2>
             <p class="lead-text">{{ rozkwitnac.story.intro }}</p>
             {% for quote in rozkwitnac.story.quotes %}
@@ -22,7 +21,6 @@
                 <p>{{ quote }}</p>
             </blockquote>
             {% endfor %}
-            <a class="btn" href="{{ rozkwitnac.story.cta.href }}">{{ rozkwitnac.story.cta.label }}</a>
         </div>
     </div>
 </section>

@@ -42,7 +42,7 @@
             {% endif %}
         </div>
         {% if hero.portrait %}
-        {{ archPhoto(hero.portrait, hero.portraitAlt, hero.portraitPosition) }}
+        {{ archPhoto(hero.portrait, hero.portraitAlt, hero.portraitPosition, width=hero.portraitWidth | default(480), height=hero.portraitHeight | default(600)) }}
         {% endif %}
         {% if hero.blooms %}</div>{% endif %}
     </div>
