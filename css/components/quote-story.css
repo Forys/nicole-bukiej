@@ -1,0 +1,129 @@
+.quote-story {
+  background-color: var(--color-beige-light);
+  scroll-margin-top: 6rem;
+}
+
+.quote-story__card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: start;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-subtle);
+  padding: var(--space-5);
+}
+
+.quote-story__media {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  aspect-ratio: 4 / 5;
+}
+
+.quote-story__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.quote-story__copy {
+  min-width: 0;
+}
+
+.quote-story__blockquote {
+  margin: 0 0 var(--space-6);
+  text-align: center;
+}
+
+.quote-story__ornament {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.75rem;
+  font-weight: 500;
+  line-height: 0.85;
+  color: var(--color-espresso);
+  margin-bottom: var(--space-2);
+}
+
+.quote-story__quote {
+  font-size: var(--fs-lg);
+  font-weight: 400;
+  font-style: italic;
+  line-height: var(--lh-relaxed);
+  color: var(--color-espresso);
+  margin: 0 0 var(--space-3);
+  text-wrap: balance;
+}
+
+.quote-story__cite {
+  margin: 0;
+}
+
+.quote-story__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.quote-story__kicker,
+.quote-story__title,
+.quote-story__p {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--color-muted);
+}
+
+.quote-story__title {
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: var(--lh-body);
+}
+
+.quote-story__p--emphasis {
+  font-weight: 600;
+  color: var(--color-espresso);
+}
+
+.quote-story__highlight {
+  background-color: var(--color-ice);
+  color: var(--color-espresso);
+  font-weight: 600;
+  padding: 0.1rem 0.3rem;
+  border-radius: var(--radius-sm);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.quote-story__strong {
+  font-weight: 600;
+  color: var(--color-espresso);
+}
+
+@media (min-width: 768px) {
+  .quote-story__card {
+    grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr);
+    gap: var(--space-10);
+    padding: var(--space-8);
+    align-items: stretch;
+  }
+
+  .quote-story__media {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 24rem;
+  }
+
+  .quote-story__copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .quote-story__quote {
+    font-size: var(--fs-xl);
+  }
+}

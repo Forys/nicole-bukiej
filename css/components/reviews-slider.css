@@ -1,0 +1,101 @@
+/* --- Reviews slider --- */
+.nicole-slider {
+  position: relative !important;
+  display: block;
+  padding-inline: 0 !important;
+}
+
+@media (min-width: 992px) {
+  .nicole-slider {
+    padding-inline: var(--space-14) !important;
+  }
+}
+
+.nicole-slider-track {
+  display: flex;
+  gap: var(--space-6);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: var(--space-4) var(--space-6) var(--space-12);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  cursor: grab;
+}
+
+.nicole-slider-track::-webkit-scrollbar { display: none; }
+
+.nicole-slider-track:active {
+  cursor: grabbing;
+  scroll-snap-type: none;
+}
+
+.nicole-slider-item {
+  flex: 0 0 85vw;
+  max-width: 100%;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 992px) {
+  .nicole-slider-item { flex: 0 0 310px; }
+}
+
+.slider-arrow {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-circle);
+  color: var(--color-espresso);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: var(--z-overlay);
+  box-shadow: var(--shadow-btn);
+  transition: all var(--duration-fast) ease;
+}
+
+.slider-arrow:hover {
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+}
+
+.slider-arrow-prev { left: 0.25rem; }
+.slider-arrow-next { right: 0.25rem; }
+
+@media (min-width: 992px) {
+  .slider-arrow { display: flex; }
+}
+
+.review-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: var(--space-6);
+  flex-wrap: wrap;
+  padding-inline: var(--space-4);
+}
+
+.review-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-circle);
+  background-color: var(--color-border);
+  transition: all var(--duration) ease;
+  cursor: pointer;
+}
+
+.review-dot.is-active,
+.review-dot.active {
+  width: 20px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-espresso);
+}
+
+@media (min-width: 992px) {
+  .review-dots { display: none !important; }
+}

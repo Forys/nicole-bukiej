@@ -1,0 +1,79 @@
+/* --- Split / quote --- */
+.quote-split-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: var(--color-espresso);
+  overflow: hidden;
+  position: relative;
+}
+
+@media (min-width: 992px) {
+  .quote-split-section { grid-template-columns: 1.1fr 0.9fr; }
+  .quote-split-section--reverse { grid-template-columns: 0.9fr 1.1fr; }
+  .quote-split-section--reverse .quote-split-image { order: 1; }
+  .quote-split-section--reverse .quote-split-content {
+    order: 2;
+    padding: var(--space-28) max(2rem, calc((100vw - 1200px) / 2)) var(--space-28) var(--space-16);
+  }
+}
+
+.quote-split-content {
+  padding: var(--space-22) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: var(--z-raised);
+}
+
+.split-lead-title {
+  font-size: var(--fs-split-title);
+  font-weight: 300;
+  line-height: 1.45;
+  color: var(--color-white);
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-6);
+}
+
+.split-lead-sub {
+  font-size: var(--fs-split-sub);
+  font-weight: 400;
+  color: var(--color-white);
+  line-height: 1.4;
+  margin-bottom: var(--space-10);
+}
+
+.quote-split-image {
+  position: relative;
+  min-height: 420px;
+  background-color: var(--color-espresso);
+  overflow: hidden;
+}
+
+.quote-split-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.image-gradient-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-base);
+  background: linear-gradient(to top, var(--color-espresso) 15%, transparent 60%);
+}
+
+.brand-monogram {
+  position: absolute;
+  right: var(--space-8);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--fs-monogram);
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.05);
+  z-index: var(--z-raised);
+}

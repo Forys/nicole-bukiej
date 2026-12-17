@@ -1,0 +1,90 @@
+.arch-photo {
+  --arch-photo-max: min(28rem, 100%);
+  --arch-photo-ratio: 4 / 5;
+  --arch-photo-position: 52% 8%;
+
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: var(--arch-photo-max);
+  margin-inline: auto;
+}
+
+.arch-photo__glow {
+  position: absolute;
+  inset: 12% 8% 6%;
+  background: radial-gradient(circle, var(--color-beige-warm) 0%, rgba(237, 227, 214, 0) 72%);
+  filter: blur(28px);
+  z-index: var(--z-deco, 0);
+  pointer-events: none;
+}
+
+.arch-photo__frame {
+  position: relative;
+  z-index: var(--z-base, 1);
+  width: 100%;
+  overflow: hidden;
+  border-radius: 50% 50% var(--radius-2xl) var(--radius-2xl);
+  box-shadow: var(--shadow-arch, 0 16px 40px rgba(43, 31, 29, 0.05));
+}
+
+.arch-photo__img {
+  width: 100%;
+  aspect-ratio: var(--arch-photo-ratio);
+  object-fit: cover;
+  object-position: var(--arch-photo-position);
+}
+
+.arch-photo--sm {
+  --arch-photo-max: min(22rem, 85%);
+}
+
+.arch-photo--lg {
+  --arch-photo-max: min(34rem, 100%);
+}
+
+.arch-photo--flush {
+  margin-inline: 0;
+}
+
+.arch-photo--offer {
+  --arch-photo-max: 100%;
+  --arch-photo-ratio: 5 / 4;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.arch-photo--offer .arch-photo__glow {
+  display: none;
+}
+
+.arch-photo--offer .arch-photo__frame {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.arch-photo--offer .arch-photo__frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(53, 37, 25, 0.04) 55%,
+    rgba(237, 227, 214, 0.35) 100%
+  );
+  pointer-events: none;
+}
+
+.arch-photo--offer .arch-photo__img {
+  transform: scale(1.02);
+  filter: saturate(0.94) contrast(1.03);
+  transition: transform 0.45s ease;
+}
+
+.home-offer__path:hover .arch-photo--offer .arch-photo__img {
+  transform: scale(1.06);
+}

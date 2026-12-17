@@ -1,0 +1,95 @@
+/* --- Lightbox (JS hooks: .is-active / .active) --- */
+.lightbox,
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--color-overlay);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: var(--z-lightbox);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration) ease, visibility var(--duration) ease;
+}
+
+.lightbox.is-active,
+.lightbox-overlay.is-active,
+.lightbox-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox-content {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: scale(0.95);
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.lightbox.is-active .lightbox-content,
+.lightbox-overlay.is-active .lightbox-content,
+.lightbox-overlay.active .lightbox-content {
+  transform: scale(1);
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lightbox);
+  border: 1px solid var(--color-white-15);
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: var(--space-6);
+  right: var(--space-6);
+  background: var(--color-white-15);
+  border: 1px solid var(--color-white-25);
+  color: var(--color-white);
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-circle);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--duration-fast) ease;
+}
+
+.lightbox-close:hover {
+  background: var(--color-white);
+  color: var(--color-espresso);
+  transform: scale(1.08);
+}
+
+/* --- Decorations --- */
+.nicole-deco {
+  position: absolute;
+  z-index: var(--z-deco);
+  pointer-events: none;
+  user-select: none;
+}
+
+.nicole-float-slow {
+  animation: nicoleFloatSlow 8s ease-in-out infinite;
+}
+
+@keyframes nicoleFloatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}

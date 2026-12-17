@@ -1,0 +1,60 @@
+/* --- Promo banner / timer --- */
+.promo-banner {
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+  padding-block: 0.55rem;
+  font-size: var(--fs-sm);
+  letter-spacing: 0.05em;
+  z-index: var(--z-banner);
+  position: relative;
+}
+
+.promo-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+}
+
+.promo-text {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.promo-timer {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.timer-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: var(--lh-tight);
+  min-width: 28px;
+}
+
+.timer-item span {
+  font-weight: 600;
+  font-size: var(--fs-lg);
+}
+
+.timer-item small {
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+  opacity: 0.65;
+}
+
+.colon {
+  font-weight: 300;
+  font-size: 0.95rem;
+  opacity: 0.5;
+  margin-top: -6px;
+}
